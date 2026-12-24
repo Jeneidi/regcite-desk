@@ -1,5 +1,5 @@
 const RULE_NAMES = { "1005.11": "Debit card and transfer errors rule", "1026.13": "Credit card billing errors rule" };
-const ruleName = (section) => `${RULE_NAMES[section] || "Rule"} (12 CFR ${section})`;
+const ruleName = (section) => `${RULE_NAMES[section] || "Rule"} (federal rulebook, title 12, section ${section})`;
 const DATA_ROOT = "data/";
 const state = { cases: [], runs: [], regulations: [], reviewed: new Set() };
 
@@ -25,14 +25,14 @@ function renderCase(caseId) {
   $("#case-answer").textContent = isRefusal ? "Neither section selected" : ruleName(run.answer.section);
   $("#case-reason").textContent = run.answer.reason;
   const quote = $("#case-quote");
-  quote.textContent = isRefusal ? "The classifier returned none with an empty quote." : run.answer.quote;
+  quote.textContent = isRefusal ? "The AI chose neither rule, so there’s no quote." : run.answer.quote;
   quote.className = `case-quote ${isRefusal ? "" : run.valid ? "is-pass" : "is-fail"}`;
   const badge = $("#review-badge");
   badge.textContent = reviewed ? "APPROVED" : (isRefusal ? "NO SECTION" : "QUOTE CHECKED");
   badge.className = `stamp ${isRefusal && !reviewed ? "open" : ""}`;
   $("#review-button").textContent = reviewed ? "Approved" : "Approve";
   $("#review-button").disabled = reviewed;
-  $("#retrieved-list").innerHTML = run.retrieved.map((item, rank) => `<div class="retrieved-row"><strong>${rank + 1}. ${escapeHtml(ruleName(item.section))}</strong><span>match score ${item.score.toFixed(2)}</span></div>`).join("");
+  $("#retrieved-list").innerHTML = run.retrieved.map((item, rank) => `<div class="retrieved-row"><strong>${rank + 1}. ${escapeHtml(ruleName(item.section))}</strong><span>Keyword search score ${item.score.toFixed(2)}</span></div>`).join("");
   $("#case-source").href = caseItem.source_url;
   $("#case-source").textContent = "public complaint archive";
 }

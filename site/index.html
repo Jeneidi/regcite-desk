@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RegCite Desk | Classifying bank complaints with a quote check</title>
-  <meta name="description" content="On 60 bank complaint narratives, Claude Haiku 5.5 matched 58.3% of the category labels. Tuned BM25 matched 35%. The classifier checks quotes against two federal rules.">
+  <title>RegCite Desk | Which rule fits a bank complaint?</title>
+  <meta name="description" content="RegCite Desk helps bank reviewers check two rules. AI matched customer categories on 58.3% of 60 complaints. Keyword search tuned on those cases matched 35%.">
   <meta name="theme-color" content="#7FB2FF">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%237FB2FF'/%3E%3Cpath d='M12 3l8 5H4zM3 18h18v3H3zM5 10h2.5v6H5zm5.75 0h2.5v6h-2.5zm5.75 0H19v6h-2.5z' fill='%23111'/%3E%3C/svg%3E">
@@ -43,7 +43,7 @@
     <section class="hero wrap" id="top" aria-labelledby="title">
       <div class="hero-text">
       <h1 id="title" class="display"><span class="line"><span>Check two rules</span></span> <span class="line"><span>for a bank</span></span> <span class="line"><span>complaint.</span></span></h1>
-      <p class="lead hero-sub">Using only the complaint narrative, Claude Haiku 5.5 matched 35 of 60 consumer category labels (58.3%). Keyword search tuned on the same cases matched 21 (35%).</p>
+      <p class="lead hero-sub">RegCite Desk helps bank staff review complaints by suggesting a federal rule and checking the words it quotes. From customers’ descriptions alone, the AI picked the same category as the customer in 35 of 60 cases (58.3%). We adjusted a keyword search using those same complaints. It matched 21 of 60 (35%).</p>
       <div class="hero-actions"><a class="btn btn-primary" href="#try">Try real complaints</a><a class="btn btn-ghost" href="#how">See how it works</a></div>
       </div>
 <svg class="hero-scene scene" viewBox="0 80 800 560" aria-hidden="true">
@@ -158,62 +158,62 @@
 
     </section>
 
-    <section class="section wrap" id="overview" aria-labelledby="overview-title"><div class="split"><div><h2 id="overview-title" class="h2">Which section fits the complaint?</h2><p class="prose">A disputed debit card transfer and a credit card billing error can sound similar. The classifier chooses between two sections of the federal rulebook. It can also return neither. A reviewer still has to decide whether the rule applies.</p><div class="source-list" aria-label="Official data sources"><a href="https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/" target="_blank" rel="noopener">Public complaint archive</a><span>Real complaints published by the regulator, with personal details removed.</span><a href="https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-12.xml?part=1005&section=1005.11" target="_blank" rel="noopener">Rule for debit, ATM and money-transfer errors</a><span>Official text from the federal rulebook (eCFR).</span><a href="https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-12.xml?part=1026&section=1026.13" target="_blank" rel="noopener">Rule for credit card billing errors</a><span>Official text from the same federal rulebook.</span></div></div><ol class="chain" aria-label="From complaint to answer">
+    <section class="section wrap" id="overview" aria-labelledby="overview-title"><div class="split"><div><h2 id="overview-title" class="h2">Which rule should a reviewer check?</h2><p class="prose">A disputed debit card transfer and a credit card billing error can sound similar. The AI reads both federal rules and picks one or neither. The test measures agreement with customers. A reviewer still has to decide whether the rule applies.</p><div class="source-list" aria-label="Official data sources"><a href="https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/" target="_blank" rel="noopener">Public complaint archive</a><span>Real complaints published by the federal consumer finance regulator, with personal details removed.</span><a href="https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-12.xml?part=1005&section=1005.11" target="_blank" rel="noopener">Rule for errors with debit cards, cash machines and money transfers</a><span>Read the full rule in the federal rulebook.</span><a href="https://www.ecfr.gov/api/versioner/v1/full/2026-10-01/title-12.xml?part=1026&section=1026.13" target="_blank" rel="noopener">Rule for credit card billing errors</a><span>Official text from the same federal rulebook.</span></div></div><ol class="chain" aria-label="From complaint to answer">
           <li>A real complaint<small>What it reads.</small></li>
           <li>Both full sections<small>The same text for every complaint.</small></li>
           <li>One section and a quote<small>Or neither section and no quote.</small></li>
-          <li>The quote is in the rule<small>The safety check, done by code.</small></li>
+          <li>The quote is in the rule<small>The tool checks the exact words.</small></li>
           <li>A person approves</li>
         </ol></div><div class="split flip"><div class="example" aria-label="Example answer">
           <p class="label">Complaint 2923627 with product and issue</p>
-          <p>“Double payments, only authorized for once a month, taken at different days for different amounts causing account to be in jeopardy.”</p>
-          <p class="quote"><mark>“(i) An unauthorized electronic fund transfer;”</mark></p>
+          <p class="source-text">“Double payments, only authorized for once a month, taken at different days for different amounts causing account to be in jeopardy.”</p>
+          <p class="quote source-text"><mark>“(i) An unauthorized electronic fund transfer;”</mark></p>
           <dl>
             <div><dt>Rule found</dt><dd>Debit and ATM errors</dd></div>
-            <div><dt>Quote matches the rule word for word</dt><dd><span class="stamp">Pass</span></dd></div>
+            <div><dt>Do these exact words appear in the rule?</dt><dd><span class="stamp">Pass</span></dd></div>
             <div><dt>A person approves</dt><dd><span class="stamp open">Waiting</span></dd></div>
           </dl>
-        </div><div><h3 class="h3">What does the quote check prove?</h3><p class="prose">Code checks that the quote appears exactly in the selected section. A matching quote can still be irrelevant. Only a person can decide whether it supports the choice.</p></div></div></section>
+        </div><div><h3 class="h3">What does the quote check prove?</h3><p class="prose">The check confirms that the rule contains those exact words. The AI could still quote the wrong rule. A person must decide whether the quote supports the choice.</p></div></div></section>
 
     <section class="section band center" id="results" aria-labelledby="results-title"><div class="wrap"><h2 id="results-title" class="h2">One set of 60 complaints.</h2>
-      <p class="lead">The main comparison gives both methods the same narrative. The earlier Claude run also included Product and Issue, two fields used to create the labels.</p>
+      <p class="lead">Both methods read the same customer descriptions. In an earlier test, the AI also saw the product and issue. We used both to decide which category to expect, so the AI had extra clues.</p>
       <div class="stats">
-        <div class="stat"><b>58.3%</b><span>Claude with narrative only, 35/60 correct and 0 invalid answers</span></div>
-        <div class="stat"><b>35%</b><span>BM25 with narrative only, 21/60 correct after tuning on these cases</span></div>
-        <div class="stat"><b>75%</b><span>Earlier Claude run with product and issue, 45/60 correct and 1 invalid answer</span></div>
-        <div class="stat"><b>33.3%</b><span>BM25 with a cutoff of zero, 20/60 correct</span></div>
-        <div class="stat"><b>24/24</b><span>Quote checks passed with narrative only</span></div>
-        <div class="stat"><b>29/30</b><span>Quote checks passed with product and issue, including one schema failure in the total</span></div>
+        <div class="stat"><b>58.3%</b><span>AI with descriptions alone. 35/60 matches and 0 invalid answers.</span></div>
+        <div class="stat"><b>35%</b><span>Keyword search with descriptions alone. 21/60 matches after we adjusted the search using these cases.</span></div>
+        <div class="stat"><b>75%</b><span>Earlier AI test with product and issue. 45/60 matches and 1 invalid answer.</span></div>
+        <div class="stat"><b>33.3%</b><span>Keyword search that picks neither rule if both scores are zero or lower. 20/60 matches.</span></div>
+        <div class="stat"><b>24/24</b><span>With descriptions alone, every quote appeared in the rule the AI chose.</span></div>
+        <div class="stat"><b>29/30</b><span>When the AI also saw the product and issue, one answer failed the check because it used the wrong format.</span></div>
       </div>
-      <p class="note">Only valid refusals are exempt from the quote check. The two runs used Claude Code on different dates. Neither live API was scored.</p>
+      <p class="note">If the AI chooses neither rule and follows the required format, we skip the quote check. We check all other answers. We ran the two tests on different dates. Neither measured how well OpenAI or Anthropic performs in the live demo below.</p>
     </div></section>
 
-    <section class="section wrap" id="how" aria-labelledby="how-title"><div class="split"><div><h2 id="how-title" class="h2">How it works</h2><p class="prose">The classifier reads both sections in one prompt. A separate keyword search provides a baseline.</p></div><ol class="steps">
-        <li><div><b>Read the narrative</b><p>The main test uses only the consumer’s account of the problem.</p></div></li>
-        <li><div><b>Include both full sections</b><p>Every prompt contains the same text from 12 CFR 1005.11 and 1026.13.</p></div></li>
+    <section class="section wrap" id="how" aria-labelledby="how-title"><div class="split"><div><h2 id="how-title" class="h2">How it works</h2><p class="prose">The AI reads both rules together. We compare its choice with a separate keyword search.</p></div><ol class="steps">
+        <li><div><b>Read the complaint</b><p>The main test uses only the consumer’s account of the problem.</p></div></li>
+        <li><div><b>Include both full sections</b><p>The AI sees the same two rules in full every time.</p></div></li>
         <li><div><b>Classify the complaint</b><p>Choose one section or neither. Give a reason and quote the selected section.</p></div></li>
-        <li><div><b>Check the answer</b><p>Invalid answers count as errors. A reviewer can inspect the decision and the source text.</p></div></li>
+        <li><div><b>Check the answer</b><p>We count an answer as wrong if it breaks the response rules. A reviewer can check the decision against the original text.</p></div></li>
       </ol></div></section>
 
     <section class="section wrap" id="try" aria-labelledby="try-title"><div class="split">
         <h2 id="try-title" class="h2">Try it</h2>
         <div>
-          <p class="prose">Pick a real complaint. The quote is marked in black, like the line in the book, when it matches the rule word for word. Then approve it, as a reviewer would. The classifier chose neither section for examples 02, 06, 07 and 08.</p>
-          <p class="prose">The BM25 scores show the baseline ranking. They had no effect on the classifier.</p>
-          <p class="note">These saved examples come from the October 12, 2026 run. Claude Haiku 5.5 saw the product and issue as well as the narrative.</p>
+          <p class="prose">Pick a real complaint. A black highlight means the quote matches the rule word for word. Review the answer before approving it. The AI chose neither rule for examples 02, 06, 07 and 08.</p>
+          <p class="prose">The keyword search ranks the rules separately. A higher score means the words match more closely. These scores had no effect on the AI’s choice.</p>
+          <p class="note">These saved examples come from the October 12, 2026 run. The AI saw the product and issue alongside the customer’s description.</p>
         </div>
       </div>
       <div class="picker"><label class="label" for="case-select">Pick a complaint</label><select id="case-select" class="control" name="case"></select></div>
       <div class="case">
         <div class="card">
           <ul id="case-meta" class="case-meta"></ul>
-          <p id="case-narrative" class="case-narrative"></p>
+          <p id="case-narrative" class="case-narrative source-text"></p>
           <p class="note">Source: <a id="case-source" class="inline-link" href="#" target="_blank" rel="noopener">public complaint archive</a></p>
         </div>
         <div class="card">
           <h3 id="case-answer" class="h3">Loading…</h3>
-          <p class="quote"><span id="case-quote" class="case-quote"></span></p>
-          <p id="case-reason"></p>
+          <p class="quote source-text"><span id="case-quote" class="case-quote"></span></p>
+          <p id="case-reason" class="source-text"></p>
           <div class="case-review"><span id="review-badge" class="stamp">LOADING…</span><button id="review-button" class="btn btn-ghost" type="button">Approve</button></div>
           <div id="retrieved-list" class="retrieved-list" aria-label="Rules ranked by keyword match"></div>
         </div>
@@ -222,10 +222,10 @@
     <section class="section band" aria-labelledby="live-title"><div class="wrap"><div class="split">
         <div>
           <h2 id="live-title" class="h2">Try your own complaint</h2>
-          <p class="prose">This optional demo uses the narrative-only prompt and your own API key. Neither live provider was evaluated here. The key stays in this browser tab and goes only to the AI company you pick.</p>
+          <p class="prose">Enter your complaint in your own words. This optional demo requires a private access key from your AI company. We didn’t test either live service here. The key stays in this browser tab and goes only to the AI company you pick.</p>
         </div>
         <div class="live">
-          <div class="live-grid"><label class="label" for="provider">AI company<select id="provider" class="control" name="provider"><option value="anthropic">Anthropic</option><option value="openai">OpenAI</option></select></label><label class="label" for="api-key">Your key<input id="api-key" class="control" name="api-key" type="password" autocomplete="off" spellcheck="false" placeholder="Paste a key…"></label></div>
+          <div class="live-grid"><label class="label" for="provider">AI company<select id="provider" class="control" name="provider"><option value="anthropic">Anthropic</option><option value="openai">OpenAI</option></select></label><label class="label" for="api-key">Private access key<input id="api-key" class="control" name="api-key" type="password" autocomplete="off" spellcheck="false" placeholder="Paste a key…"></label></div>
           <label class="label" for="live-input">Complaint<textarea id="live-input" class="control" name="live-input" placeholder="Money left my account through a debit card payment I never made…"></textarea></label>
           <div class="live-actions"><button id="run-live" class="btn btn-primary" type="button">Check my complaint</button><button id="clear-key" class="btn btn-ghost" type="button">Forget my key</button></div>
           <p id="live-status" class="live-status" role="status" aria-live="polite"></p>
@@ -233,13 +233,13 @@
         </div>
       </div></div></section>
 
-    <section class="section wrap" id="technical" aria-labelledby="technical-title"><h2 id="technical-title" class="h2">Technical details</h2><p class="prose">For engineers. Full numbers and method are in the README.</p><div class="cards"><div class="card"><h3 class="h3">Model and output</h3><p>Claude Haiku 5.5 read the narrative and both full sections on December 24, 2026. The October 12 run also included product and issue. Each answer must contain a section, a quote and a reason.</p></div>
+    <section class="section wrap" id="technical" aria-labelledby="technical-title"><h2 id="technical-title" class="h2">Technical details</h2><p class="prose">Both evaluations used Claude Code with 12 CFR 1005.11 and 1026.13 in one prompt. The README gives the full results and method.</p><div class="cards"><div class="card"><h3 class="h3">Model and output</h3><p>Claude Haiku 5.5 read the narrative and both full sections on December 24, 2026. The October 12 run also included product and issue. Each answer must contain a section, a quote and a reason.</p></div>
       <div class="card"><h3 class="h3">Keyword baseline</h3><p>BM25 picks the section with the highest paragraph score. It returns neither at or below a cutoff. Ranking gives one result per section. With only two sections, recall at 3 cannot fail.</p></div>
       <div class="card"><h3 class="h3">Output checks</h3><p>Invalid answers count as wrong. Both runs accept JSON inside Markdown fences. Eight narrative answers used fences. Requiring bare JSON would give 30/60 (50%) with eight errors.</p></div>
       <div class="card"><h3 class="h3">Evaluation</h3><p>Product, Issue and Sub-issue determine the labels. Each class has 20 cases. Of the 20 labeled neither, 10 are near misses and 10 concern other products. We ran each condition once.</p></div>
-      <div class="card"><h3 class="h3">Data and licenses</h3><p>CFPB Consumer Complaint Database Narratives Archive, an official public record published after CFPB PII scrubbing. eCFR regulation text, public domain U.S. government source.</p></div><div class="card"><h3 class="h3">Limitations</h3><p>The labels reflect consumer choices. The test measures agreement with those labels. It cannot establish legal accuracy. The live demo uses claude-haiku-5-5 or gpt-4o-mini with your key.</p></div></div></section>
+      <div class="card"><h3 class="h3">Data and licenses</h3><p>Consumer Financial Protection Bureau (CFPB) Consumer Complaint Database Narratives Archive, an official public record published after CFPB PII scrubbing. Official federal rulebook (eCFR) text, public domain U.S. government source.</p></div><div class="card"><h3 class="h3">Limitations</h3><p>The labels reflect consumer choices. The test measures agreement with those labels. It cannot establish legal accuracy. The live demo uses claude-haiku-5-5 or gpt-4o-mini with your key.</p></div></div></section>
 
-    <section class="section band center" aria-labelledby="cta-title"><div class="wrap"><h2 id="cta-title" class="h2">See the code.</h2><p class="prose">The repository holds the lookup, the quote checker, the 60 test complaints and the automated tests.</p><div class="hero-actions"><a class="btn btn-primary" href="https://github.com/Jeneidi/regcite-desk" target="_blank" rel="noopener">View on GitHub</a><a class="btn btn-ghost" href="https://mjeneidi.com" target="_blank" rel="noopener">More projects</a></div></div></section>
+    <section class="section band center" aria-labelledby="cta-title"><div class="wrap"><h2 id="cta-title" class="h2">See the code.</h2><p class="prose">The project includes the search tool, the quote checker, the 60 test complaints and the automated tests.</p><div class="hero-actions"><a class="btn btn-primary" href="https://github.com/Jeneidi/regcite-desk" target="_blank" rel="noopener">View on GitHub</a><a class="btn btn-ghost" href="https://mjeneidi.com" target="_blank" rel="noopener">More projects</a></div></div></section>
   </main>
 
   <footer class="wrap site-footer"><p class="footer-brand"><svg class="glyph" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>RegCite Desk</p><ul><li><a href="https://github.com/Jeneidi/regcite-desk" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://mjeneidi.com" target="_blank" rel="noopener">mjeneidi.com</a></li></ul><p>© 2026 Mohammad Jeneidi</p></footer>
