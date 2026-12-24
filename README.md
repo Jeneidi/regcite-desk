@@ -1,6 +1,6 @@
 # RegCite Desk
 
-A classifier for bank complaints. It chooses one of two federal regulations or neither. Code checks each quote against the selected section.
+An AI compliance classifier. Claude reads a bank complaint, picks one of two federal regulations or neither, and quotes the rule. Code then checks each quote against the selected section.
 
 [Try the demo](https://regcite-desk.mjeneidi.com)
 
