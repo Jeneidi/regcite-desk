@@ -1,0 +1,902 @@
+[
+  {
+    "cache_hash": "7be73ced66e5af3f8517923cdeb0d6f52802db0a697aa752cbe622d5dc3cd752",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes unauthorized recurring debits from an account, but it does not clearly say the transfers were electronic, and it does not describe a credit card billing error. Under the rule, neither section can be chosen.\"}",
+    "latency_ms": 12202.89,
+    "id": "2923627",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes unauthorized recurring debits from an account, but it does not clearly say the transfers were electronic, and it does not describe a credit card billing error. Under the rule, neither section can be chosen."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "da8e34196f551406d5ab1168ee4bb6dfbcba3d0b9bec5a5b6ff3bd6024bc3f40",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes a stolen paper check that was forged and cashed. That is not an electronic fund transfer under 1005.11 and not a credit card billing error under 1026.13, and no candidate paragraph covers it.\"}",
+    "latency_ms": 12016.46,
+    "id": "2893384",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes a stolen paper check that was forged and cashed. That is not an electronic fund transfer under 1005.11 and not a credit card billing error under 1026.13, and no candidate paragraph covers it."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "cc0de8aa30bdd1d7c4bcdcb1d2ca1a197b98981eea1b5f4f1e897376cadbaf34",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1005.11\", \"quote\": \"(i) An unauthorized electronic fund transfer;\", \"reason\": \"The complaint describes a debit card, which is an electronic fund transfer, used without authorization after the account was compromised and the wallet stolen, and the consumer disputed those charges as fraudulent.\"}",
+    "latency_ms": 16610.76,
+    "id": "2893586",
+    "answer": {
+      "section": "1005.11",
+      "quote": "(i) An unauthorized electronic fund transfer;",
+      "reason": "The complaint describes a debit card, which is an electronic fund transfer, used without authorization after the account was compromised and the wallet stolen, and the consumer disputed those charges as fraudulent."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "f5348dc94dc521d164a84c8382a30e4190725034304f4f0fb3ff17b67aebfb45",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1005.11\", \"quote\": \"(i) An unauthorized electronic fund transfer;\", \"reason\": \"The complaint describes money taken from the consumer's TD Bank account after a stolen wallet compromised debit cards, which is an unauthorized electronic fund transfer. The bank has refused to return the funds.\"}",
+    "latency_ms": 12510.28,
+    "id": "2893589",
+    "answer": {
+      "section": "1005.11",
+      "quote": "(i) An unauthorized electronic fund transfer;",
+      "reason": "The complaint describes money taken from the consumer's TD Bank account after a stolen wallet compromised debit cards, which is an unauthorized electronic fund transfer. The bank has refused to return the funds."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "b3d6b9495018a2842d123a582ba6ae3aba70eac44207e0d956ac086e95bd9085",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "```json\n{\"section\": \"1005.11\", \"quote\": \"(i) An unauthorized electronic fund transfer;\", \"reason\": \"Complaint describes fraudulent card charges on a deposit account after the PIN was obtained, causing an overdraft. That is an unauthorized electronic fund transfer error, not a credit card billing error.\"}\n```",
+    "latency_ms": 11846.64,
+    "id": "2892780",
+    "answer": {
+      "section": "1005.11",
+      "quote": "(i) An unauthorized electronic fund transfer;",
+      "reason": "Complaint describes fraudulent card charges on a deposit account after the PIN was obtained, causing an overdraft. That is an unauthorized electronic fund transfer error, not a credit card billing error."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "fa65bb269f4cb0fd07886bf13ad135d6fabb08c263f00f71a5608530a0fed33a",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint concerns a promised check and money order and short refund amounts. It does not clearly describe an electronic fund transfer or an account error under 1005.11, and it does not describe a credit card billing error under 1026.13.\"}",
+    "latency_ms": 16865.25,
+    "id": "2892636",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint concerns a promised check and money order and short refund amounts. It does not clearly describe an electronic fund transfer or an account error under 1005.11, and it does not describe a credit card billing error under 1026.13."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "4a2ecb87db02922e40fdfbbfe3163609e3d67f7420434bfab584c62954f15e93",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1005.11\", \"quote\": \"(i) An unauthorized electronic fund transfer;\", \"reason\": \"Complaint describes unauthorized charges posted to the consumer's bank account(s), so it is an unauthorized electronic fund transfer error, not a credit card billing error.\"}",
+    "latency_ms": 10327.94,
+    "id": "2892796",
+    "answer": {
+      "section": "1005.11",
+      "quote": "(i) An unauthorized electronic fund transfer;",
+      "reason": "Complaint describes unauthorized charges posted to the consumer's bank account(s), so it is an unauthorized electronic fund transfer error, not a credit card billing error."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "e593592c194d942dca96453d7ea968851212c25d5a2e12db82c0cf744c62a0cc",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes a paper check deposited into a checking account and a bank credit-reporting dispute. It does not describe an electronic fund transfer or account error under 1005.11, or a credit card billing error under 1026.13.\"}",
+    "latency_ms": 11844.35,
+    "id": "2892744",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes a paper check deposited into a checking account and a bank credit-reporting dispute. It does not describe an electronic fund transfer or account error under 1005.11, or a credit card billing error under 1026.13."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "5226e10c91633a8280bb2ad2cbf38b3f6839efbb7374635baa22fa61faf2771d",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1026.13\", \"quote\": \"A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.\", \"reason\": \"The complaint describes unauthorized charges on a PayPal credit account that the consumer says they did not make, which is a credit card billing error. It does not describe an electronic fund transfer or account error, so 1005.11 does not apply.\"}",
+    "latency_ms": 14279.58,
+    "id": "2892957",
+    "answer": {
+      "section": "1026.13",
+      "quote": "A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.",
+      "reason": "The complaint describes unauthorized charges on a PayPal credit account that the consumer says they did not make, which is a credit card billing error. It does not describe an electronic fund transfer or account error, so 1005.11 does not apply."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "8f7383b4c8e0d191ede651dddce8b0826b35cbd75f3bc53268fd7bd324e4f3b4",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1005.11\", \"quote\": \"(i) An unauthorized electronic fund transfer;\", \"reason\": \"The complaint describes a debit card charge posted to a checking account, which is an electronic fund transfer. The consumer says the charges were fraudulent and unauthorized, which matches 1005.11(a)(1)(i).\"}",
+    "latency_ms": 16819.15,
+    "id": "2894926",
+    "answer": {
+      "section": "1005.11",
+      "quote": "(i) An unauthorized electronic fund transfer;",
+      "reason": "The complaint describes a debit card charge posted to a checking account, which is an electronic fund transfer. The consumer says the charges were fraudulent and unauthorized, which matches 1005.11(a)(1)(i)."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "4da433bd1ff3610b3b38dc8c3ccaab88be21bfa784c42570416b8ca7a28b2bfd",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1005.11\", \"quote\": \"An unauthorized electronic fund transfer;\", \"reason\": \"The complaint describes the company drafting $270 and $230 from the consumer's bank account after the consumer revoked authorization, which the consumer calls unauthorized, so it is an electronic fund transfer dispute under 1005.11(a)(1)(i).\"}",
+    "latency_ms": 16316.14,
+    "id": "2894070",
+    "answer": {
+      "section": "1005.11",
+      "quote": "An unauthorized electronic fund transfer;",
+      "reason": "The complaint describes the company drafting $270 and $230 from the consumer's bank account after the consumer revoked authorization, which the consumer calls unauthorized, so it is an electronic fund transfer dispute under 1005.11(a)(1)(i)."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "adce5ae0c3c41996ad941cc416074c846c1520ad6c0381d3daa5224d4a6e496e",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes funds removed from a checking account because of a court judgment against a different person with the same name. It does not say the removal was electronic, so 1005.11 is not clearly triggered. It describes a checking account, not a credit card billing error, so 1026.13 does not apply.\"}",
+    "latency_ms": 19250.61,
+    "id": "2894228",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes funds removed from a checking account because of a court judgment against a different person with the same name. It does not say the removal was electronic, so 1005.11 is not clearly triggered. It describes a checking account, not a credit card billing error, so 1026.13 does not apply."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "ba8c18894bef3c16a2eab8c122e4e4b8f37e7c0bda30bdf7881b6e1cc7d2df55",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1005.11\", \"quote\": \"(i) An unauthorized electronic fund transfer;\", \"reason\": \"The complaint describes debit card charges, made after the card was reported lost or stolen, that the consumer disputed as unauthorized. Debit card transactions are electronic fund transfers, and this is a debit account, not a credit card, so 1026.13 does not apply.\"}",
+    "latency_ms": 13295.69,
+    "id": "2894286",
+    "answer": {
+      "section": "1005.11",
+      "quote": "(i) An unauthorized electronic fund transfer;",
+      "reason": "The complaint describes debit card charges, made after the card was reported lost or stolen, that the consumer disputed as unauthorized. Debit card transactions are electronic fund transfers, and this is a debit account, not a credit card, so 1026.13 does not apply."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "95b26ec2983fd24fbaa7c50b984ea08b422b3a3bae90f6417a48e7e33e47b67f",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "```json\n{\"section\": \"1026.13\", \"quote\": \"A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.\", \"reason\": \"The complaint describes unauthorized charges on a lost credit card, which is a billing error under 1026.13(a)(1).\"}\n```",
+    "latency_ms": 16695.31,
+    "id": "2894903",
+    "answer": {
+      "section": "1026.13",
+      "quote": "A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.",
+      "reason": "The complaint describes unauthorized charges on a lost credit card, which is a billing error under 1026.13(a)(1)."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "3061a230d5a8b6af94594ef1c3ab98e5606c14199b8f911060464dd520cf5dba",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1005.11\", \"quote\": \"(v) The consumer's receipt of an incorrect amount of money from an electronic terminal;\", \"reason\": \"The complaint describes an ATM withdrawal where the consumer received an incorrect amount of cash ($200 in $100 bills plus $10 in $5 bills instead of $400 in $100 bills), which is an electronic fund transfer error under 1005.11(a)(1)(v).\"}",
+    "latency_ms": 17820.42,
+    "id": "2894815",
+    "answer": {
+      "section": "1005.11",
+      "quote": "(v) The consumer's receipt of an incorrect amount of money from an electronic terminal;",
+      "reason": "The complaint describes an ATM withdrawal where the consumer received an incorrect amount of cash ($200 in $100 bills plus $10 in $5 bills instead of $400 in $100 bills), which is an electronic fund transfer error under 1005.11(a)(1)(v)."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "1d8602f630570f826313a962c7efb91b211210e6957bd26bd9fa151334e36d8c",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes a check mailed to the wrong address, a negative-balance reporting error, and a $15 check miscalculation. It does not clearly describe an electronic fund transfer, and no credit card billing error is described. Neither candidate section clearly applies.\"}",
+    "latency_ms": 18867.84,
+    "id": "2895987",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes a check mailed to the wrong address, a negative-balance reporting error, and a $15 check miscalculation. It does not clearly describe an electronic fund transfer, and no credit card billing error is described. Neither candidate section clearly applies."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "d7bcafe48dfd8b76faa30cd18f9d189d16b1b0790d8a45e72780b4e52483066a",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes an unauthorized transaction disputed with Chase but does not say whether it was a debit or EFT account transaction (1005.11) or a credit card billing error (1026.13), so neither section is clearly described.\"}",
+    "latency_ms": 18488.85,
+    "id": "2896124",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes an unauthorized transaction disputed with Chase but does not say whether it was a debit or EFT account transaction (1005.11) or a credit card billing error (1026.13), so neither section is clearly described."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "31c6bc9f67b0214f7bfffa05e7b1c710e96813d04d8a32838854b00cdff335cc",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes an unauthorized transaction disputed with Chase but does not say whether the account is a credit card or a debit/electronic fund transfer account, so neither 1005.11 nor 1026.13 is clearly triggered.\"}",
+    "latency_ms": 17758.49,
+    "id": "2895203",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes an unauthorized transaction disputed with Chase but does not say whether the account is a credit card or a debit/electronic fund transfer account, so neither 1005.11 nor 1026.13 is clearly triggered."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "ff67f01ab1293b4f99b8dd51f984a1f9982cb15e6697ab79c021dd6c36529f68",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes a disputed charge for services never received, but it does not say whether the charge was an electronic fund transfer or a credit card transaction. Neither candidate section is clearly supported.\"}",
+    "latency_ms": 18906.75,
+    "id": "2895484",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes a disputed charge for services never received, but it does not say whether the charge was an electronic fund transfer or a credit card transaction. Neither candidate section is clearly supported."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "f9b30c11cfeb2e2ad800526d4c0f712f68704323b448c429374219a514486b63",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes unauthorized purchases and a card in the complainant's possession but never says whether it is a credit card or a debit card. The 1026.13 and 1005.11 rules each require a clear card-type match, so neither can be selected.\"}",
+    "latency_ms": 23246.71,
+    "id": "2895225",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes unauthorized purchases and a card in the complainant's possession but never says whether it is a credit card or a debit card. The 1026.13 and 1005.11 rules each require a clear card-type match, so neither can be selected."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "75f0da2f6ff51c1deefc8ccbe55f917dc5a8c59fb88694c1274aaeaea7ca3da3",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1026.13\", \"quote\": \"(3) A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.\", \"reason\": \"Credit card charge for round-trip tickets where the return flight was cancelled and the consumer was stranded, so the services were not delivered as agreed. The consumer disputes the charge with the card issuer and is being asked to pay it. Not an EFT or account error, so 1005.11 does not apply.\"}",
+    "latency_ms": 23802.33,
+    "id": "2893338",
+    "answer": {
+      "section": "1026.13",
+      "quote": "(3) A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.",
+      "reason": "Credit card charge for round-trip tickets where the return flight was cancelled and the consumer was stranded, so the services were not delivered as agreed. The consumer disputes the charge with the card issuer and is being asked to pay it. Not an EFT or account error, so 1005.11 does not apply."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "48d0edbe374f26cad40c09d2ae138ee40f6fac64f2f58138527ae8b2de270d2b",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "```json\n{\"section\": \"1026.13\", \"quote\": \"A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.\", \"reason\": \"The complaint describes a disputed unauthorized charge on a Discover credit card statement, which is a credit card billing error.\"}\n```",
+    "latency_ms": 25404.21,
+    "id": "2893443",
+    "answer": {
+      "section": "1026.13",
+      "quote": "A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.",
+      "reason": "The complaint describes a disputed unauthorized charge on a Discover credit card statement, which is a credit card billing error."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "1c5d5f49dfe950b4108635479ac6a5266bb95dff86395498c4fccc3be237a12f",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes a settlement offer and an unfulfilled promise to process a payment. It does not describe an electronic fund transfer or account error (1005.11), or a credit card billing error reflected on a periodic statement (1026.13).\"}",
+    "latency_ms": 27247.36,
+    "id": "2892512",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes a settlement offer and an unfulfilled promise to process a payment. It does not describe an electronic fund transfer or account error (1005.11), or a credit card billing error reflected on a periodic statement (1026.13)."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "f8af659a18ca295aca5bc7f37aca9de13797fe4d5923840ed680129fd8f4a164",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes unauthorized transactions on the consumer's 'credit' with Chase, but it never says the account is a credit card. It could be a credit account or a credit-report fraud matter, so it does not clearly describe a credit card billing error under 1026.13. It also does not describe an electronic fund transfer or account error under 1005.11.\"}",
+    "latency_ms": 22826.2,
+    "id": "2892485",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes unauthorized transactions on the consumer's 'credit' with Chase, but it never says the account is a credit card. It could be a credit account or a credit-report fraud matter, so it does not clearly describe a credit card billing error under 1026.13. It also does not describe an electronic fund transfer or account error under 1005.11."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "9656c9ccdb9da0bc540738112279dde4283c2205c2fc22253748146269be9dfd",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes unauthorized charges on an account but does not say whether they hit a debit/EFT account or a credit card. Neither 1005.11 nor 1026.13 is clearly described, so no section applies.\"}",
+    "latency_ms": 25106.1,
+    "id": "2892642",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes unauthorized charges on an account but does not say whether they hit a debit/EFT account or a credit card. Neither 1005.11 nor 1026.13 is clearly described, so no section applies."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "8b5198e0a5dc7f5157a0c7928b814dc19768a064f85f129324a51d1959c6b949",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1026.13\", \"quote\": \"(3) A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.\", \"reason\": \"Complainant describes a credit card charge for a hotel room they say was never stayed in or delivered as agreed.\"}",
+    "latency_ms": 23444.66,
+    "id": "2892837",
+    "answer": {
+      "section": "1026.13",
+      "quote": "(3) A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.",
+      "reason": "Complainant describes a credit card charge for a hotel room they say was never stayed in or delivered as agreed."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "efc06abad3762a9f0cb804daeb5fc3c836ebe459543e91e4cd285f3e2e275d5f",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1026.13\", \"quote\": \"A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.\", \"reason\": \"Credit card (Discover) charge for a watch bought with 2-day shipping. Item was not delivered as agreed (arrived about 2+ weeks late, sent regular service), and the consumer returned it, so the charge fits the not-delivered-as-agreed billing error.\"}",
+    "latency_ms": 23282.76,
+    "id": "2893914",
+    "answer": {
+      "section": "1026.13",
+      "quote": "A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.",
+      "reason": "Credit card (Discover) charge for a watch bought with 2-day shipping. Item was not delivered as agreed (arrived about 2+ weeks late, sent regular service), and the consumer returned it, so the charge fits the not-delivered-as-agreed billing error."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "97724c1492d8a93415cc1483877360e9183237d059383a75161993dd6c7a8ccb",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "```json\n{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint is a credit card dispute over a rental car damage charge that the consumer says is unjustified. It does not match any enumerated 1026.13(a) billing error type (unauthorized use, undelivered or unaccepted goods or services, payment or computational error, or a periodic statement failure). Section 1005.11 does not apply because this is a credit card account, not an electronic fund transfer.\"}\n```",
+    "latency_ms": 22552.95,
+    "id": "2893942",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint is a credit card dispute over a rental car damage charge that the consumer says is unjustified. It does not match any enumerated 1026.13(a) billing error type (unauthorized use, undelivered or unaccepted goods or services, payment or computational error, or a periodic statement failure). Section 1005.11 does not apply because this is a credit card account, not an electronic fund transfer."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "3dfc8045fd012a28b745fca68fae188407aeef51342c23df8c5a35978a943e93",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1026.13\", \"quote\": \"A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.\", \"reason\": \"The complaint describes unauthorized charges on the consumer's credit card, which the card issuer cancelled, and disputes those charges.\"}",
+    "latency_ms": 20451.17,
+    "id": "2893953",
+    "answer": {
+      "section": "1026.13",
+      "quote": "A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.",
+      "reason": "The complaint describes unauthorized charges on the consumer's credit card, which the card issuer cancelled, and disputes those charges."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "3fc031eb74378ae237e1237152e46be7540ca4db7c2fedafdadfe3bccb726f4e",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\":\"none\",\"quote\":\"\",\"reason\":\"The complaint describes card charges the consumer chose to make to a third party for a recovery fee. It does not describe a charge the consumer did not make, a statement error, or an unaccepted or undelivered purchase within the candidate 1026.13(a) categories. It also does not describe an electronic fund transfer error under 1005.11.\"}",
+    "latency_ms": 23544.37,
+    "id": "2893999",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes card charges the consumer chose to make to a third party for a recovery fee. It does not describe a charge the consumer did not make, a statement error, or an unaccepted or undelivered purchase within the candidate 1026.13(a) categories. It also does not describe an electronic fund transfer error under 1005.11."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "b89623852277d8a858f5288874ec1af319ba5cf0f1a850cb7bf2b1a35d778b94",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "```json\n{\"section\": \"1026.13\", \"quote\": \"A reflection on a periodic statement of the creditor's failure to credit properly a payment or other credit issued to the consumer's account.\", \"reason\": \"The complaint describes a payment sent to the credit card issuer (American Express) that was reportedly cashed but never credited to the account. That fits the failure-to-credit-a-payment billing error. A convenience check is not an electronic fund transfer, so 1005.11 does not apply.\"}\n```",
+    "latency_ms": 20226.94,
+    "id": "2894014",
+    "answer": {
+      "section": "1026.13",
+      "quote": "A reflection on a periodic statement of the creditor's failure to credit properly a payment or other credit issued to the consumer's account.",
+      "reason": "The complaint describes a payment sent to the credit card issuer (American Express) that was reportedly cashed but never credited to the account. That fits the failure-to-credit-a-payment billing error. A convenience check is not an electronic fund transfer, so 1005.11 does not apply."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "6f0a032d565106c224d4053d36ed7bb878b722f3d258ecd5480339e4bbfa59f6",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint concerns an unauthorized credit inquiry on the consumer's credit report, not an electronic fund transfer and not a billing error reflected on a periodic statement of an extension of credit. Neither candidate section covers it.\"}",
+    "latency_ms": 19227.36,
+    "id": "2894017",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint concerns an unauthorized credit inquiry on the consumer's credit report, not an electronic fund transfer and not a billing error reflected on a periodic statement of an extension of credit. Neither candidate section covers it."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "7fb795f08264ec3bb1b3b9adc6a86e4a3a93f139482cb48dc5aeb8ca52cbe58d",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint is about a convenience check drawn on a credit card that the consumer says a third party cashed without crediting their other card. It does not clearly describe a credit card billing error under 1026.13(a), since Chase posted the check as cashed and the dispute is with the payee, not a creditor error. It also does not describe an electronic fund transfer or account error under 1005.11.\"}",
+    "latency_ms": 22998.64,
+    "id": "2894022",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint is about a convenience check drawn on a credit card that the consumer says a third party cashed without crediting their other card. It does not clearly describe a credit card billing error under 1026.13(a), since Chase posted the check as cashed and the dispute is with the payee, not a creditor error. It also does not describe an electronic fund transfer or account error under 1005.11."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "eaabbb9ea1216fb0fa0543dc5d3b0feaeb47070b199355fd50ce0d02ddb9ce49",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint is a quality dispute: the consumer bought chicken that was rotten, and the store refused a refund. The charge was for goods the consumer received and opened, and the complaint does not describe an unauthorized use, an unidentified charge, an incorrect posting, or goods not delivered as agreed. That does not clearly match any billing error in 1026.13(a), and it is not an electronic fund transfer or account error under 1005.11(a).\"}",
+    "latency_ms": 22113.4,
+    "id": "2893713",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint is a quality dispute: the consumer bought chicken that was rotten, and the store refused a refund. The charge was for goods the consumer received and opened, and the complaint does not describe an unauthorized use, an unidentified charge, an incorrect posting, or goods not delivered as agreed. That does not clearly match any billing error in 1026.13(a), and it is not an electronic fund transfer or account error under 1005.11(a)."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "5a7efc31bed14ab6aa87bce13a97ab71bcf1cf455243298d5768f499c9a407da",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1026.13\", \"quote\": \"A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.\", \"reason\": \"Credit card (Capital One) statement charge disputed as wrong in amount: consumer says the agreed gas charge was $35.00 but $100.00 was billed, and the gas delivered does not match the consumer's stated fill. This is the closest enumerated category; it is a fit by inference, not an exact match.\"}",
+    "latency_ms": 28809.29,
+    "id": "2894186",
+    "answer": {
+      "section": "1026.13",
+      "quote": "A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.",
+      "reason": "Credit card (Capital One) statement charge disputed as wrong in amount: consumer says the agreed gas charge was $35.00 but $100.00 was billed, and the gas delivered does not match the consumer's stated fill. This is the closest enumerated category; it is a fit by inference, not an exact match."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "173a4c2cb2b705435212d877cd57891c6a8ad985c4b918168a999f99377c1e9b",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "```json\n{\"section\": \"1026.13\", \"quote\": \"A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.\", \"reason\": \"The complaint describes a charge of $13,000 for legal services paid on a USAA Visa credit card, where the attorney did not complete the contracted work, and the consumer disputed it as services not rendered.\"}\n```",
+    "latency_ms": 24609.21,
+    "id": "2894218",
+    "answer": {
+      "section": "1026.13",
+      "quote": "A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.",
+      "reason": "The complaint describes a charge of $13,000 for legal services paid on a USAA Visa credit card, where the attorney did not complete the contracted work, and the consumer disputed it as services not rendered."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "93f19856a7c7022c6511e4e343a08b1f22b2f51200904e25007e849d3a87eac8",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1005.11\", \"quote\": \"The consumer's request for documentation required by § 1005.9 or § 1005.10(a) or for additional information or clarification concerning an electronic fund transfer, including a request the consumer makes to determine whether an error exists under paragraphs (a)(1)(i) through (vi) of this section.\", \"reason\": \"Complaint describes a preauthorized $1500 debit that cleared a checking account (an electronic fund transfer), disputed through the bank's claim process, and requests documentation of the investigation outcome. No credit card billing error is described.\"}",
+    "latency_ms": 25292.68,
+    "id": "2894243",
+    "answer": {
+      "section": "1005.11",
+      "quote": "The consumer's request for documentation required by § 1005.9 or § 1005.10(a) or for additional information or clarification concerning an electronic fund transfer, including a request the consumer makes to determine whether an error exists under paragraphs (a)(1)(i) through (vi) of this section.",
+      "reason": "Complaint describes a preauthorized $1500 debit that cleared a checking account (an electronic fund transfer), disputed through the bank's claim process, and requests documentation of the investigation outcome. No credit card billing error is described."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "b4d96a18541f0925bbd7f9c9618b6709a5045e5e5b8c34955e5fb6befc6072d0",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\":\"none\",\"quote\":\"\",\"reason\":\"The complaint describes a dispute over a merchant transaction with a provisional credit that was reversed, plus difficulty faxing documents. It does not clearly describe an electronic fund transfer or account error, and it does not clearly describe a credit card billing error on a periodic statement. Neither candidate section clearly applies.\"}",
+    "latency_ms": 24077.08,
+    "id": "2894991",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes a dispute over a merchant transaction with a provisional credit that was reversed, plus difficulty faxing documents. It does not clearly describe an electronic fund transfer or account error, and it does not clearly describe a credit card billing error on a periodic statement. Neither candidate section clearly applies."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "79bf46466c7c90d72bc30da4649355e88de23b948b94d27105eef196588bf763",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1026.13\", \"quote\": \"A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.\", \"reason\": \"The consumer disputed a charge with Chase for a product they say they agreed to try for 30 days with free returns, then tried to return, and the merchant refused. That is a dispute over property not accepted or not delivered as agreed. The narrative does not name the account type, but it refers to a Chase statement and a disputed charge that Chase honored for the merchant.\"}",
+    "latency_ms": 24853.79,
+    "id": "2895997",
+    "answer": {
+      "section": "1026.13",
+      "quote": "A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.",
+      "reason": "The consumer disputed a charge with Chase for a product they say they agreed to try for 30 days with free returns, then tried to return, and the merchant refused. That is a dispute over property not accepted or not delivered as agreed. The narrative does not name the account type, but it refers to a Chase statement and a disputed charge that Chase honored for the merchant."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "bf405646cf9c2ba06e4a7942a764edd07c833a64a2abb0a722719b75bb01bf12",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1026.13\", \"quote\": \"(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.\", \"reason\": \"The complaint describes a fraudulent $120.00 charge on a Bank of America credit card, which is a credit card billing error. The consumer disputed it, a refund was ordered, and the refund was not credited.\"}",
+    "latency_ms": 24343.62,
+    "id": "2896145",
+    "answer": {
+      "section": "1026.13",
+      "quote": "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.",
+      "reason": "The complaint describes a fraudulent $120.00 charge on a Bank of America credit card, which is a credit card billing error. The consumer disputed it, a refund was ordered, and the refund was not credited."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "6dea645c28f8c604255a1ce4bbb96917bbd53d5cb26b9e6449fe49844fe6a79e",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint concerns a mortgage loan modification denial, a repayment plan, negative equity, and property repair. It does not describe an electronic fund transfer or account error (1005.11), and it does not describe a credit card billing error (1026.13).\"}",
+    "latency_ms": 17762.16,
+    "id": "3109824",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint concerns a mortgage loan modification denial, a repayment plan, negative equity, and property repair. It does not describe an electronic fund transfer or account error (1005.11), and it does not describe a credit card billing error (1026.13)."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "36c34d083b9fc8bcc6a74886b6baa28c905097ade5ae19f6edcbaf41c0408b22",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes a lockout, eviction, loss of personal property, and foreclosure by a mortgage servicer. It does not describe an unauthorized or incorrect electronic fund transfer or account error (1005.11), or a credit card billing error reflected on a periodic statement (1026.13).\"}",
+    "latency_ms": 19288.55,
+    "id": "4013536",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes a lockout, eviction, loss of personal property, and foreclosure by a mortgage servicer. It does not describe an unauthorized or incorrect electronic fund transfer or account error (1005.11), or a credit card billing error reflected on a periodic statement (1026.13)."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "4336ec28189abd96312050544382e8ae6b16dc791f4cbd4a50bb8d6f353e384d",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint concerns debt validation under the FDCPA and Texas law, plus collector reporting to credit bureaus. It does not describe an EFT error (1005.11) or a credit card billing error on a periodic statement (1026.13).\"}",
+    "latency_ms": 19320.21,
+    "id": "3305406",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint concerns debt validation under the FDCPA and Texas law, plus collector reporting to credit bureaus. It does not describe an EFT error (1005.11) or a credit card billing error on a periodic statement (1026.13)."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "3bdc4b9307abd2812aeb86ca9574563c6ef8afb59482cd17bf1784744d3b850e",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint concerns a mortgage rate lock and an unauthorized credit pull by a mortgage lender. It does not describe an electronic fund transfer or account error under 1005.11, nor a credit card billing error reflected on a periodic statement under 1026.13.\"}",
+    "latency_ms": 19119.46,
+    "id": "3401596",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint concerns a mortgage rate lock and an unauthorized credit pull by a mortgage lender. It does not describe an electronic fund transfer or account error under 1005.11, nor a credit card billing error reflected on a periodic statement under 1026.13."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "d5a6a96f7297adde432d256092e49fbbd322dcbfcf7f480d8bef2e3d5f560ffd",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "```json\n{\"section\": \"1005.11\", \"quote\": \"(ii) An incorrect electronic fund transfer to or from the consumer's account;\", \"reason\": \"The complaint describes recurring monthly charges of $66.00 to the consumer's debit card for services never provided, which is an incorrect electronic fund transfer from the account.\"}\n```",
+    "latency_ms": 19573.25,
+    "id": "3252713",
+    "answer": {
+      "section": "1005.11",
+      "quote": "(ii) An incorrect electronic fund transfer to or from the consumer's account;",
+      "reason": "The complaint describes recurring monthly charges of $66.00 to the consumer's debit card for services never provided, which is an incorrect electronic fund transfer from the account."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "cc73b16eb60410c521183aa30dfec83720dc990da29d7924a1a04646ddeb6a6d",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint concerns student loan disbursements reported to a credit report, not an electronic fund transfer or account error under 1005.11, and not a credit card billing error under 1026.13.\"}",
+    "latency_ms": 17578.51,
+    "id": "3731668",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint concerns student loan disbursements reported to a credit report, not an electronic fund transfer or account error under 1005.11, and not a credit card billing error under 1026.13."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "fd7bdde16782f784a963087e8a840d121494c37e7492f48354953e672b928a9e",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1005.11\", \"quote\": \"(i) An unauthorized electronic fund transfer;\", \"reason\": \"The complaint describes an unauthorized $250.00 withdrawal from the consumer's checking account, which fits the unauthorized electronic fund transfer error in 1005.11(a)(1)(i). It does not describe a credit card billing error, so 1026.13 does not apply.\"}",
+    "latency_ms": 18480.74,
+    "id": "3003880",
+    "answer": {
+      "section": "1005.11",
+      "quote": "(i) An unauthorized electronic fund transfer;",
+      "reason": "The complaint describes an unauthorized $250.00 withdrawal from the consumer's checking account, which fits the unauthorized electronic fund transfer error in 1005.11(a)(1)(i). It does not describe a credit card billing error, so 1026.13 does not apply."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "56ce08c32b71a66e1c6b42f03658f16eb1356b02fd540b341f2f6e6d0db8b966",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes a payday loan contract the consumer does not recall receiving, not an unauthorized or incorrect electronic fund transfer, account error, or credit card periodic-statement billing error.\"}",
+    "latency_ms": 19563.63,
+    "id": "4067660",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes a payday loan contract the consumer does not recall receiving, not an unauthorized or incorrect electronic fund transfer, account error, or credit card periodic-statement billing error."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "be8218c5c3fc81d53a6988b06a3835ed237cfd4a8dcee044592430029e44db36",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint concerns a mortgage loan, which is neither a credit card account (1026.13 covers credit card billing errors) nor clearly an electronic fund transfer or account error under 1005.11. It describes misposted mortgage payments, reversals, and a bank NSF fee, but does not clearly describe an electronic fund transfer.\"}",
+    "latency_ms": 23090.97,
+    "id": "2892141",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint concerns a mortgage loan, which is neither a credit card account (1026.13 covers credit card billing errors) nor clearly an electronic fund transfer or account error under 1005.11. It describes misposted mortgage payments, reversals, and a bank NSF fee, but does not clearly describe an electronic fund transfer."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "3847c43ea760885cc3d158c0566948fc579e7d19926dfd18578c350d5520f340",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint concerns a mortgage payment misapplied to principal and escrow with a late fee, not an electronic fund transfer or a credit card billing error. Neither candidate section clearly applies.\"}",
+    "latency_ms": 23911.39,
+    "id": "2892145",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint concerns a mortgage payment misapplied to principal and escrow with a late fee, not an electronic fund transfer or a credit card billing error. Neither candidate section clearly applies."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "02dee24cbd6c382f766c8fca9ec3f3e553e6c2c936a7c6edf0b7a9a047c3678e",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes Chase closing the consumer's checking and savings accounts and not giving reasons. It does not describe an unauthorized, incorrect, or omitted electronic fund transfer, a receipt error, or an account error under 1005.11. It also does not describe a credit card billing error under 1026.13.\"}",
+    "latency_ms": 22627.12,
+    "id": "2892127",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes Chase closing the consumer's checking and savings accounts and not giving reasons. It does not describe an unauthorized, incorrect, or omitted electronic fund transfer, a receipt error, or an account error under 1005.11. It also does not describe a credit card billing error under 1026.13."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "13e0ac873a18ee8f93ba68bf67c7f7ec286c1459a6cb17121ebcd82afd1daaa7",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\":\"none\",\"quote\":\"\",\"reason\":\"The complaint describes a promotional bonus that the website wrongly showed as expired. It is not an unauthorized or incorrect electronic fund transfer, an account error under 1005.11, or a credit card billing error under 1026.13.\"}",
+    "latency_ms": 22321.69,
+    "id": "2892109",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes a promotional bonus that the website wrongly showed as expired. It is not an unauthorized or incorrect electronic fund transfer, an account error under 1005.11, or a credit card billing error under 1026.13."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "b59d6d5839a2af41c716eb558c087a66a372617da459e4eaa1c0493bd5a58353",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes a promised cash bonus for opening and funding a Citi Priority Checking account that was not deposited after 90 days. It does not describe an unauthorized or incorrect electronic fund transfer, an EFT omitted from a statement, or an ATM or computational error under 1005.11. It also does not describe a credit card billing error under 1026.13, since no extension of credit or periodic-statement charge is disputed.\"}",
+    "latency_ms": 22885.24,
+    "id": "2892187",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes a promised cash bonus for opening and funding a Citi Priority Checking account that was not deposited after 90 days. It does not describe an unauthorized or incorrect electronic fund transfer, an EFT omitted from a statement, or an ATM or computational error under 1005.11. It also does not describe a credit card billing error under 1026.13, since no extension of credit or periodic-statement charge is disputed."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "54996cfe8847d664acde5b5280a583fe1720c8f8b3036d6713fdc01715cfe741",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "```json\n{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint is a dispute over a checking account sign-up bonus: whether the account open date met the promotion's eligibility window. It does not describe an unauthorized or incorrect electronic fund transfer, an omitted transfer on a statement, or an incorrect ATM amount (1005.11), and it does not describe a credit card billing error on a periodic statement (1026.13).\"}\n```",
+    "latency_ms": 24846.0,
+    "id": "2892279",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint is a dispute over a checking account sign-up bonus: whether the account open date met the promotion's eligibility window. It does not describe an unauthorized or incorrect electronic fund transfer, an omitted transfer on a statement, or an incorrect ATM amount (1005.11), and it does not describe a credit card billing error on a periodic statement (1026.13)."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "ef438d34c4ab619a342f53d00f772b857fb8c60ee12d224443d035abfc505125",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint is a dispute over airline change-fee policy and fare difference for a ticket exchange. It does not describe an erroneous charge on a periodic statement, a billing error under 1026.13, or an unauthorized or incorrect electronic fund transfer under 1005.11. The AMEX payment is described only as the payment method.\"}",
+    "latency_ms": 28098.94,
+    "id": "2892302",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint is a dispute over airline change-fee policy and fare difference for a ticket exchange. It does not describe an erroneous charge on a periodic statement, a billing error under 1026.13, or an unauthorized or incorrect electronic fund transfer under 1005.11. The AMEX payment is described only as the payment method."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "90ed7237384ac6dc4cef7a5ee7795270761115bc94ce80d388ab1f01e0d2b818",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint concerns credit card preapproval mailings sent to a deceased person, not a billing error reflected on a periodic statement (1026.13) or an electronic fund transfer or account error (1005.11).\"}",
+    "latency_ms": 25589.6,
+    "id": "2892301",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint concerns credit card preapproval mailings sent to a deceased person, not a billing error reflected on a periodic statement (1026.13) or an electronic fund transfer or account error (1005.11)."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "e3e5796387b64b741caf46b7010665941a9f6333a76bfef36b93b0a898e5eeac",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"1005.11\", \"quote\": \"Upon debiting a provisionally credited amount, the financial institution shall:\", \"reason\": \"The complaint concerns debit card claims, which are electronic fund transfers, and says the bank found in the consumer's favor and then reversed the result. That matches the provisional-credit debiting rule in 1005.11(d)(2). The credit-reporting complaint itself is not addressed by this section.\"}",
+    "latency_ms": 26361.15,
+    "id": "2893322",
+    "answer": {
+      "section": "1005.11",
+      "quote": "Upon debiting a provisionally credited amount, the financial institution shall:",
+      "reason": "The complaint concerns debit card claims, which are electronic fund transfers, and says the bank found in the consumer's favor and then reversed the result. That matches the provisional-credit debiting rule in 1005.11(d)(2). The credit-reporting complaint itself is not addressed by this section."
+    },
+    "valid": true,
+    "validation": "verbatim quote matched fetched eCFR text"
+  },
+  {
+    "cache_hash": "0efb7b0fafb55ee691cbb65536d736972782ccbd131ce1dda330691186cfa213",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint concerns a disputed promotional offer (bonus miles not awarded after a changed offer during application). It does not describe a reflection on a periodic statement of an extension of credit matching any billing error category in 1026.13(a). It also does not describe an electronic fund transfer or account error under 1005.11.\"}",
+    "latency_ms": 21675.0,
+    "id": "2893333",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint concerns a disputed promotional offer (bonus miles not awarded after a changed offer during application). It does not describe a reflection on a periodic statement of an extension of credit matching any billing error category in 1026.13(a). It also does not describe an electronic fund transfer or account error under 1005.11."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "2b6b05da5c6a132d3a6d08158f3edabd3e544afc5ef4de8906f0b55b0975b585",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint concerns a credit card application, duplicate decline letters, an account closure, and credit report damage. It does not describe a billing error reflected on a periodic statement (1026.13) or an electronic fund transfer error (1005.11).\"}",
+    "latency_ms": 23985.73,
+    "id": "2893353",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint concerns a credit card application, duplicate decline letters, an account closure, and credit report damage. It does not describe a billing error reflected on a periodic statement (1026.13) or an electronic fund transfer error (1005.11)."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  },
+  {
+    "cache_hash": "e0e926250b7536a3ea52240782b535fe5aa8f35f93b1e47b1dff8fde3a5ca212",
+    "model": "claude-haiku-5-5",
+    "recorded_date": "2026-12-24",
+    "raw": "{\"section\": \"none\", \"quote\": \"\", \"reason\": \"The complaint describes merchant-services fees, unwanted loan offers, and account closures. It does not describe an unauthorized or incorrect electronic fund transfer (1005.11) or a credit card billing error (1026.13).\"}",
+    "latency_ms": 24801.06,
+    "id": "2893409",
+    "answer": {
+      "section": "none",
+      "quote": "",
+      "reason": "The complaint describes merchant-services fees, unwanted loan offers, and account closures. It does not describe an unauthorized or incorrect electronic fund transfer (1005.11) or a credit card billing error (1026.13)."
+    },
+    "valid": true,
+    "validation": "refusal has no quote"
+  }
+]

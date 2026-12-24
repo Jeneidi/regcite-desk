@@ -1,26 +1,27 @@
 # RegCite Desk
 
-An AI agent that retrieves the federal rule for a CFPB complaint, quotes fetched eCFR text verbatim, or refuses to cite when the evidence does not fit.
+A classifier for bank complaints. It chooses one of two federal regulations or neither. Code checks each quote against the selected section.
 
-Live demo: https://regcite-desk.mjeneidi.com
+[Try the demo](https://regcite-desk.mjeneidi.com)
 
-## The problem
+## Results
 
-Banks route complaints and disputes under Regulation E and Regulation Z deadlines. An LLM that paraphrases a regulation incorrectly or invents a rule can turn a routing shortcut into a compliance incident.
+With the complaint narrative alone, Claude Haiku 5.5 matched **35 of 60 labels (58.3%)**. Tuned BM25 matched **21 of 60 (35%)** using the same complaint text. The cutoff was tuned on these 60 cases, which favors BM25.
 
-## The result
+The earlier model run matched **45 of 60 (75%)**. It also saw Product and Issue, two fields used to assign the labels. BM25 never saw those fields. The two runs took place on different dates, once per condition. We did not measure run-to-run variation or isolate the effect of the extra fields.
 
-On 60 CFPB narratives labeled from the consumer-selected Product, Issue, and Sub-issue fields, the recorded Claude agent reached 75% accuracy versus 35% for a BM25 baseline tuned on these same 60 cases. The threshold-0 BM25 reference reached 33.3%.
-
-The agent recalled 65% of 1005.11 cases, 65% of 1026.13 cases, and 95% of none cases. It reached 100% accuracy on the 10 near-miss none cases, versus 10% for tuned BM25 and 0% for threshold-0 BM25. Retrieval recall at 3 was 100%, and all 29 cited outputs passed the exact substring check. Median model latency was 8801.04 ms and cash cost was $0.00.
+| Complaint input and method | Correct | Accuracy | Invalid outputs |
+|---|---:|---:|---:|
+| [Narrative only, Claude](site/data/narrative_runs.json) | 35/60 | 58.3% | 0 |
+| Narrative only, tuned BM25 | 21/60 | 35% | n/a |
+| Narrative only, BM25 with cutoff 0 | 20/60 | 33.3% | n/a |
+| [Narrative, Product and Issue, Claude](site/data/agent_runs.json) | 45/60 | 75% | 1 |
 
 ## How it works
 
-1. Read public CFPB complaint narratives and the consumer-selected category fields from the official archive.
-2. Map fixed Product, Issue, and Sub-issue combinations to 1005.11, 1026.13, or none, then take the first 20 rows per class with 10 near misses and 10 other-product none cases.
-3. Split two eCFR sections into paragraphs and rank them with BM25.
-4. Ask Claude Haiku 5.5 for closed JSON naming one section, one exact quote, and one reason.
-5. Validate the schema and reject any quote that is not a literal substring of the fetched section before human review.
+1. Map CFPB categories to 1005.11, 1026.13 or `none`. Take 20 [cases](site/data/eval_cases.json) per class. The 20 labeled `none` include 10 near misses and 10 complaints about other products.
+2. Give Claude the narrative and [both full sections](site/data/regulations.json) in one prompt. The baseline separately ranks paragraphs with BM25. Its ranking never changes the prompt.
+3. Require a section, quote and reason. A citation must contain an exact substring of the selected section. A valid `none` needs an empty quote. A matching quote can still be irrelevant.
 
 ## Data and license
 
@@ -49,36 +50,40 @@ Each case carries the label basis: `consumer-selected CFPB issue category mapped
 
 ## Evaluation method
 
-The evaluation has 20 cases per class. The baseline ranks the two sections with BM25 and returns none when the top score is at or below a cutoff. The tuned cutoff is `17.42344988843139`, selected to maximize baseline accuracy on these same 60 cases. This test-set tuning flatters the baseline. The threshold-0 version is reported separately for reference.
+BM25 chooses the section with the highest paragraph score. It returns `none` at or below the cutoff. The best cutoff on this sample was `17.42344988843139`. Recall at 3 cannot fail here. Ranking returns one result per section and there are only two sections.
 
-| Metric | Agent | Tuned BM25 | Threshold-0 BM25 |
-|---|---:|---:|---:|
-| Overall accuracy | 75% | 35% | 33.3% |
-| Recall, 1005.11 | 65% | 70% | 75% |
-| Recall, 1026.13 | 65% | 25% | 25% |
-| Recall, none | 95% | 10% | 0% |
-| Near-miss none accuracy | 100% | 10% | 0% |
+| Metric | Narrative only, Claude | Tuned BM25 | BM25 cutoff 0 | Claude with Product and Issue |
+|---|---:|---:|---:|---:|
+| Recall, 1005.11 | 40% | 70% | 75% | 65% |
+| Recall, 1026.13 | 50% | 25% | 25% | 65% |
+| Recall, none | 85% | 10% | 0% | 95% |
+| Near-miss none accuracy | 90% | 10% | 0% | 100% |
 
-Supporting metrics: retrieval recall at 3 was 100%, verbatim quote rate was 100% (29/29 cited outputs), median latency was 8801.04 ms, and cash cost was $0.00. The prompt stayed at `full-section-v2`, and the final corrected run used 2 new Claude CLI calls with 58 cached responses. No prompt revision was needed.
+Invalid JSON, schema failures and failed quote checks count as errors, even on `none` cases. The quote check excludes only valid refusals. It passed for 24/24 in the narrative run and 29/30 in the earlier run. The earlier run had 29 matching citations and one schema failure on complaint 2893942. The [archived metrics](site/data/metrics.json) counted that failure as a refusal and reported 29/29 citations. The label was 1026.13, so the error leaves accuracy unchanged.
+
+The runner accepts a JSON object inside a Markdown JSON fence, as the earlier runner did. Eight narrative responses used fences. Requiring bare JSON would give 30/60 (50%) with eight errors. The earlier file stores parsed answers, so we cannot check its original formatting.
 
 ## How to run
+
+The fixtures are checked in. Tests need no provider key or model call.
 
 ```bash
 uv venv .venv --python 3.11
 uv pip install --python .venv/bin/python -r requirements.txt
-./.venv/bin/python scripts/prepare_data.py
-./.venv/bin/python scripts/run_eval.py
 ./.venv/bin/python -m pytest -q
+./.venv/bin/python scripts/run_eval.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 ```
 
-The raw archives are ignored by git. `scripts/prepare_data.py` rebuilds the small JSON fixtures after the source archives are downloaded into `raw/`. LLM responses are cached in `site/data/llm_cache/` so evaluation reruns do not spend another call.
+The runner reuses the raw responses in `site/data/narrative_runs.json` when the full prompt and model match. To collect fresh responses, move that file aside first. Cache misses require an authenticated Claude CLI. The runner allows six calls at once and up to three attempts per case with a 90-second timeout per attempt. If the CLI keeps failing, the run stops without replacing the results.
+
+To rebuild the fixtures, put the source archives in `raw/` and run `scripts/prepare_data.py` with the same Python environment.
 
 ## Limitations
 
-The labels are consumer-selected CFPB categories, not a lawyer's judgment about whether a complaint describes a legal violation. CFPB complaint narratives are unverified allegations and represent one side of an issue. The corpus covers only 12 CFR 1005.11 and 12 CFR 1026.13, not every provision in Parts 1005 and 1026. Every result still needs human review.
+Labels reflect consumer-selected categories. They do not establish legal liability. The narratives are unverified accounts from one side of a dispute. Coverage is limited to 12 CFR 1005.11 and 1026.13. A person should review each decision.
 
-The site default uses committed recorded JSON and needs no key. The live BYOK path stores a provider key only in sessionStorage and was browser-checked in its no-key state. The corrected run itself used no paid API and no `api.openai.com` call. Two overlapping discarded evaluation attempts were started before the none split was corrected, consuming 76 Claude CLI calls combined; the final corrected run added 2, for 78 CLI calls in this fix. No prompt revision was made.
+The eight saved examples use the October 12, 2026 run with Product and Issue. The December 24, 2026 narrative run used the same model through Claude Code. The optional live demo sends the narrative-only prompt to Anthropic or OpenAI. Neither live API was tested or scored. The browser stores the key in sessionStorage.
 
 ## Credits
 

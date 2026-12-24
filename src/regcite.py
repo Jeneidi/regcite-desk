@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field, ValidationError
+from pydantic import BaseModel, ConfigDict, Field
 from rank_bm25 import BM25Okapi
 
 
@@ -89,12 +89,7 @@ def validate_answer(answer: AgentAnswer, regulations: list[dict]) -> tuple[bool,
 def parse_answer(raw: str) -> AgentAnswer:
     """Parse the CLI result without accepting markdown or extra keys."""
 
-    value = json.loads(raw)
-    if not isinstance(value, dict):
-        raise ValidationError.from_exception_data(
-            "AgentAnswer", [{"type": "model_type", "loc": (), "input": value}]
-        )
-    return AgentAnswer.model_validate(value)
+    return AgentAnswer.model_validate(json.loads(raw))
 
 
 def load_json(path: str | Path):
@@ -123,11 +118,12 @@ def _near_miss_accuracy(gold_cases: list[dict], predictions: dict[str, str]) -> 
 
 
 def _best_baseline_threshold(gold_cases: list[dict], index: RegulationIndex) -> tuple[float, dict[str, str]]:
-    scores = [index.retrieve(case["narrative"], top_k=1)[0]["score"] for case in gold_cases]
-    candidates = sorted({0.0, *scores})
+    best = {case["id"]: index.retrieve(case["narrative"], top_k=1)[0] for case in gold_cases}
+    candidates = {0.0, *(hit["score"] for hit in best.values())}
     scored = []
     for threshold in candidates:
-        predictions = {case["id"]: index.top_section(case["narrative"], threshold=threshold) for case in gold_cases}
+        predictions = {key: hit["section"] if hit["score"] > threshold else SECTION_NONE
+                       for key, hit in best.items()}
         scored.append((threshold, _accuracy(gold_cases, predictions), predictions))
     threshold, _, predictions = max(scored, key=lambda item: (item[1], -item[0]))
     return threshold, predictions
@@ -138,8 +134,7 @@ def evaluate(gold_cases: list[dict], predicted: list[dict], index: RegulationInd
 
     gold_by_id = {case["id"]: case for case in gold_cases}
     correct = 0
-    positive_total = 0
-    recall_at_3 = 0
+    failures = 0
     verbatim_total = 0
     verbatim_ok = 0
     latencies = []
@@ -148,15 +143,15 @@ def evaluate(gold_cases: list[dict], predicted: list[dict], index: RegulationInd
     for item in predicted:
         case = gold_by_id[item["id"]]
         gold = case["gold_section"]
-        answer = AgentAnswer.model_validate(item["answer"])
-        retrieved = item["retrieved"]
-        predicted_section = answer.section if item["valid"] else SECTION_NONE
+        if item["valid"]:
+            predicted_section = AgentAnswer.model_validate(item["answer"]).section
+        else:
+            predicted_section = "error"
+            failures += 1
         agent_predictions[case["id"]] = predicted_section
         correct += predicted_section == gold
-        if gold != SECTION_NONE:
-            positive_total += 1
-            recall_at_3 += gold in {row["section"] for row in retrieved}
-        if answer.section != SECTION_NONE:
+        # Only a valid refusal is exempt from the quote check.
+        if predicted_section != SECTION_NONE:
             verbatim_total += 1
             verbatim_ok += item["valid"]
         latencies.append(float(item["latency_ms"]))
@@ -187,11 +182,10 @@ def evaluate(gold_cases: list[dict], predicted: list[dict], index: RegulationInd
             "baseline_tuned": _near_miss_accuracy(gold_cases, tuned_predictions),
             "baseline_threshold0": _near_miss_accuracy(gold_cases, threshold0_predictions),
         },
-        "retrieval_recall_at_3": recall_at_3 / positive_total if positive_total else 0.0,
-        "verbatim_quote_rate": verbatim_ok / verbatim_total if verbatim_total else 1.0,
+        "failures": failures,
+        "verbatim_quote_rate": verbatim_ok / verbatim_total if verbatim_total else None,
         "verbatim_quote_count": verbatim_ok,
         "verbatim_quote_total": verbatim_total,
         "median_latency_ms": median_latency,
-        "cash_cost_usd": 0.0,
         "rows": rows,
     }

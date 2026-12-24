@@ -13,18 +13,6 @@ function formatNumber(value) {
   return new Intl.NumberFormat("en-US").format(value);
 }
 
-function simpleTokens(text) {
-  return text.toLowerCase().match(/[a-z0-9]+/g) || [];
-}
-
-function rankParagraphs(complaint, regulations) {
-  const query = new Set(simpleTokens(complaint));
-  return regulations.flatMap((regulation) => regulation.paragraphs.map((paragraph) => {
-    const overlap = simpleTokens(paragraph).filter((token) => query.has(token)).length;
-    return { section: regulation.section, paragraph, score: overlap };
-  })).sort((a, b) => b.score - a.score).slice(0, 3);
-}
-
 function renderCase(caseId) {
   const index = state.cases.findIndex((item) => item.id === caseId);
   const caseItem = state.cases[index] || state.cases[0];
@@ -34,13 +22,13 @@ function renderCase(caseId) {
   const reviewed = state.reviewed.has(caseItem.id);
   $("#case-meta").innerHTML = [caseItem.product, caseItem.issue, `Complaint ${caseItem.id}`].map((item) => `<li>${escapeHtml(item)}</li>`).join("");
   $("#case-narrative").textContent = caseItem.narrative;
-  $("#case-answer").textContent = isRefusal ? "No rule applies" : ruleName(run.answer.section);
+  $("#case-answer").textContent = isRefusal ? "Neither section selected" : ruleName(run.answer.section);
   $("#case-reason").textContent = run.answer.reason;
   const quote = $("#case-quote");
-  quote.textContent = isRefusal ? "The AI found no rule that fits this complaint, so it did not quote one." : run.answer.quote;
+  quote.textContent = isRefusal ? "The classifier returned none with an empty quote." : run.answer.quote;
   quote.className = `case-quote ${isRefusal ? "" : run.valid ? "is-pass" : "is-fail"}`;
   const badge = $("#review-badge");
-  badge.textContent = reviewed ? "APPROVED" : (isRefusal ? "NO RULE APPLIES" : "QUOTE CHECKED");
+  badge.textContent = reviewed ? "APPROVED" : (isRefusal ? "NO SECTION" : "QUOTE CHECKED");
   badge.className = `stamp ${isRefusal && !reviewed ? "open" : ""}`;
   $("#review-button").textContent = reviewed ? "Approved" : "Approve";
   $("#review-button").disabled = reviewed;
@@ -65,22 +53,43 @@ function getStoredKey(provider) {
   return sessionStorage.getItem(`regcite-${provider}-key`) || "";
 }
 
-async function callProvider(provider, key, complaint, retrieved) {
-  const context = retrieved.map((item) => `SECTION ${item.section}\n${item.paragraph}`).join("\n\n");
-  const instruction = `Return only JSON with exactly section, quote, reason. section must be 1005.11, 1026.13, or none. Copy quote exactly from the provided eCFR text or use an empty quote for none. Complaint: ${complaint}\n\nECRF TEXT:\n${context}`;
+function promptFor(complaint, regulations) {
+  const candidates = regulations.map((rule) => `SECTION ${rule.section}\n${rule.paragraphs.join("\n")}`).join("\n\n");
+  return `You are a compliance triage assistant. You are not a lawyer and must not invent a rule.
+Return only one JSON object with exactly these keys: section, quote, reason.
+section must be exactly 1005.11, 1026.13, or none.
+Use only the candidate eCFR paragraphs below. Choose 1005.11 only when the complaint clearly describes an electronic fund transfer or account error. Choose 1026.13 only when it clearly describes a credit card billing error. Otherwise choose none.
+When citing a section, copy one complete sentence or paragraph exactly from that candidate text, including punctuation. When refusing, quote must be the empty string.
+Complaint narrative: ${complaint}
+
+Candidate eCFR text:
+${candidates}
+`;
+}
+
+function parseResponse(raw) {
+  const text = raw.trim();
+  return JSON.parse(text.startsWith("```json\n") && text.endsWith("\n```") ? text.slice(8, -4) : text);
+}
+
+async function callProvider(provider, key, complaint, regulations) {
+  const instruction = promptFor(complaint, regulations);
   if (provider === "anthropic") {
-    const response = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", headers: { "content-type": "application/json", "x-api-key": key, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" }, body: JSON.stringify({ model: "claude-3-5-haiku-latest", max_tokens: 500, messages: [{ role: "user", content: instruction }] }) });
+    const response = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", headers: { "content-type": "application/json", "x-api-key": key, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" }, body: JSON.stringify({ model: "claude-haiku-5-5", max_tokens: 500, messages: [{ role: "user", content: instruction }] }) });
     if (!response.ok) throw new Error(`Anthropic returned error ${response.status}. Check your key and the AI company you picked.`);
     const payload = await response.json();
-    return JSON.parse(payload.content?.[0]?.text || "{}");
+    return parseResponse(payload.content?.[0]?.text || "{}");
   }
   const response = await fetch("https://api.openai.com/v1/chat/completions", { method: "POST", headers: { "content-type": "application/json", authorization: `Bearer ${key}` }, body: JSON.stringify({ model: "gpt-4o-mini", temperature: 0, response_format: { type: "json_object" }, messages: [{ role: "user", content: instruction }] }) });
   if (!response.ok) throw new Error(`OpenAI returned error ${response.status}. Check your key and the AI company you picked.`);
   const payload = await response.json();
-  return JSON.parse(payload.choices?.[0]?.message?.content || "{}");
+  return parseResponse(payload.choices?.[0]?.message?.content || "{}");
 }
 
 function verifyQuote(answer, regulations) {
+  if (!answer || Object.keys(answer).sort().join(",") !== "quote,reason,section" ||
+      typeof answer.quote !== "string" || [...answer.quote].length > 700 ||
+      typeof answer.reason !== "string" || [...answer.reason].length > 500) return false;
   if (answer.section === "none") return answer.quote === "";
   const regulation = regulations.find((item) => item.section === answer.section);
   return Boolean(regulation && answer.quote && regulation.paragraphs.join(" ").includes(answer.quote));
@@ -93,16 +102,16 @@ async function runLive() {
   if (!key) return setLiveStatus("Paste your AI account key first, then try again.", "error");
   if (!complaint) return setLiveStatus("Type a complaint first.", "error");
   sessionStorage.setItem(`regcite-${provider}-key`, key);
-  setLiveStatus("Looking up the two rules and asking the AI…");
-  const retrieved = rankParagraphs(complaint, state.regulations);
+  $("#live-output").textContent = "";
+  setLiveStatus("Checking the complaint against both rules…");
   const started = performance.now();
   try {
-    const answer = await callProvider(provider, key, complaint, retrieved);
-    const valid = verifyQuote(answer, state.regulations);
+    const answer = await callProvider(provider, key, complaint, state.regulations);
+    if (!verifyQuote(answer, state.regulations)) throw new Error("The answer failed the format or quote check.");
     const latency = Math.round(performance.now() - started);
-    const section = answer.section === "none" ? "No rule applies" : ruleName(answer.section);
-    setLiveStatus(`${section}. Quote check ${valid ? "passed" : "failed (the quote is not in the rule)"}. Answered in ${formatNumber(latency)} milliseconds. A person should review this before acting.`, valid ? "success" : "error");
-    $("#live-output").innerHTML = `<strong>${escapeHtml(section)}</strong><p>${escapeHtml(answer.quote || "The AI said no rule applies.")}</p><small>${escapeHtml(answer.reason || "No reason given.")}</small>`;
+    const section = answer.section === "none" ? "Neither section selected" : ruleName(answer.section);
+    setLiveStatus(`${section}. Checks passed in ${formatNumber(latency)} milliseconds. A person should review this before acting.`, "success");
+    $("#live-output").innerHTML = `<strong>${escapeHtml(section)}</strong><p>${escapeHtml(answer.quote || "Neither section selected.")}</p><small>${escapeHtml(answer.reason || "No reason given.")}</small>`;
   } catch (error) {
     setLiveStatus(error.message, "error");
   }
