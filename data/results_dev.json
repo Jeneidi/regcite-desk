@@ -52,6 +52,30 @@
    },
    "errors": 6
   },
+  "version_1_forgiven": {
+   "checked": {
+    "correct": 164,
+    "accuracy": 0.781,
+    "interval": [
+     0.7238,
+     0.8381
+    ]
+   },
+   "customer_category": {
+    "correct": 151,
+    "accuracy": 0.719,
+    "interval": [
+     0.6571,
+     0.781
+    ]
+   },
+   "recall": {
+    "1005.11": 0.746,
+    "1026.13": 0.6618,
+    "none": 0.9114
+   },
+   "errors": 0
+  },
   "word_model": {
    "checked": {
     "correct": 173,
@@ -147,6 +171,30 @@
    "interval_by_company": [
     0.0905,
     0.2151
+   ],
+   "companies": 65
+  },
+  "over_version_1_forgiven_checked": {
+   "points": 0.1381,
+   "interval": [
+    0.081,
+    0.1952
+   ],
+   "interval_by_company": [
+    0.0885,
+    0.1815
+   ],
+   "companies": 65
+  },
+  "over_version_1_forgiven_customer_category": {
+   "points": 0.1381,
+   "interval": [
+    0.081,
+    0.1952
+   ],
+   "interval_by_company": [
+    0.0758,
+    0.1918
    ],
    "companies": 65
   },

@@ -49,12 +49,6 @@ def test_metric_math_is_exact():
     assert result["median_latency_ms"] == 30
 
 
-def test_recorded_demo_does_not_ship_eval_labels():
-    recorded = json.loads((ROOT / "site/data/recorded_cases.json").read_text())
-    assert len(recorded) == 8
-    assert all("gold_section" not in case and "label_basis" not in case for case in recorded)
-
-
 def test_cfpb_label_table_maps_categories_without_narrative_regex():
     examples = [
         {"Product": "Credit card or prepaid card", "Issue": "Problem with a purchase shown on your statement"},

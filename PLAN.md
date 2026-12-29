@@ -62,3 +62,17 @@ Version 2 was chosen on the development cases. Claude Haiku records facts (probl
 Development results on 210 core cases, checked labels: version 2 91.9%, version 1 76.7%, word model 82.4%, BM25 47.6%.
 
 Version 1 runs with the same prompt, model and parser as before, from an empty folder with a neutral system prompt. On the original 60 cases this setup matches 37 instead of 35.
+
+## Result
+
+The final test ran once on December 29, 2026. Nothing about version 2 changed afterwards.
+
+| Goal | Result | Met |
+|---|---|---|
+| At least 15 points over version 1, interval above zero | 9.6 points, 5.6 to 13.6 | No on size, yes on interval |
+| At least 80% on checked labels, answering every case | 90.0% | Yes |
+| Gain on customer categories, interval above zero | 10.4 points, 6.4 to 14.2 | Yes |
+
+Version 1 did much better on checked labels (80.4%) than its old 58.3% suggested, which left less room to gain.
+
+One comparison was added after the run: version 1 with its 500-character reply limit waived. It gets 83.3%, and the gain is then 6.7 points (2.9 to 10.4).

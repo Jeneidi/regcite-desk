@@ -28,9 +28,6 @@ mark, .case-quote.is-pass { padding: 0.12em 0.35em; background: var(--ink); colo
 .case-narrative { margin-top: 1rem; overflow-wrap: anywhere; }
 .case-review { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-block: 1.75rem; }
 .case-review .stamp { font-size: clamp(2rem, 1.6rem + 1.6vw, 2.75rem); }
-.retrieved-row { display: flex; justify-content: space-between; gap: 0.25rem 1rem; padding-block: 0.7rem; border-top: 1px solid var(--ink); }
-.retrieved-row strong { font-weight: 650; }
-.retrieved-row span { flex: none; font-variant-numeric: tabular-nums; }
 
 .live { display: grid; gap: 1.25rem; }
 .live .label { margin: 0; }
@@ -50,6 +47,10 @@ mark, .case-quote.is-pass { padding: 0.12em 0.35em; background: var(--ink); colo
   .case { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
 }
 @media (max-width: 639px) {
-  .retrieved-row { flex-direction: column; }
   .live-actions .btn, .case-review .btn { width: 100%; }
 }
+.facts { margin-top: 0.5rem; }
+.facts div { display: grid; gap: 0.15rem 1.5rem; padding-block: 0.7rem; border-top: 1px solid var(--ink); }
+.facts dt { font-weight: 650; }
+.facts dd { margin: 0; overflow-wrap: anywhere; }
+@media (min-width: 640px) { .facts div { grid-template-columns: 11rem minmax(0, 1fr); } }

@@ -94,10 +94,6 @@ def choose_cases() -> list[dict]:
     cases = picked["1005.11"] + picked["1026.13"] + picked["none"]
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "eval_cases.json").write_text(json.dumps(cases, indent=2) + "\n")
-    none_demo = [next(case for case in picked["none"] if case["none_kind"] == kind) for kind in ("near_miss", "other_product")]
-    recorded_source = picked["1005.11"][:3] + picked["1026.13"][:3] + none_demo
-    recorded = [{key: value for key, value in case.items() if key not in {"gold_section", "label_basis", "none_kind"}} for case in recorded_source]
-    (OUT / "recorded_cases.json").write_text(json.dumps(recorded, indent=2) + "\n")
     return cases
 
 

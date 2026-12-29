@@ -64,7 +64,7 @@ def main() -> None:
     print({key: len(value) for key, value in groups.items()})
     e, z = groups["1005.11"][:PER_CLASS], groups["1026.13"][:PER_CLASS]
     none = groups["near_miss"][:PER_CLASS // 2] + groups["other_product"][:PER_CLASS // 2]
-    fit(e + z + none, ["1005.11"] * len(e) + ["1026.13"] * len(z) + ["none"] * len(none), ROOT / "data/model_three_way.json", 12000)
+    fit(e + z + none, ["1005.11"] * len(e) + ["1026.13"] * len(z) + ["none"] * len(none), ROOT / "site/data/model_three_way.json", 12000)
     fit(e + z, ["deposit"] * len(e) + ["credit_card"] * len(z), ROOT / "site/data/model_card.json", 6000)
 
 

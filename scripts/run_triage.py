@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from scripts.run_eval import prompt_for, score_response
-from src.llm import run_all
+from src.llm import read_json, run_all
 from src.regcite import RegulationIndex
 from src.triage import MODEL, SYSTEM, WordModel, triage, user_prompt
 
@@ -57,6 +57,15 @@ def bm25_cutoff(rules: list[dict]) -> float:
                key=lambda cutoff: sum((hit["section"] if hit["score"] > cutoff else "none") == gold for hit, gold in hits))
 
 
+def forgiven(raw: str) -> str:
+    """Version 1's pick with its 500-character limit on the explanation, and every other check, waived."""
+    try:
+        section = read_json(raw).get("section")
+    except ValueError:
+        return "error"
+    return section if section in (*CORE, "none") else "error"
+
+
 def known_account(case: dict, answer: dict) -> str:
     """Same facts, but the desk also knows which product the account is, as a bank would."""
     if not answer.get("account_guessed"):
@@ -79,15 +88,16 @@ def main(split: str, replay: bool) -> None:
                 "version_2": {i: {k: row[k] for k in keep} for i, row in new.items()}}
         saved.write_text(json.dumps(runs, indent=1, ensure_ascii=False) + "\n")
 
-    card_model, word_model = WordModel(SITE / "model_card.json"), WordModel(DATA / "model_three_way.json")
+    card_model, word_model = WordModel(SITE / "model_card.json"), WordModel(SITE / "model_three_way.json")
     index, cutoff = RegulationIndex(old_rules), bm25_cutoff(old_rules)
     answers = {case["id"]: triage(case["narrative"], runs["version_2"][case["id"]]["raw"], card_model, rules) for case in cases}
     picks: dict[str, dict[str, str]] = {"version_2": {i: three(a["section"]) for i, a in answers.items()},
-                                        "version_1": {}, "word_model": {}, "bm25": {}, "version_2_known_account": {}}
+                                        "version_1": {}, "version_1_forgiven": {}, "word_model": {}, "bm25": {}, "version_2_known_account": {}}
     for case in core:
         i = case["id"]
         old = score_response(runs["version_1"][i]["raw"], old_rules)
         picks["version_1"][i] = old["answer"]["section"] if old["valid"] else "error"
+        picks["version_1_forgiven"][i] = forgiven(runs["version_1"][i]["raw"])
         chances = word_model.predict(case["narrative"])
         picks["word_model"][i] = max(chances, key=chances.get)
         picks["bm25"][i] = index.top_section(case["narrative"], cutoff)
@@ -105,7 +115,7 @@ def main(split: str, replay: bool) -> None:
         row["errors"] = sum(value == "error" for i, value in pick.items() if i in truth["checked"])
         result["systems"][name] = row
     result["gain"] = {}
-    for other in ("version_1", "word_model"):
+    for other in ("version_1", "version_1_forgiven", "word_model"):
         for key, gold in truth.items():
             gaps = {i: float(picks["version_2"][i] == answer) - float(picks[other][i] == answer) for i, answer in gold.items()}
             firms: dict[str, list[float]] = {}

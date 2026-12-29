@@ -1,5 +1,4 @@
 import json
-import shutil
 import subprocess
 from unittest.mock import Mock, patch
 
@@ -81,14 +80,6 @@ def test_retry_limit(run, sleep):
     with pytest.raises(subprocess.CalledProcessError):
         runner.run_claude("prompt")
     assert run.call_count == 3
-
-
-def test_live_prompt_matches_evaluation():
-    if not shutil.which("node"):
-        pytest.skip("Live prompt comparison needs Node.js")
-    app = (runner.ROOT / "site/app.js").read_text().removesuffix("boot();\n")
-    script = app + f"process.stdout.write(promptFor('account', {json.dumps(RULES)}));"
-    assert subprocess.check_output(["node", "-e", script], text=True) == runner.prompt_for(CASE, RULES)
 
 
 @patch("time.sleep")
