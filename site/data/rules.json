@@ -1,0 +1,314 @@
+[
+ {
+  "section": "1005.11",
+  "name": "Debit card and transfer errors rule",
+  "url": "https://www.ecfr.gov/on/2026-12-01/title-12/section-1005.11",
+  "pinpoints": {
+   "unauthorized": {
+    "cite": "12 CFR 1005.11(a)(1)(i)",
+    "text": "(i) An unauthorized electronic fund transfer;"
+   },
+   "wrong_amount": {
+    "cite": "12 CFR 1005.11(a)(1)(ii)",
+    "text": "(ii) An incorrect electronic fund transfer to or from the consumer's account;"
+   },
+   "not_credited": {
+    "cite": "12 CFR 1005.11(a)(1)(ii)",
+    "text": "(ii) An incorrect electronic fund transfer to or from the consumer's account;"
+   },
+   "statement_missing": {
+    "cite": "12 CFR 1005.11(a)(1)(iii)",
+    "text": "(iii) The omission of an electronic fund transfer from a periodic statement;"
+   },
+   "default": {
+    "cite": "12 CFR 1005.11(c)(1)",
+    "text": "(c) Time limits and extent of investigation—(1) Ten-day period. A financial institution shall investigate promptly and, except as otherwise provided in this paragraph (c), shall determine whether an error occurred within 10 business days of receiving a notice of error. The institution shall report the results to the consumer within three business days after completing its investigation. The institution shall correct the error within one business day after determining that an error occurred."
+   }
+  },
+  "paragraphs": [
+   "(a) Definition of error—(1) Types of transfers or inquiries covered. The term “error” means:",
+   "(i) An unauthorized electronic fund transfer;",
+   "(ii) An incorrect electronic fund transfer to or from the consumer's account;",
+   "(iii) The omission of an electronic fund transfer from a periodic statement;",
+   "(iv) A computational or bookkeeping error made by the financial institution relating to an electronic fund transfer;",
+   "(v) The consumer's receipt of an incorrect amount of money from an electronic terminal;",
+   "(vi) An electronic fund transfer not identified in accordance with § 1005.9 or § 1005.10(a); or",
+   "(vii) The consumer's request for documentation required by § 1005.9 or § 1005.10(a) or for additional information or clarification concerning an electronic fund transfer, including a request the consumer makes to determine whether an error exists under paragraphs (a)(1)(i) through (vi) of this section.",
+   "(2) Types of inquiries not covered. The term “error” does not include:",
+   "(i) A routine inquiry about the consumer's account balance;",
+   "(ii) A request for information for tax or other recordkeeping purposes; or",
+   "(iii) A request for duplicate copies of documentation.",
+   "(b) Notice of error from consumer—(1) Timing; contents. A financial institution shall comply with the requirements of this section with respect to any oral or written notice of error from the consumer that:",
+   "(i) Is received by the institution no later than 60 days after the institution sends the periodic statement or provides the passbook documentation, required by § 1005.9, on which the alleged error is first reflected;",
+   "(ii) Enables the institution to identify the consumer's name and account number; and",
+   "(iii) Indicates why the consumer believes an error exists and includes to the extent possible the type, date, and amount of the error, except for requests described in paragraph (a)(1)(vii) of this section.",
+   "(2) Written confirmation. A financial institution may require the consumer to give written confirmation of an error within 10 business days of an oral notice. An institution that requires written confirmation shall inform the consumer of the requirement and provide the address where confirmation must be sent when the consumer gives the oral notification.",
+   "(3) Request for documentation or clarifications. When a notice of error is based on documentation or clarification that the consumer requested under paragraph (a)(1)(vii) of this section, the consumer's notice of error is timely if received by the financial institution no later than 60 days after the institution sends the information requested.",
+   "(c) Time limits and extent of investigation—(1) Ten-day period. A financial institution shall investigate promptly and, except as otherwise provided in this paragraph (c), shall determine whether an error occurred within 10 business days of receiving a notice of error. The institution shall report the results to the consumer within three business days after completing its investigation. The institution shall correct the error within one business day after determining that an error occurred.",
+   "(2) Forty-five day period. If the financial institution is unable to complete its investigation within 10 business days, the institution may take up to 45 days from receipt of a notice of error to investigate and determine whether an error occurred, provided the institution does the following:",
+   "(i) Provisionally credits the consumer's account in the amount of the alleged error (including interest where applicable) within 10 business days of receiving the error notice. If the financial institution has a reasonable basis for believing that an unauthorized electronic fund transfer has occurred and the institution has satisfied the requirements of § 1005.6(a), the institution may withhold a maximum of $50 from the amount credited. An institution need not provisionally credit the consumer's account if:",
+   "(A) The institution requires but does not receive written confirmation within 10 business days of an oral notice of error; or",
+   "(B) The alleged error involves an account that is subject to Regulation T of the Board of Governors of the Federal Reserve System (Securities Credit by Brokers and Dealers, 12 CFR part 220).",
+   "(ii) Informs the consumer, within two business days after the provisional crediting, of the amount and date of the provisional crediting and gives the consumer full use of the funds during the investigation;",
+   "(iii) Corrects the error, if any, within one business day after determining that an error occurred; and",
+   "(iv) Reports the results to the consumer within three business days after completing its investigation (including, if applicable, notice that a provisional credit has been made final).",
+   "(3) Extension of time periods. The time periods in paragraphs (c)(1) and (c)(2) of this section are extended as follows:",
+   "(i) The applicable time is 20 business days in place of 10 business days under paragraphs (c)(1) and (2) of this section if the notice of error involves an electronic fund transfer to or from the account within 30 days after the first deposit to the account was made.",
+   "(ii) The applicable time is 90 days in place of 45 days under paragraph (c)(2) of this section, for completing an investigation, if a notice of error involves an electronic fund transfer that:",
+   "(A) Was not initiated within a state;",
+   "(B) Resulted from a point-of-sale debit card transaction; or",
+   "(C) Occurred within 30 days after the first deposit to the account was made.",
+   "(4) Investigation. With the exception of transfers covered by § 1005.14 of this part, a financial institution's review of its own records regarding an alleged error satisfies the requirements of this section if:",
+   "(i) The alleged error concerns a transfer to or from a third party; and",
+   "(ii) There is no agreement between the institution and the third party for the type of electronic fund transfer involved.",
+   "(d) Procedures if financial institution determines no error or different error occurred. In addition to following the procedures specified in paragraph (c) of this section, the financial institution shall follow the procedures set forth in this paragraph (d) if it determines that no error occurred or that an error occurred in a manner or amount different from that described by the consumer:",
+   "(1) Written explanation. The institution's report of the results of its investigation shall include a written explanation of the institution's findings and shall note the consumer's right to request the documents that the institution relied on in making its determination. Upon request, the institution shall promptly provide copies of the documents.",
+   "(2) Debiting provisional credit. Upon debiting a provisionally credited amount, the financial institution shall:",
+   "(i) Notify the consumer of the date and amount of the debiting;",
+   "(ii) Notify the consumer that the institution will honor checks, drafts, or similar instruments payable to third parties and preauthorized transfers from the consumer's account (without charge to the consumer as a result of an overdraft) for five business days after the notification. The institution shall honor items as specified in the notice, but need honor only items that it would have paid if the provisionally credited funds had not been debited.",
+   "(e) Reassertion of error. A financial institution that has fully complied with the error resolution requirements has no further responsibilities under this section should the consumer later reassert the same error, except in the case of an error asserted by the consumer following receipt of information provided under paragraph (a)(1)(vii) of this section."
+  ]
+ },
+ {
+  "section": "1026.13",
+  "name": "Credit card billing errors rule",
+  "url": "https://www.ecfr.gov/on/2026-12-01/title-12/section-1026.13",
+  "pinpoints": {
+   "unauthorized": {
+    "cite": "12 CFR 1026.13(a)(1)",
+    "text": "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan."
+   },
+   "wrong_amount": {
+    "cite": "12 CFR 1026.13(a)(5)",
+    "text": "(5) A reflection on a periodic statement of a computational or similar error of an accounting nature that is made by the creditor."
+   },
+   "not_as_agreed": {
+    "cite": "12 CFR 1026.13(a)(3)",
+    "text": "(3) A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed."
+   },
+   "not_credited": {
+    "cite": "12 CFR 1026.13(a)(4)",
+    "text": "(4) A reflection on a periodic statement of the creditor's failure to credit properly a payment or other credit issued to the consumer's account."
+   },
+   "statement_missing": {
+    "cite": "12 CFR 1026.13(a)(7)",
+    "text": "(7) The creditor's failure to mail or deliver a periodic statement to the consumer's last known address if that address was received by the creditor, in writing, at least 20 days before the end of the billing cycle for which the statement was required."
+   },
+   "default": {
+    "cite": "12 CFR 1026.13(f)",
+    "text": "(f) Procedures if different billing error or no billing error occurred. If, after conducting a reasonable investigation, a creditor determines that no billing error occurred or that a different billing error occurred from that asserted, the creditor shall within the time limits in paragraph (c)(2) of this section:"
+   }
+  },
+  "paragraphs": [
+   "(a) Definition of billing error. For purposes of this section, the term billing error means:",
+   "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.",
+   "(2) A reflection on or with a periodic statement of an extension of credit that is not identified in accordance with the requirements of §§ 1026.7(a)(2) or (b)(2), as applicable, and 1026.8.",
+   "(3) A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.",
+   "(4) A reflection on a periodic statement of the creditor's failure to credit properly a payment or other credit issued to the consumer's account.",
+   "(5) A reflection on a periodic statement of a computational or similar error of an accounting nature that is made by the creditor.",
+   "(6) A reflection on a periodic statement of an extension of credit for which the consumer requests additional clarification, including documentary evidence.",
+   "(7) The creditor's failure to mail or deliver a periodic statement to the consumer's last known address if that address was received by the creditor, in writing, at least 20 days before the end of the billing cycle for which the statement was required.",
+   "(b) Billing error notice. A billing error notice is a written notice from a consumer that:",
+   "(1) Is received by a creditor at the address disclosed under § 1026.7(a)(9) or (b)(9), as applicable, no later than 60 days after the creditor transmitted the first periodic statement that reflects the alleged billing error;",
+   "(2) Enables the creditor to identify the consumer's name and account number; and",
+   "(3) To the extent possible, indicates the consumer's belief and the reasons for the belief that a billing error exists, and the type, date, and amount of the error.",
+   "(c) Time for resolution; general procedures. (1) The creditor shall mail or deliver written acknowledgment to the consumer within 30 days of receiving a billing error notice, unless the creditor has complied with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within the 30-day period; and",
+   "(2) The creditor shall comply with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within 2 complete billing cycles (but in no event later than 90 days) after receiving a billing error notice.",
+   "(d) Rules pending resolution. Until a billing error is resolved under paragraph (e) or (f) of this section, the following rules apply:",
+   "(1) Consumer's right to withhold disputed amount; collection action prohibited. The consumer need not pay (and the creditor may not try to collect) any portion of any required payment that the consumer believes is related to the disputed amount (including related finance or other charges). If the cardholder has enrolled in an automatic payment plan offered by the card issuer and has agreed to pay the credit card indebtedness by periodic deductions from the cardholder's deposit account, the card issuer shall not deduct any part of the disputed amount or related finance or other charges if a billing error notice is received any time up to 3 business days before the scheduled payment date.",
+   "(2) Adverse credit reports prohibited. The creditor or its agent shall not (directly or indirectly) make or threaten to make an adverse report to any person about the consumer's credit standing, or report that an amount or account is delinquent, because the consumer failed to pay the disputed amount or related finance or other charges.",
+   "(3) Acceleration of debt and restriction of account prohibited. A creditor shall not accelerate any part of the consumer's indebtedness or restrict or close a consumer's account solely because the consumer has exercised in good faith rights provided by this section. A creditor may be subject to the forfeiture penalty under 15 U.S.C. 1666(e) for failure to comply with any of the requirements of this section.",
+   "(4) Permitted creditor actions. A creditor is not prohibited from taking action to collect any undisputed portion of the item or bill; from deducting any disputed amount and related finance or other charges from the consumer's credit limit on the account; or from reflecting a disputed amount and related finance or other charges on a periodic statement, provided that the creditor indicates on or with the periodic statement that payment of any disputed amount and related finance or other charges is not required pending the creditor's compliance with this section.",
+   "(e) Procedures if billing error occurred as asserted. If a creditor determines that a billing error occurred as asserted, it shall within the time limits in paragraph (c)(2) of this section:",
+   "(1) Correct the billing error and credit the consumer's account with any disputed amount and related finance or other charges, as applicable; and",
+   "(2) Mail or deliver a correction notice to the consumer.",
+   "(f) Procedures if different billing error or no billing error occurred. If, after conducting a reasonable investigation, a creditor determines that no billing error occurred or that a different billing error occurred from that asserted, the creditor shall within the time limits in paragraph (c)(2) of this section:",
+   "(1) Mail or deliver to the consumer an explanation that sets forth the reasons for the creditor's belief that the billing error alleged by the consumer is incorrect in whole or in part;",
+   "(2) Furnish copies of documentary evidence of the consumer's indebtedness, if the consumer so requests; and",
+   "(3) If a different billing error occurred, correct the billing error and credit the consumer's account with any disputed amount and related finance or other charges, as applicable.",
+   "(g) Creditor's rights and duties after resolution. If a creditor, after complying with all of the requirements of this section, determines that a consumer owes all or part of the disputed amount and related finance or other charges, the creditor:",
+   "(1) Shall promptly notify the consumer in writing of the time when payment is due and the portion of the disputed amount and related finance or other charges that the consumer still owes;",
+   "(2) Shall allow any time period disclosed under § 1026.6(a)(1) or (b)(2)(v), as applicable, and § 1026.7(a)(8) or (b)(8), as applicable, during which the consumer can pay the amount due under paragraph (g)(1) of this section without incurring additional finance or other charges;",
+   "(3) May report an account or amount as delinquent because the amount due under paragraph (g)(1) of this section remains unpaid after the creditor has allowed any time period disclosed under § 1026.6(a)(1) or (b)(2)(v), as applicable, and § 1026.7(a)(8) or (b)(8), as applicable or 10 days (whichever is longer) during which the consumer can pay the amount; but",
+   "(4) May not report that an amount or account is delinquent because the amount due under paragraph (g)(1) of the section remains unpaid, if the creditor receives (within the time allowed for payment in paragraph (g)(3) of this section) further written notice from the consumer that any portion of the billing error is still in dispute, unless the creditor also:",
+   "(i) Promptly reports that the amount or account is in dispute;",
+   "(ii) Mails or delivers to the consumer (at the same time the report is made) a written notice of the name and address of each person to whom the creditor makes a report; and",
+   "(iii) Promptly reports any subsequent resolution of the reported delinquency to all persons to whom the creditor has made a report.",
+   "(h) Reassertion of billing error. A creditor that has fully complied with the requirements of this section has no further responsibilities under this section (other than as provided in paragraph (g)(4) of this section) if a consumer reasserts substantially the same billing error.",
+   "(i) Relation to Electronic Fund Transfer Act and Regulation E. A creditor shall comply with the requirements of Regulation E, 12 CFR 1005.11, and 1005.18(e) as applicable, governing error resolution rather than those of paragraphs (a), (b), (c), (e), (f), and (h) of this section if:",
+   "(1) Except with respect to a prepaid account as defined in § 1026.61, an extension of credit that is incident to an electronic fund transfer occurs under an agreement between the consumer and a financial institution to extend credit when the consumer's account is overdrawn or to maintain a specified minimum balance in the consumer's account; or",
+   "(2) With regard to a covered separate credit feature and an asset feature of a prepaid account where both are accessible by a hybrid prepaid-credit card as defined in § 1026.61, an extension of credit that is incident to an electronic fund transfer occurs when the hybrid prepaid-credit card accesses both funds in the asset feature of the prepaid account and a credit extension from the credit feature with respect to a particular transaction."
+  ]
+ },
+ {
+  "section": "1002.9",
+  "name": "Credit denial notice rule",
+  "url": "https://www.ecfr.gov/on/2026-12-01/title-12/section-1002.9",
+  "pinpoints": {
+   "default": {
+    "cite": "12 CFR 1002.9(a)(2)",
+    "text": "(2) Content of notification when adverse action is taken. A notification given to an applicant when adverse action is taken shall be in writing and shall contain a statement of the action taken; the name and address of the creditor; a statement of the provisions of section 701(a) of the Act; the name and address of the Federal agency that administers compliance with respect to the creditor; and either:"
+   }
+  },
+  "paragraphs": [
+   "(a) Notification of action taken, ECOA notice, and statement of specific reasons—(1) When notification is required. A creditor shall notify an applicant of action taken within:",
+   "(i) 30 days after receiving a completed application concerning the creditor's approval of, counteroffer to, or adverse action on the application;",
+   "(ii) 30 days after taking adverse action on an incomplete application, unless notice is provided in accordance with paragraph (c) of this section;",
+   "(iii) 30 days after taking adverse action on an existing account; or",
+   "(iv) 90 days after notifying the applicant of a counteroffer if the applicant does not expressly accept or use the credit offered.",
+   "(2) Content of notification when adverse action is taken. A notification given to an applicant when adverse action is taken shall be in writing and shall contain a statement of the action taken; the name and address of the creditor; a statement of the provisions of section 701(a) of the Act; the name and address of the Federal agency that administers compliance with respect to the creditor; and either:",
+   "(i) A statement of specific reasons for the action taken; or",
+   "(ii) A disclosure of the applicant's right to a statement of specific reasons within 30 days, if the statement is requested within 60 days of the creditor's notification. The disclosure shall include the name, address, and telephone number of the person or office from which the statement of reasons can be obtained. If the creditor chooses to provide the reasons orally, the creditor shall also disclose the applicant's right to have them confirmed in writing within 30 days of receiving the applicant's written request for confirmation.",
+   "(3) Notification to business credit applicants. For business credit, a creditor shall comply with the notification requirements of this section in the following manner:",
+   "(i) With regard to a business that had gross revenues of $1 million or less in its preceding fiscal year (other than an extension of trade credit, credit incident to a factoring agreement, or other similar types of business credit), a creditor shall comply with paragraphs (a)(1) and (2) of this section, except that:",
+   "(A) The statement of the action taken may be given orally or in writing, when adverse action is taken;",
+   "(B) Disclosure of an applicant's right to a statement of reasons may be given at the time of application, instead of when adverse action is taken, provided the disclosure contains the information required by paragraph (a)(2)(ii) of this section and the ECOA notice specified in paragraph (b)(1) of this section;",
+   "(C) For an application made entirely by telephone, a creditor satisfies the requirements of paragraph (a)(3)(i) of this section by an oral statement of the action taken and of the applicant's right to a statement of reasons for adverse action.",
+   "(ii) With regard to a business that had gross revenues in excess of $1 million in its preceding fiscal year or an extension of trade credit, credit incident to a factoring agreement, or other similar types of business credit, a creditor shall:",
+   "(A) Notify the applicant, within a reasonable time, orally or in writing, of the action taken; and",
+   "(B) Provide a written statement of the reasons for adverse action and the ECOA notice specified in paragraph (b)(1) of this section if the applicant makes a written request for the reasons within 60 days of the creditor's notification.",
+   "(b) Form of ECOA notice and statement of specific reasons—(1) ECOA notice. To satisfy the disclosure requirements of paragraph (a)(2) of this section regarding section 701(a) of the Act, the creditor shall provide a notice that is substantially similar to the following: The Federal Equal Credit Opportunity Act prohibits creditors from discriminating against credit applicants on the basis of race, color, religion, national origin, sex, marital status, age (provided the applicant has the capacity to enter into a binding contract); because all or part of the applicant's income derives from any public assistance program; or because the applicant has in good faith exercised any right under the Consumer Credit Protection Act. The Federal agency that administers compliance with this law concerning this creditor is [name and address as specified by the appropriate agency or agencies listed in appendix A of this part].",
+   "(2) Statement of specific reasons. The statement of reasons for adverse action required by paragraph (a)(2)(i) of this section must be specific and indicate the principal reason(s) for the adverse action. Statements that the adverse action was based on the creditor's internal standards or policies or that the applicant, joint applicant, or similar party failed to achieve a qualifying score on the creditor's credit scoring system are insufficient.",
+   "(c) Incomplete applications—(1) Notice alternatives. Within 30 days after receiving an application that is incomplete regarding matters that an applicant can complete, the creditor shall notify the applicant either:",
+   "(i) Of action taken, in accordance with paragraph (a) of this section; or",
+   "(ii) Of the incompleteness, in accordance with paragraph (c)(2) of this section.",
+   "(2) Notice of incompleteness. If additional information is needed from an applicant, the creditor shall send a written notice to the applicant specifying the information needed, designating a reasonable period of time for the applicant to provide the information, and informing the applicant that failure to provide the information requested will result in no further consideration being given to the application. The creditor shall have no further obligation under this section if the applicant fails to respond within the designated time period. If the applicant supplies the requested information within the designated time period, the creditor shall take action on the application and notify the applicant in accordance with paragraph (a) of this section.",
+   "(3) Oral request for information. At its option, a creditor may inform the applicant orally of the need for additional information. If the application remains incomplete the creditor shall send a notice in accordance with paragraph (c)(1) of this section.",
+   "(d) Oral notifications by small-volume creditors. In the case of a creditor that did not receive more than 150 applications during the preceding calendar year, the requirements of this section (including statements of specific reasons) are satisfied by oral notifications.",
+   "(e) Withdrawal of approved application. When an applicant submits an application and the parties contemplate that the applicant will inquire about its status, if the creditor approves the application and the applicant has not inquired within 30 days after applying, the creditor may treat the application as withdrawn and need not comply with paragraph (a)(1) of this section.",
+   "(f) Multiple applicants. When an application involves more than one applicant, notification need only be given to one of them but must be given to the primary applicant where one is readily apparent.",
+   "(g) Applications submitted through a third party. When an application is made on behalf of an applicant to more than one creditor and the applicant expressly accepts or uses credit offered by one of the creditors, notification of action taken by any of the other creditors is not required. If no credit is offered or if the applicant does not expressly accept or use the credit offered, each creditor taking adverse action must comply with this section, directly or through a third party. A notice given by a third party shall disclose the identity of each creditor on whose behalf the notice is given."
+  ]
+ },
+ {
+  "section": "1006.38",
+  "name": "Debt collection disputes rule",
+  "url": "https://www.ecfr.gov/on/2026-12-01/title-12/section-1006.38",
+  "pinpoints": {
+   "default": {
+    "cite": "12 CFR 1006.38(d)(2)",
+    "text": "(2) Response to disputes. Upon receipt of a dispute submitted by the consumer in writing within the validation period, a debt collector must cease collection of the debt, or any disputed portion of the debt, until the debt collector:"
+   }
+  },
+  "paragraphs": [
+   "(a) Definitions. For purposes of this section, the following definitions apply:",
+   "(1) Duplicative dispute means a dispute submitted by the consumer in writing within the validation period that:",
+   "(i) Is substantially the same as a dispute previously submitted by the consumer in writing within the validation period for which the debt collector already has satisfied the requirements of paragraph (d)(2)(i) of this section; and",
+   "(ii) Does not include new and material information to support the dispute.",
+   "(2) Validation period has the same meaning given to it in § 1006.34(b)(5).",
+   "(b) Overshadowing of rights to dispute or request original-creditor information—(1) Prohibition. During the validation period, a debt collector must not engage in any collection activities or communications that overshadow or are inconsistent with the disclosure of the consumer's rights to dispute the debt and to request the name and address of the original creditor.",
+   "(2) Safe harbor. A debt collector who uses Model Form B-1 in appendix B to this part in a manner described in § 1006.34(d)(2) has not thereby violated paragraph (b)(1) of this section.",
+   "(c) Requests for original-creditor information. Upon receipt of a request for the name and address of the original creditor submitted by the consumer in writing within the validation period, a debt collector must cease collection of the debt until the debt collector:",
+   "(1) In general. Sends the name and address of the original creditor to the consumer in writing or electronically in the manner required by § 1006.42; or",
+   "(2) Special rule if the current creditor and the original creditor are the same. In lieu of taking the actions described in paragraph (c)(1) of this section, reasonably determines that the original creditor is the same as the current creditor, notifies the consumer of that fact in writing or electronically in the manner required by § 1006.42, and refers the consumer to the validation information previously provided pursuant to § 1006.34(a)(1).",
+   "(d) Disputes—(1) Failure to dispute. The failure of a consumer to dispute the validity of a debt does not constitute a legal admission of liability by the consumer.",
+   "(2) Response to disputes. Upon receipt of a dispute submitted by the consumer in writing within the validation period, a debt collector must cease collection of the debt, or any disputed portion of the debt, until the debt collector:",
+   "(i) Sends a copy either of verification of the debt or of a judgment to the consumer in writing or electronically in the manner required by § 1006.42; or",
+   "(ii) In the case of a dispute that the debt collector reasonably determines is a duplicative dispute, either:",
+   "(A) Notifies the consumer in writing or electronically in the manner required by § 1006.42(a)(1) that the dispute is duplicative, provides a brief statement of the reasons for the determination, and refers the consumer to the debt collector's response to the earlier dispute; or",
+   "(B) Satisfies paragraph (d)(2)(i) of this section."
+  ]
+ },
+ {
+  "section": "1022.43",
+  "name": "Credit report disputes rule",
+  "url": "https://www.ecfr.gov/on/2026-12-01/title-12/section-1022.43",
+  "pinpoints": {
+   "default": {
+    "cite": "12 CFR 1022.43(a)",
+    "text": "(a) General rule. Except as otherwise provided in this section, a furnisher must conduct a reasonable investigation of a direct dispute if it relates to:"
+   }
+  },
+  "paragraphs": [
+   "(a) General rule. Except as otherwise provided in this section, a furnisher must conduct a reasonable investigation of a direct dispute if it relates to:",
+   "(1) The consumer's liability for a credit account or other debt with the furnisher, such as direct disputes relating to whether there is or has been identity theft or fraud against the consumer, whether there is individual or joint liability on an account, or whether the consumer is an authorized user of a credit account;",
+   "(2) The terms of a credit account or other debt with the furnisher, such as direct disputes relating to the type of account, principal balance, scheduled payment amount on an account, or the amount of the credit limit on an open-end account;",
+   "(3) The consumer's performance or other conduct concerning an account or other relationship with the furnisher, such as direct disputes relating to the current payment status, high balance, date a payment was made, the amount of a payment made, or the date an account was opened or closed; or",
+   "(4) Any other information contained in a consumer report regarding an account or other relationship with the furnisher that bears on the consumer's creditworthiness, credit standing, credit capacity, character, general reputation, personal characteristics, or mode of living.",
+   "(b) Exceptions. The requirements of paragraph (a) of this section do not apply to a furnisher if:",
+   "(1) The direct dispute relates to:",
+   "(i) The consumer's identifying information (other than a direct dispute relating to a consumer's liability for a credit account or other debt with the furnisher, as provided in paragraph (a)(1) of this section) such as name(s), date of birth, Social Security number, telephone number(s), or address(es);",
+   "(ii) The identity of past or present employers;",
+   "(iii) Inquiries or requests for a consumer report;",
+   "(iv) Information derived from public records, such as judgments, bankruptcies, liens, and other legal matters (unless provided by a furnisher with an account or other relationship with the consumer);",
+   "(v) Information related to fraud alerts or active duty alerts; or",
+   "(vi) Information provided to a consumer reporting agency by another furnisher; or",
+   "(2) The furnisher has a reasonable belief that the direct dispute is submitted by, is prepared on behalf of the consumer by, or is submitted on a form supplied to the consumer by, a credit repair organization, as defined in 15 U.S.C. 1679a(3), or an entity that would be a credit repair organization, but for 15 U.S.C. 1679a(3)(B)(i).",
+   "(c) Direct dispute address. A furnisher is required to investigate a direct dispute only if a consumer submits a dispute notice to the furnisher at:",
+   "(1) The address of a furnisher provided by a furnisher and set forth on a consumer report relating to the consumer;",
+   "(2) An address clearly and conspicuously specified by the furnisher for submitting direct disputes that is provided to the consumer in writing or electronically (if the consumer has agreed to the electronic delivery of information from the furnisher); or",
+   "(3) Any business address of the furnisher if the furnisher has not so specified and provided an address for submitting direct disputes under paragraphs (c)(1) or (2) of this section.",
+   "(d) Direct dispute notice contents. A dispute notice must include:",
+   "(1) Sufficient information to identify the account or other relationship that is in dispute, such as an account number and the name, address, and telephone number of the consumer, if applicable;",
+   "(2) The specific information that the consumer is disputing and an explanation of the basis for the dispute; and",
+   "(3) All supporting documentation or other information reasonably required by the furnisher to substantiate the basis of the dispute. This documentation may include, for example: a copy of the relevant portion of the consumer report that contains the allegedly inaccurate information; a police report; a fraud or identity theft affidavit; a court order; or account statements.",
+   "(e) Duty of furnisher after receiving a direct dispute notice. After receiving a dispute notice from a consumer pursuant to paragraphs (c) and (d) of this section, the furnisher must:",
+   "(1) Conduct a reasonable investigation with respect to the disputed information;",
+   "(2) Review all relevant information provided by the consumer with the dispute notice;",
+   "(3) Complete its investigation of the dispute and report the results of the investigation to the consumer before the expiration of the period under section 611(a)(1) of the FCRA (15 U.S.C. 1681i(a)(1)) within which a consumer reporting agency would be required to complete its action if the consumer had elected to dispute the information under that section; and",
+   "(4) If the investigation finds that the information reported was inaccurate, promptly notify each consumer reporting agency to which the furnisher provided inaccurate information of that determination and provide to the consumer reporting agency any correction to that information that is necessary to make the information provided by the furnisher accurate.",
+   "(f) Frivolous or irrelevant disputes. (1) A furnisher is not required to investigate a direct dispute if the furnisher has reasonably determined that the dispute is frivolous or irrelevant. A dispute qualifies as frivolous or irrelevant if:",
+   "(i) The consumer did not provide sufficient information to investigate the disputed information as required by paragraph (d) of this section;",
+   "(ii) The direct dispute is substantially the same as a dispute previously submitted by or on behalf of the consumer, either directly to the furnisher or through a consumer reporting agency, with respect to which the furnisher has already satisfied the applicable requirements of the Act or this section; provided, however, that a direct dispute is not substantially the same as a dispute previously submitted if the dispute includes information listed in paragraph (d) of this section that had not previously been provided to the furnisher; or",
+   "(iii) The furnisher is not required to investigate the direct dispute because one or more of the exceptions listed in paragraph (b) of this section applies.",
+   "(2) Notice of determination. Upon making a determination that a dispute is frivolous or irrelevant, the furnisher must notify the consumer of the determination not later than five business days after making the determination, by mail or, if authorized by the consumer for that purpose, by any other means available to the furnisher.",
+   "(3) Contents of notice of determination that a dispute is frivolous or irrelevant. A notice of determination that a dispute is frivolous or irrelevant must include the reasons for such determination and identify any information required to investigate the disputed information, which notice may consist of a standardized form describing the general nature of such information."
+  ]
+ },
+ {
+  "section": "1024.35",
+  "name": "Mortgage servicing errors rule",
+  "url": "https://www.ecfr.gov/on/2026-12-01/title-12/section-1024.35",
+  "pinpoints": {
+   "default": {
+    "cite": "12 CFR 1024.35(e)(1)",
+    "text": "(e) Response to notice of error—(1) Investigation and response requirements—(i) In general. Except as provided in paragraphs (f) and (g) of this section, a servicer must respond to a notice of error by either:"
+   }
+  },
+  "paragraphs": [
+   "(a) Notice of error. A servicer shall comply with the requirements of this section for any written notice from the borrower that asserts an error and that includes the name of the borrower, information that enables the servicer to identify the borrower's mortgage loan account, and the error the borrower believes has occurred. A notice on a payment coupon or other payment form supplied by the servicer need not be treated by the servicer as a notice of error. A qualified written request that asserts an error relating to the servicing of a mortgage loan is a notice of error for purposes of this section, and a servicer must comply with all requirements applicable to a notice of error with respect to such qualified written request.",
+   "(b) Scope of error resolution. For purposes of this section, the term “error” refers to the following categories of covered errors:",
+   "(1) Failure to accept a payment that conforms to the servicer's written requirements for the borrower to follow in making payments.",
+   "(2) Failure to apply an accepted payment to principal, interest, escrow, or other charges under the terms of the mortgage loan and applicable law.",
+   "(3) Failure to credit a payment to a borrower's mortgage loan account as of the date of receipt in violation of 12 CFR 1026.36(c)(1).",
+   "(4) Failure to pay taxes, insurance premiums, or other charges, including charges that the borrower and servicer have voluntarily agreed that the servicer should collect and pay, in a timely manner as required by § 1024.34(a), or to refund an escrow account balance as required by § 1024.34(b).",
+   "(5) Imposition of a fee or charge that the servicer lacks a reasonable basis to impose upon the borrower.",
+   "(6) Failure to provide an accurate payoff balance amount upon a borrower's request in violation of section 12 CFR 1026.36(c)(3).",
+   "(7) Failure to provide accurate information to a borrower regarding loss mitigation options and foreclosure, as required by § 1024.39.",
+   "(8) Failure to transfer accurately and timely information relating to the servicing of a borrower's mortgage loan account to a transferee servicer.",
+   "(9) Making the first notice or filing required by applicable law for any judicial or non-judicial foreclosure process in violation of § 1024.41(f) or (j).",
+   "(10) Moving for foreclosure judgment or order of sale, or conducting a foreclosure sale in violation of § 1024.41(g) or (j).",
+   "(11) Any other error relating to the servicing of a borrower's mortgage loan.",
+   "(c) Contact information for borrowers to assert errors. A servicer may, by written notice provided to a borrower, establish an address that a borrower must use to submit a notice of error in accordance with the procedures in this section. The notice shall include a statement that the borrower must use the established address to assert an error. If a servicer designates a specific address for receiving notices of error, the servicer shall designate the same address for receiving information requests pursuant to § 1024.36(b). A servicer shall provide a written notice to a borrower before any change in the address used for receiving a notice of error. A servicer that designates an address for receipt of notices of error must post the designated address on any Web site maintained by the servicer if the Web site lists any contact address for the servicer.",
+   "(d) Acknowledgment of receipt. Within five days (excluding legal public holidays, Saturdays, and Sundays) of a servicer receiving a notice of error from a borrower, the servicer shall provide to the borrower a written response acknowledging receipt of the notice of error.",
+   "(e) Response to notice of error—(1) Investigation and response requirements—(i) In general. Except as provided in paragraphs (f) and (g) of this section, a servicer must respond to a notice of error by either:",
+   "(A) Correcting the error or errors identified by the borrower and providing the borrower with a written notification of the correction, the effective date of the correction, and contact information, including a telephone number, for further assistance; or",
+   "(B) Conducting a reasonable investigation and providing the borrower with a written notification that includes a statement that the servicer has determined that no error occurred, a statement of the reason or reasons for this determination, a statement of the borrower's right to request documents relied upon by the servicer in reaching its determination, information regarding how the borrower can request such documents, and contact information, including a telephone number, for further assistance.",
+   "(ii) Different or additional error. If during a reasonable investigation of a notice of error, a servicer concludes that errors occurred other than, or in addition to, the error or errors alleged by the borrower, the servicer shall correct all such additional errors and provide the borrower with a written notification that describes the errors the servicer identified, the action taken to correct the errors, the effective date of the correction, and contact information, including a telephone number, for further assistance.",
+   "(2) Requesting information from borrower. A servicer may request supporting documentation from a borrower in connection with the investigation of an asserted error, but may not:",
+   "(i) Require a borrower to provide such information as a condition of investigating an asserted error; or",
+   "(ii) Determine that no error occurred because the borrower failed to provide any requested information without conducting a reasonable investigation pursuant to paragraph (e)(1)(i)(B) of this section.",
+   "(3) Time limits—(i) In general. A servicer must comply with the requirements of paragraph (e)(1) of this section:",
+   "(A) Not later than seven days (excluding legal public holidays, Saturdays, and Sundays) after the servicer receives the notice of error for errors asserted under paragraph (b)(6) of this section.",
+   "(B) Prior to the date of a foreclosure sale or within 30 days (excluding legal public holidays, Saturdays, and Sundays) after the servicer receives the notice of error, whichever is earlier, for errors asserted under paragraphs (b)(9) and (10) of this section.",
+   "(C) For all other asserted errors, not later than 30 days (excluding legal public holidays, Saturdays, and Sundays) after the servicer receives the applicable notice of error.",
+   "(ii) Extension of time limit. For asserted errors governed by the time limit set forth in paragraph (e)(3)(i)(C) of this section, a servicer may extend the time period for responding by an additional 15 days (excluding legal public holidays, Saturdays, and Sundays) if, before the end of the 30-day period, the servicer notifies the borrower of the extension and the reasons for the extension in writing. A servicer may not extend the time period for responding to errors asserted under paragraph (b)(6), (9), or (10) of this section.",
+   "(4) Copies of documentation. A servicer shall provide to the borrower, at no charge, copies of documents and information relied upon by the servicer in making its determination that no error occurred within 15 days (excluding legal public holidays, Saturdays, and Sundays) of receiving the borrower's request for such documents. A servicer is not required to provide documents relied upon that constitute confidential, proprietary or privileged information. If a servicer withholds documents relied upon because it has determined that such documents constitute confidential, proprietary or privileged information, the servicer must notify the borrower of its determination in writing within 15 days (excluding legal public holidays, Saturdays, and Sundays) of receipt of the borrower's request for such documents.",
+   "(5) Omissions in responses to requests for documentation. In its response to a request for documentation under paragraph (e)(4) of this section, a servicer may omit location and contact information and personal financial information (other than information about the terms, status, and payment history of the mortgage loan) if:",
+   "(i) The information pertains to a potential or confirmed successor in interest who is not the requester; or",
+   "(ii) The requester is a confirmed successor in interest and the information pertains to any borrower who is not the requester.",
+   "(f) Alternative compliance—(1) Early correction. A servicer is not required to comply with paragraphs (d) and (e) of this section if the servicer corrects the error or errors asserted by the borrower and notifies the borrower of that correction in writing within five days (excluding legal public holidays, Saturdays, and Sundays) of receiving the notice of error.",
+   "(2) Error asserted before foreclosure sale. A servicer is not required to comply with the requirements of paragraphs (d) and (e) of this section for errors asserted under paragraph (b)(9) or (10) of this section if the servicer receives the applicable notice of an error seven or fewer days before a foreclosure sale. For any such notice of error, a servicer shall make a good faith attempt to respond to the borrower, orally or in writing, and either correct the error or state the reason the servicer has determined that no error has occurred.",
+   "(g) Requirements not applicable—(1) In general. A servicer is not required to comply with the requirements of paragraphs (d), (e), and (i) of this section if the servicer reasonably determines that any of the following apply:",
+   "(i) Duplicative notice of error. The asserted error is substantially the same as an error previously asserted by the borrower for which the servicer has previously complied with its obligation to respond pursuant to paragraphs (d) and (e) of this section, unless the borrower provides new and material information to support the asserted error. New and material information means information that was not reviewed by the servicer in connection with investigating a prior notice of the same error and is reasonably likely to change the servicer's prior determination about the error.",
+   "(ii) Overbroad notice of error. The notice of error is overbroad. A notice of error is overbroad if the servicer cannot reasonably determine from the notice of error the specific error that the borrower asserts has occurred on a borrower's account. To the extent a servicer can reasonably identify a valid assertion of an error in a notice of error that is otherwise overbroad, the servicer shall comply with the requirements of paragraphs (d), (e) and (i) of this section with respect to that asserted error.",
+   "(iii) Untimely notice of error. A notice of error is delivered to the servicer more than one year after:",
+   "(A) Servicing for the mortgage loan that is the subject of the asserted error was transferred from the servicer receiving the notice of error to a transferee servicer; or",
+   "(B) The mortgage loan is discharged.",
+   "(2) Notice to borrower. If a servicer determines that, pursuant to this paragraph (g), the servicer is not required to comply with the requirements of paragraphs (d), (e), and (i) of this section, the servicer shall notify the borrower of its determination in writing not later than five days (excluding legal public holidays, Saturdays, and Sundays) after making such determination. The notice to the borrower shall set forth the basis under paragraph (g)(1) of this section upon which the servicer has made such determination.",
+   "(h) Payment requirements prohibited. A servicer shall not charge a fee, or require a borrower to make any payment that may be owed on a borrower's account, as a condition of responding to a notice of error.",
+   "(i) Effect on servicer remedies—(1) Adverse information. After receipt of a notice of error, a servicer may not, for 60 days, furnish adverse information to any consumer reporting agency regarding any payment that is the subject of the notice of error.",
+   "(2) Remedies permitted. Except as set forth in this section with respect to an assertion of error under paragraph (b)(9) or (10) of this section, nothing in this section shall limit or restrict a lender or servicer from pursuing any remedy it has under applicable law, including initiating foreclosure or proceeding with a foreclosure sale."
+  ]
+ }
+]

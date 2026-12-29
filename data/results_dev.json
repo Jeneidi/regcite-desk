@@ -1,0 +1,240 @@
+{
+ "split": "dev",
+ "model": "claude-haiku-5-5",
+ "core_cases": 210,
+ "all_cases": 290,
+ "systems": {
+  "version_2": {
+   "checked": {
+    "correct": 193,
+    "accuracy": 0.919,
+    "interval": [
+     0.881,
+     0.9524
+    ]
+   },
+   "customer_category": {
+    "correct": 180,
+    "accuracy": 0.8571,
+    "interval": [
+     0.8095,
+     0.9
+    ]
+   },
+   "recall": {
+    "1005.11": 0.9524,
+    "1026.13": 0.8971,
+    "none": 0.9114
+   },
+   "errors": 0
+  },
+  "version_1": {
+   "checked": {
+    "correct": 161,
+    "accuracy": 0.7667,
+    "interval": [
+     0.7095,
+     0.8238
+    ]
+   },
+   "customer_category": {
+    "correct": 147,
+    "accuracy": 0.7,
+    "interval": [
+     0.6381,
+     0.7619
+    ]
+   },
+   "recall": {
+    "1005.11": 0.746,
+    "1026.13": 0.6324,
+    "none": 0.8987
+   },
+   "errors": 6
+  },
+  "word_model": {
+   "checked": {
+    "correct": 173,
+    "accuracy": 0.8238,
+    "interval": [
+     0.7714,
+     0.8714
+    ]
+   },
+   "customer_category": {
+    "correct": 173,
+    "accuracy": 0.8238,
+    "interval": [
+     0.7714,
+     0.8762
+    ]
+   },
+   "recall": {
+    "1005.11": 0.873,
+    "1026.13": 0.8088,
+    "none": 0.7975
+   },
+   "errors": 0
+  },
+  "bm25": {
+   "checked": {
+    "correct": 100,
+    "accuracy": 0.4762,
+    "interval": [
+     0.4095,
+     0.5429
+    ]
+   },
+   "customer_category": {
+    "correct": 100,
+    "accuracy": 0.4762,
+    "interval": [
+     0.4095,
+     0.5429
+    ]
+   },
+   "recall": {
+    "1005.11": 0.4921,
+    "1026.13": 0.4118,
+    "none": 0.519
+   },
+   "errors": 0
+  },
+  "version_2_known_account": {
+   "checked": {
+    "correct": 198,
+    "accuracy": 0.9429,
+    "interval": [
+     0.9095,
+     0.9714
+    ]
+   },
+   "customer_category": {
+    "correct": 184,
+    "accuracy": 0.8762,
+    "interval": [
+     0.8286,
+     0.919
+    ]
+   },
+   "recall": {
+    "1005.11": 0.9841,
+    "1026.13": 0.9412,
+    "none": 0.9114
+   },
+   "errors": 0
+  }
+ },
+ "gain": {
+  "over_version_1_checked": {
+   "points": 0.1524,
+   "interval": [
+    0.0952,
+    0.2095
+   ],
+   "interval_by_company": [
+    0.1018,
+    0.1988
+   ],
+   "companies": 65
+  },
+  "over_version_1_customer_category": {
+   "points": 0.1571,
+   "interval": [
+    0.1,
+    0.2143
+   ],
+   "interval_by_company": [
+    0.0905,
+    0.2151
+   ],
+   "companies": 65
+  },
+  "over_word_model_checked": {
+   "points": 0.0952,
+   "interval": [
+    0.0524,
+    0.1429
+   ],
+   "interval_by_company": [
+    0.0594,
+    0.1362
+   ],
+   "companies": 65
+  },
+  "over_word_model_customer_category": {
+   "points": 0.0333,
+   "interval": [
+    -0.0143,
+    0.081
+   ],
+   "interval_by_company": [
+    -0.019,
+    0.0798
+   ],
+   "companies": 65
+  }
+ },
+ "sends_to_person": {
+  "answered": 190,
+  "coverage": 0.9048,
+  "accuracy_answered": 0.9368,
+  "interval": [
+   0.9,
+   0.9684
+  ],
+  "sent": 20,
+  "accuracy_best_guess_when_sent": 0.75
+ },
+ "seven_way": {
+  "correct": 254,
+  "accuracy": 0.8759,
+  "interval": [
+   0.8379,
+   0.9138
+  ],
+  "by_section": {
+   "1005.11": {
+    "cases": 63,
+    "recall": 0.9524,
+    "precision": 0.8824
+   },
+   "1026.13": {
+    "cases": 68,
+    "recall": 0.8971,
+    "precision": 0.8971
+   },
+   "1002.9": {
+    "cases": 22,
+    "recall": 1.0,
+    "precision": 0.9565
+   },
+   "1006.38": {
+    "cases": 35,
+    "recall": 0.7714,
+    "precision": 0.9
+   },
+   "1022.43": {
+    "cases": 35,
+    "recall": 0.8286,
+    "precision": 0.7838
+   },
+   "1024.35": {
+    "cases": 22,
+    "recall": 0.9545,
+    "precision": 0.913
+   },
+   "none": {
+    "cases": 45,
+    "recall": 0.7556,
+    "precision": 0.8293
+   }
+  }
+ },
+ "words_found": 0.9897,
+ "category_matches_checked": 0.8762,
+ "list_cost_per_case_usd": {
+  "version_1": 0.00682,
+  "version_2": 0.00193
+ }
+}

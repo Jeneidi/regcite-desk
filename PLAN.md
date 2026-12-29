@@ -54,3 +54,11 @@ If the method changes after step 4, this test is spent and a new one is drawn.
 ## Models and spend
 
 Systems use Claude Haiku 5.5. Labels use Claude Sonnet 5.6. Total list price cap: $20.
+
+## Frozen before the final run
+
+Version 2 was chosen on the development cases. Claude Haiku records facts (problem, account, how the money moved) and copies the words that show them. Code maps the facts to a section. When a money dispute does not say which account it is, a word model trained on customer categories decides between credit card and deposit account. If that model is under 80% sure, the complaint is marked for a person.
+
+Development results on 210 core cases, checked labels: version 2 91.9%, version 1 76.7%, word model 82.4%, BM25 47.6%.
+
+Version 1 runs with the same prompt, model and parser as before, from an empty folder with a neutral system prompt. On the original 60 cases this setup matches 37 instead of 35.
