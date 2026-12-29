@@ -2,7 +2,7 @@
 
 Reads a bank complaint and names the federal rule a reviewer should open first, with the customer's words and the exact paragraph of the rule. It covers six rules, or answers "none".
 
-**90.0% right (405 of 450) on 2026 complaints it had never seen. The first version got 80.4% on the same complaints, or 83.3% if its over-long replies are forgiven.**
+**On 450 complaints from 2026 that it had never seen, it chose between the debit card rule, the credit card rule and neither, and was right 90.0% of the time. The first version got 80.4% on the same complaints, or 83.3% if its over-long replies are forgiven.**
 
 [Try the demo](https://regcite-desk.mjeneidi.com)
 
