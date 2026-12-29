@@ -1,0 +1,3902 @@
+{
+ "20062526": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt buyer accounts, including LVNV, are disputed as unverified and inaccurate on credit reports; validation and ownership proof demanded from collector."
+ },
+ "20142811": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector is reporting an account the customer says they never had, so the collector debt dispute procedure applies."
+ },
+ "18683777": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debit card ticket purchase: provisional credit, disputed chargeback status, and $2000 missing from the bank account with no refund credited."
+ },
+ "19880767": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes unauthorized card transactions on a checking account; Wells Fargo reversed the credit and denied the claim."
+ },
+ "18489719": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputes mortgage servicing rights transfer and demands RESPA notice of current owner or servicer; servicing transfer issue despite debt collection product."
+ },
+ "19789269": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer wants an online-opened checking account closed without mailing a letter; account closure procedure, no disputed transaction or covered error."
+ },
+ "19682249": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Cash App customer reports money taken, identity exposure and a marketplace payment scam; electronic transfer error procedures fit best, though details are vague."
+ },
+ "20396324": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collector is pursuing and reporting a debt the consumer disputes and demands be validated, with proof of ownership."
+ },
+ "19074800": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes collection accounts as inaccurate and unverified; Equifax is a bureau and cites FCRA reinvestigation, so none is also defensible."
+ },
+ "21645117": {
+  "label": "none",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Alleged $75,000 contract fraud with legal grievances; no identifiable electronic transfer or specific bank error procedure. A scam-transfer reading under 1005.11 is possible."
+ },
+ "21445098": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debtor disputes collector's credit reporting of education debts, demanding investigation, verification and deletion; collector disputes fall under Regulation F."
+ },
+ "18890033": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Lendmark is the original lender, not a collector; main problem is duplicate, reinserted, inaccurate tradelines it furnishes to credit bureaus."
+ },
+ "18906291": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer acknowledges the debt; complaint concerns refused payment plan, invasive requests and pre-legal threats, not the debt's validity or amount."
+ },
+ "20376841": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Dispute over a denied account-opening promotional bonus and its holding-period counting; no transfer error or other covered procedure."
+ },
+ "19665847": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer disputes a debt pursued by collector I.C. System and requests validation and deletion from credit reports."
+ },
+ "19243878": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing a $360 debt the consumer says is not theirs; disputed and validation requested."
+ },
+ "18941313": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Main problem is inability to close deposit accounts, plus a fund hold and conduct warning; no disputed electronic transfer or credit issue."
+ },
+ "21490198": {
+  "label": "none",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Objects to charged-off status without an apparent tax form; no clear collector dispute or credit report mentioned, though charge-off reporting is plausible."
+ },
+ "20336454": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing and credit-reporting a Spectrum debt the customer says was closed clear, with no verification or response."
+ },
+ "19048511": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized debit card transactions on a checking account and the bank's denial of that dispute."
+ },
+ "20001727": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes third-party debt buyers' collection accounts as unvalidated and still reported; the Equifax reinvestigation complaint concerns those collector debts."
+ },
+ "22304157": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Credit card credit balance owed to customer; refund check bounced and issuer won't pay electronically. Credit mishandling fits billing errors best."
+ },
+ "19283996": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing a cell phone debt the consumer says isn't theirs, unverified, and reported as derogatory."
+ },
+ "21186353": {
+  "label": "1022.43",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Capital One is the original creditor, not a collector; the dispute centers on an unverified, possibly not-theirs account being reported, despite validation language."
+ },
+ "18425092": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "A collector is pursuing a debt the consumer says is unverified, disputes collection authority and documentation, and it has been reported to credit bureaus."
+ },
+ "18415961": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a $740 debit from checking taken after revoking authorization; an unauthorized electronic transfer, even though the company is a lender."
+ },
+ "21234630": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card dispute over defective, misrepresented merchandise that Capital One denied twice; customer wants the charge reconsidered."
+ },
+ "19269715": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "A collection agency is pursuing a $1500 phone-service debt the customer says they never owed."
+ },
+ "19276834": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector is reporting a debt the customer does not recognize, and a validation request went unanswered."
+ },
+ "18610625": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes an unauthorized online charge on a Citi credit card, and the issuer denied the dispute."
+ },
+ "21548097": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Repeated fraud-alert card locks and failed alerts; no disputed transaction, billing error, or credit action."
+ },
+ "19696094": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes unauthorized debit card transactions on a Chime checking account and the company's delayed, denied investigation."
+ },
+ "20537137": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collection law firm keeps pursuing traffic camera violations for a vehicle not registered to the customer, so the debt is disputed as not theirs."
+ },
+ "19168933": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage escrow shortages and unexplained payment increases after servicing transfer are servicer escrow errors."
+ },
+ "21193202": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector is reporting an account the customer says they never had; this is a collector debt dispute, including credit bureau reporting."
+ },
+ "20989989": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Third-party collector is pursuing a $280 balance the customer says is invalid after cancellation; customer disputed it and requested validation."
+ },
+ "20997809": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Servicer denied permanent modification after completed trial payments across a servicing transfer, a loss mitigation and transfer handling error on a mortgage."
+ },
+ "18739776": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unpaid checking account sign-up bonus is a promotion dispute, with no disputed electronic transfer, credit billing, or other covered error."
+ },
+ "21476201": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing an alleged debt; consumer demands validation, disputes accuracy of credit reporting, and requests deletion."
+ },
+ "18437455": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer is misapplying payments, including to escrow, after an unwanted loan modification and mishandled forbearance request."
+ },
+ "21247899": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Dispute targets Equifax's credit bureau reinvestigation of a collection account; no collector is pursuing it, and furnisher direct-dispute rules don't cover bureaus."
+ },
+ "19343476": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Original lender, not a collector, allegedly reports inaccurate status, dates and payment history on the customer's closed loan account."
+ },
+ "20606194": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card holder disputes unauthorized charges and the issuer's denial after investigation, a billing error on a revolving account."
+ },
+ "19673627": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main goal is removing the card's late marks and account from the credit report; goodwill request concedes the debt, so none is arguable."
+ },
+ "21022506": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card dispute over a course refund the merchant allegedly blocked; issuer denied the dispute and customer wants the $330 back."
+ },
+ "20059591": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unapplied-for Capital One card appears on the credit report, apparently identity theft; the main problem is inaccurate bureau reporting by the lender."
+ },
+ "19076917": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputes an unverified collection tradeline and says the collector failed to validate it; bureau reinvestigation demand under FCRA is secondary."
+ },
+ "20608685": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer lost a large applied payment during a loan transfer, inflating the past-due or deferred balance."
+ },
+ "19381610": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer disputes a collection account as not theirs, from identity theft, demands verification and removal from credit report."
+ },
+ "21454854": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint concerns an advertised welcome bonus and introductory APR not honored; promotions and advertising, with no specific statement charge or posting error disputed."
+ },
+ "20069218": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Mortgage servicer allegedly delays assignment documents needed to refinance, a payoff/loan transfer-related servicing problem."
+ },
+ "20998948": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Auto lender allegedly reports inconsistent late status, past-due amounts and balances across credit bureaus; customer wants the reporting corrected."
+ },
+ "21207879": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing a debt the customer disputes as unverified, including credit bureau reporting; requests validation information."
+ },
+ "21305145": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector reports a paid collection with a wrong balance and date, and allegedly sent no validation notice; collector reporting disputes fall under Regulation F."
+ },
+ "18444264": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes unauthorized withdrawals, duplicate charges and uncredited refunds on a Cash App balance, and wants the money returned after investigation."
+ },
+ "21183166": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a duplicate card charge to a bank account; bank reversed provisional credit under a Regulation E dispute, leaving balance negative."
+ },
+ "20890862": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt buyer pursuing a debt; customer requests verification, proof of ownership and accounting, saying validation was never provided."
+ },
+ "21298583": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer says the judgment debt was paid, yet the company and its law office kept garnishing wages and misrecorded payments."
+ },
+ "20343170": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Disputed flight charge refund; product indicates a checking account, and FCBA wording alone does not clearly establish a credit card."
+ },
+ "19059005": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Debt collector reporting an account the consumer disputes, citing no proof of ownership or authority; framed as FCRA permissible purpose."
+ },
+ "20181822": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint is about repeated, unidentified collector calls and harassment; no specific debt is disputed as not owed, paid, wrong or unverified."
+ },
+ "20488059": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes an unauthorized merchant debit from a Chime account that was taken despite a block, overdrawing it."
+ },
+ "20971444": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputes a sold charge-off's reported balance in a complaint against a collector; the original creditor's reporting makes 1022.43 also plausible."
+ },
+ "19529643": {
+  "label": "1022.43",
+  "account_stated": false,
+  "close_call": true,
+  "why": "FCRA accuracy dispute of an account with Credit Acceptance, an auto lender rather than a third-party collector, despite the debt collection product."
+ },
+ "21705317": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Dispute is with Equifax, a credit bureau, over failing to locate the file and reinvestigate. No furnisher or collector error is identified."
+ },
+ "19108756": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Collector pursues a gym debt the customer says was cancelled in time; harassment is prominent, but the debt itself is disputed."
+ },
+ "21139947": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collector pursuing an unverified debt; consumer requested validation, received none, and calls continue despite cease request."
+ },
+ "18496141": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes accuracy of collection accounts and asks for verification or removal, though the complaint targets a credit bureau rather than the collector."
+ },
+ "21723366": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Disputes a charge for an undelivered food order that Chime denied; product field indicates a credit card, likely Credit Builder."
+ },
+ "19682652": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "A debt buyer or new collector is demanding the full balance despite an executed settlement and partial payment, so the customer disputes the amount."
+ },
+ "20963913": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint concerns excessive collector calls after a request to reduce them; no dispute about the debt itself."
+ },
+ "20544990": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint is about third-party contact and harassing calls; the debt itself is not disputed as wrong, paid, not theirs or unverified."
+ },
+ "19099807": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Issuer terminated the credit card and lost credit limit; customer objects and demands an explanation for the closure."
+ },
+ "21873494": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Complaint is about excessive collector text messages and a request to stop them; the debt is only called alleged, with no actual dispute or verification request."
+ },
+ "21492095": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer denies any account with a debt collector that is reporting it on their credit file."
+ },
+ "20232616": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursued a debt the clinic says never existed; customer paid and wants the money back."
+ },
+ "20962744": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Lender Upgrade still reports an allegedly identity-theft account on credit reports; customer wants it deleted, not a billing charge corrected."
+ },
+ "20214075": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer requests validation and disputes a debt pursued by Portfolio Recovery Associates, a debt buyer, including possible credit reporting."
+ },
+ "19356552": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collector is pursuing a bill the customer says is not theirs, for a service or numbers they never had."
+ },
+ "19054033": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer mainly wants the servicer's disputed delinquency reporting corrected or deleted; payment application concerns support that credit report dispute."
+ },
+ "20495314": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector is pursuing and reporting a disputed, originally inaccurate apartment balance without validation; customer wants recall and credit reporting removed."
+ },
+ "18586636": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized pending debit card charges on a checking account and says the bank has not helped resolve them."
+ },
+ "21922730": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Closing balance of a checking account not delivered due to paper check problems; money held after closure, with no disputed electronic transfer."
+ },
+ "18634143": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer failed to pay flood insurance from the account and has not returned calls, an insurance payment servicing error."
+ },
+ "19742212": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer disputes an alleged debt, says validation was not provided, and objects to collection and credit reporting of it."
+ },
+ "20762027": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing a debt the customer says they never agreed to and was not validated; customer wants it removed."
+ },
+ "23224702": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Complaint faults mortgage servicer's handling of third-party payoff, account access, deed in lieu and foreclosure protections; business-property context makes none plausible."
+ },
+ "20090661": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer disputes validity of a collection account reported by a debt collector, which they do not recognize, and requests investigation."
+ },
+ "21485774": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Consumer demands validation, ownership and authority to collect a disputed loan under a debt collection complaint; lender/servicer role makes none arguable."
+ },
+ "18520396": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer issued insurance premium refund to wrong payee and in an unexplained amount, then refused correction: a servicing error on insurance."
+ },
+ "19040127": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer says they never had the account; a debt collector is reporting it on their credit file, so collector debt dispute applies."
+ },
+ "21173305": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main grievance is the credit union reopening a closed account and leaving it overdrawn; the mortgage payment's electronic, unauthorized nature is unclear."
+ },
+ "21505368": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing a debt the consumer disputes as inaccurate and time-barred, including credit bureau reporting."
+ },
+ "19777666": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer denies any account with a debt collector that is reporting it to their credit file; collector reporting of disputed debt falls here."
+ },
+ "20153122": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card charge for hotel rooms disputed as not as agreed and cancelled; issuer mishandled and denied the billing dispute."
+ },
+ "20548137": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collector pursuing a debt the consumer disputes as unverified, including credit reporting; cease-communication demand is tied to that dispute."
+ },
+ "21749495": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized charges on a lost credit card remain unresolved by the issuer, with interest and minimum payments still being billed."
+ },
+ "19588867": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputes an unverified collection account, possibly from identity theft, and demands validation; Hyundai as likely original creditor makes 1022.43 plausible."
+ },
+ "21770806": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized transfer from a Cash App savings balance; company declined the dispute and money not returned."
+ },
+ "19677343": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing a balance the customer says they never opened; this is a debt-not-mine dispute."
+ },
+ "19284538": {
+  "label": "1022.43",
+  "account_stated": false,
+  "close_call": true,
+  "why": "First Tech is a credit union, not a debt collector, and the consumer disputes its reported charge-off; the template's validation demands point toward 1006.38."
+ },
+ "19713227": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collector pursues a decade-old $8,000 debt, refuses proof without court, and the customer questions it. This is a debt validation dispute."
+ },
+ "20551053": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector reporting an account the consumer says they never had, which is a disputed debt reported to a credit bureau."
+ },
+ "18703077": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer demands validation of a debt, including amount, original creditor and ownership, and says no verification has been received."
+ },
+ "20381581": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Bank set off insurance proceeds against its own charged-off checking debt; this is a setoff authority dispute, not a transfer error or debt-validity dispute."
+ },
+ "20503553": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Servicing transfer left loan payment history unavailable from either servicer, blocking a refinance; a mortgage servicing transfer problem."
+ },
+ "21866172": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputed transactions on a Netspend account; company denied or delayed provisional credit, which falls under electronic fund transfer error resolution."
+ },
+ "18526906": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt buyer pursues a $360 debt the customer disputes, with validation requests unresolved and credit reporting threatened."
+ },
+ "19972555": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collector is pursuing a debt the customer says is not theirs, attributed to stolen information; this is a collector debt dispute."
+ },
+ "18817460": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized recurring debit card charges and the credit union's denial of the fraud claim."
+ },
+ "19453037": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Cardholder disputes a credit card charge for a meal not as agreed and objects that TD Bank sided with the merchant."
+ },
+ "18599071": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Merchant refund to card not credited; product is credit card, so billing error procedure applies, though Affirm may be a pay-later loan."
+ },
+ "22768499": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer says they never had an account with the debt collector, which is reporting it on their credit file."
+ },
+ "19133793": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector is reporting a debt on the credit file that the customer says is not theirs, having never had an account."
+ },
+ "18905410": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Deferred interest applied when the promotion expired; complaint is about disclosure and store sales talk, not a posting or billing mistake."
+ },
+ "21635634": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main grievance is mortgage payoff and payment mishandling: wire not applied or confirmed, extra interest demanded. Commercial-purpose loan makes none defensible."
+ },
+ "18591367": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Merchant refunds not credited to card and dispute closed prematurely; the checking auto-debit is a consequence of the uncredited card balance."
+ },
+ "20854736": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer paid the debt and wants a credit bureau to remove an accurately marked paid collection; no collector is pursuing a disputed debt."
+ },
+ "19264630": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputes interest and late fees on a credit card despite paying charges; collections and credit reporting are side effects, and Citibank is the issuer."
+ },
+ "19916999": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Main problem is unexplained account closure and access to the remaining balance afterward; no specific electronic transfer is disputed as erroneous."
+ },
+ "20839180": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt buyer reports a collection account the consumer disputes as inaccurate and unvalidated, demanding proof of ownership and verification."
+ },
+ "20488223": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a card charge for services not rendered and the issuer's handling; credit card product and cited Regulation Z indicate credit billing error."
+ },
+ "21581600": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Mortgage servicer denies the customer is on the loan and withholds information; servicing procedure fits best, though it resembles an information request."
+ },
+ "19155379": {
+  "label": "1022.43",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer says identity theft accounts were reinserted on their credit report and wants Capital One to reinvestigate and stop furnishing them."
+ },
+ "21453679": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Product and company show a debt collector reporting a debt the consumer says stems from identity theft; other listed accounts raise credit-reporting disputes."
+ },
+ "18876945": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes denial of a claim for unauthorized debit card transactions on a checking account, following alleged malware and account takeover."
+ },
+ "21197499": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized withdrawals from a hacked online savings account and mentions submitted dispute forms."
+ },
+ "19973995": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer says hotel payments were diverted to Cash App or another account and wants them traced; closure and loan-denial complaints are secondary."
+ },
+ "19217427": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a card charge for undelivered merchandise and the issuer's denial; credit reporting is a consequence of the still-disputed charge."
+ },
+ "19209425": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer mainly seeks correction of Discover's late-payment reporting to credit bureaus; no charge or late fee is disputed."
+ },
+ "22670843": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Bank closed checking and savings accounts and is holding the funds until a check is mailed; no disputed electronic transfer or credit."
+ },
+ "19884269": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Account takeover concern: fraudster added as authorized user, fraudulent debit card opened. Attempted purchases were declined, so no posted charge or transfer is disputed."
+ },
+ "18898807": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "A debt collector is pursuing a bill the customer says was already refunded through a won bank dispute, so the debt is contested."
+ },
+ "18639911": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Servicer MOHELA's forgiven student loan still shows as owed on the credit report; customer wants the reporting corrected."
+ },
+ "19244279": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main complaint is the issuer closing the credit card without a specific reason; customer wants explanation and reinstatement. Charge disputes are background."
+ },
+ "20405988": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card dispute of a hair transplant charge for services not delivered as agreed, which the issuer denied after allegedly inadequate investigation."
+ },
+ "21441360": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputes unauthorized deductions from incoming Cash App funds to repay a loan, uncredited; loan servicing complaint is the close alternative."
+ },
+ "20828394": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing and credit-reporting a debt the customer says is unverified after a validation request."
+ },
+ "19902299": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing a debt the consumer disputes as inaccurate, requesting validation and credit report deletion."
+ },
+ "20009442": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Cardholder disputes unauthorized in-store credit card charges after losing card; issuer denied the dispute and appeal."
+ },
+ "19563020": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer says an unrecognized Capital One card appears on their credit report and wants it removed; no specific charge or collector is disputed."
+ },
+ "22165042": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Deferred interest applied after the promotion ended; complaint concerns sales disclosure and a goodwill reduction, not a posting or calculation error."
+ },
+ "20189675": {
+  "label": "none",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Identity-theft account to be purged from internal records; no specific charge, credit report entry or collector is disputed."
+ },
+ "21141717": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debit card charges for deficient, misrepresented and post-cancellation pest services; customer wants money back after bank denied the debit dispute."
+ },
+ "20002501": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collection agency pursues a debt the customer says stems from identity theft and keeps re-reporting it to the credit bureau."
+ },
+ "19902161": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card dispute over undelivered merchandise; Discover reversed the dispute without explanation, a billing error handling issue."
+ },
+ "21134605": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing accounts the customer says were fraudulently opened, unverified, and reported to credit despite repeated disputes."
+ },
+ "21286811": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer mishandled property tax refund checks and escrow; customer wants the funds refunded and escrow payment adjusted."
+ },
+ "20755697": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card dispute over rental services not as agreed and a promised refund never credited, which the issuer denied."
+ },
+ "18561226": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes unauthorized transactions on a checking account and objects to the denial and withheld provisional credit."
+ },
+ "19541201": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Chase denied a credit card application and the customer disputes the reason and wants an explanation, which is an adverse action notice issue."
+ },
+ "20294988": {
+  "label": "none",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Account opened in customer's name without permission; they want it closed. No disputed transaction, credit report or collector."
+ },
+ "18982800": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Identity-theft credit cards used for fraudulent transactions; customer denies responsibility for payment. Credit report damage is mainly a side effect."
+ },
+ "20514729": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer cannot verify identity or access Cash App and wants it deactivated and reopened; login and account access trouble, no disputed transaction."
+ },
+ "18554024": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputes a $3,000 set-off withdrawn from a bank account as unauthorized and wants it refunded; set-off may fall outside Regulation E."
+ },
+ "18681829": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Issuer closed the business credit card over unverified business activity; customer disputes the stated reason for this adverse action on a credit line."
+ },
+ "20382108": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a debt held by a collector, ProCollect, and requests validation and removal from credit reports."
+ },
+ "21162492": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursues and reports a lease balance the consumer says was waived by an early termination agreement, so the debt is disputed."
+ },
+ "18700950": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized card-not-present debit transactions on a checking account and the bank's denial of reimbursement."
+ },
+ "21554700": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer was denied a credit card application and is frustrated, which falls under adverse action notice for credit."
+ },
+ "21189078": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Citibank froze a new card after a suspicious activity flag, blocking the balance transfer; suspended credit and alleged discrimination point to adverse action."
+ },
+ "21443593": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a credit card charge for unverified or undelivered repair service, and the issuer denied the dispute as untimely."
+ },
+ "18890784": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collector pursues and credit-reports a $630 insurance debt the customer says is invalid and already paid."
+ },
+ "21212898": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputed Synchrony card charge for undelivered goods; customer says issuer mishandled the investigation and lost the dispute file."
+ },
+ "20985384": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes unauthorized transactions on a Chime checking or savings account and the denied investigation; account closure is secondary."
+ },
+ "22236715": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collector reports a utility debt the consumer says is not theirs, opened through identity theft, and requests investigation."
+ },
+ "19212358": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector is reporting an account the consumer says they never had, which is a disputed debt reported to credit bureaus."
+ },
+ "18724893": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "A debt collector is reporting an account the customer says they never had, which is a disputed debt reported to a credit bureau."
+ },
+ "20088181": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt buyer Midland is pursuing a credit card debt the customer disputes as unverified, and is reporting it to credit bureaus."
+ },
+ "22365802": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Deposit account restricted and closed without notice, with funds held pending a mailed check; no disputed transfer or credit decision."
+ },
+ "21417195": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Unconsented card application left a hard inquiry on the credit report, which the customer disputes; no charge or collector is involved."
+ },
+ "19954517": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card dispute over catering not delivered as agreed; issuer denied it and reversed the provisional credit."
+ },
+ "19119049": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer says accounts on credit report are identity theft, not theirs; company is a debt collector reporting them."
+ },
+ "20077147": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputes an active collection tradeline, said to be duplicate, dismissed in court and contrary to the company's prior statement; seeks deletion."
+ },
+ "19965475": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer disputes a debt pursued by a debt collector/buyer and requests validation, including removal from credit reports."
+ },
+ "22668163": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer cannot get Ally to close an empty checking account; deposit account closing falls outside all error, dispute and notice procedures."
+ },
+ "20493775": {
+  "label": "1006.38",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Demands validation of an alleged debt still being credit-reported, using collector-dispute language, though the named company may be a bank furnisher."
+ },
+ "23059306": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector reports a collection the consumer does not recognize; validation requested and reporting disputed."
+ },
+ "22520030": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collector I.C. System is reporting a disputed, unverified collection account; the customer says no proof the debt is theirs was provided."
+ },
+ "20284681": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized charges on a credit card, with the issuer failing to record or investigate the reported fraud."
+ },
+ "20080076": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a Discover card charge for cremation services never delivered and the issuer's denial of that dispute."
+ },
+ "20046155": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector Midland Credit is reporting a debt the customer says is not theirs; collector credit reporting of disputed debt falls under debt disputes."
+ },
+ "20097743": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer denies any account with debt collector CREDENCE RM and disputes its credit reporting of the debt."
+ },
+ "19273618": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unrequested card opened in customer's name; they want it cancelled and explained. No charge, credit report entry or collector is disputed."
+ },
+ "21132809": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Objects to deferred interest and APR charged under the terms and seeks a goodwill balance waiver; no specific billing error is identified."
+ },
+ "19234379": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt buyer pursuing a debt the consumer disputes, requesting validation and objecting to its credit report entry."
+ },
+ "18504267": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursued and credit-reported a debt after the consumer requested validation; the dispute and verification procedure applies."
+ },
+ "21513617": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector pursuing an unverified debt, ignoring the validation request and still reporting it to credit bureaus."
+ },
+ "19421674": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputed unauthorized credit card charge; provisional credit reversed without adequate written explanation or documentation."
+ },
+ "19973509": {
+  "label": "none",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Gold courier scam loss; no disputed electronic transfer from a consumer account is described, only liquidated assets handed over physically."
+ },
+ "23033502": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector reports an account the consumer says they never had; disputed debt reported to credit bureau."
+ },
+ "18403004": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "A debt collector is reporting a debt to credit bureaus that the consumer says is not theirs, having never had an account with them."
+ },
+ "21037935": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Synchrony closed the customer's existing credit card accounts after returned payments; customer objects to the closures and cites the stated reasons."
+ },
+ "21737090": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Disputes unauthorized recurring debit card charges on a Chime account and the denial of the fraud claim."
+ },
+ "21583865": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a $1300 transfer a representative made to an unknown destination, and Chime denied the claim after investigating."
+ },
+ "19041257": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector reporting an account the consumer disputes as unvalidated and possibly not theirs; collection debt dispute including credit reporting."
+ },
+ "21241526": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main problem is the servicer's late-payment credit reporting; customer seeks removal, though mostly as goodwill after admitting the missed payment."
+ },
+ "19387302": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer disputes a billed-for, never-used service that a debt collection company is reporting on their credit report."
+ },
+ "18530664": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes unauthorized scam-related transactions on a Chime account and says the bank denied the dispute without reasonable investigation."
+ },
+ "19118222": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly changed the payment due date after a servicing transfer, creating false delinquency and stacked payments."
+ },
+ "21766214": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Disputes unauthorized transfers from a Chime account after a lost phone, and the company denied most of the claims."
+ },
+ "19091266": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint is about Capital One Shopping advertised web bonuses and cash back not being credited; a rewards/promotion dispute, not a billing or transfer error."
+ },
+ "18405066": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card charge for cancelled, never-delivered stools; issuer closed the dispute and refused to reverse it."
+ },
+ "18951197": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": true,
+  "why": "ATM misdispense dispute with provisional credit reversed points to Regulation E; Comerica's prepaid benefits cards make the credit card product doubtful."
+ },
+ "21406738": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector reports a collection account the customer previously disputed, says is inaccurate and unverified, and wants investigated or removed."
+ },
+ "20506756": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "A debt collector is reporting an account the consumer says they never had, so the debt dispute procedure applies."
+ },
+ "20985225": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Identity-theft auto loan filed under debt collection, so a debt not theirs is apparently being pursued; Capital One as original lender makes none plausible."
+ },
+ "22073971": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main complaint is Truist furnishing an allegedly inaccurate fraud designation to Early Warning Services; customer wants it removed."
+ },
+ "20784977": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Main issue is the card issuer's credit reporting of a charged-off account and unverified delinquency history; missing statements support that reporting dispute."
+ },
+ "18944070": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt buyer collecting and credit-reporting a debt the consumer says is unverified, not theirs, and possibly inaccurate."
+ },
+ "22167540": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized $67 credit card charge after theft; issuer denied the dispute without explanation and the customer still wants it reversed."
+ },
+ "18452820": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes stolen funds from Chime account and the denied dispute, an unauthorized electronic transfer from a deposit account."
+ },
+ "19558030": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer demands a debt collector validate a collection account and stop collecting and credit reporting until verified."
+ },
+ "19580330": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes an unauthorized $15 Cash App card transaction made while the card was locked, and the company denied the dispute."
+ },
+ "20020063": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes inaccurate credit bureau reporting of a Comenity store account; Comenity is the creditor and furnisher, not a third-party debt collector."
+ },
+ "22244826": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a rental charge on a Citi charge card for unacceptable services and uncredited refund, and Citi's handling of that dispute."
+ },
+ "20583944": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes debts, says collectors failed to validate them, continue collecting and may be reporting unverified information to credit bureaus."
+ },
+ "21688223": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Lender/servicer New American Funding allegedly reports a derogatory $290,000 account inaccurately; customer wants it corrected or removed from credit reports."
+ },
+ "19952350": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Account closed without notice and the remaining money withheld; money held after closure falls outside the listed error and dispute procedures."
+ },
+ "19118742": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Servicer's escrow analyses ignore tax exemption and lower insurance premium, over-collecting payments; customer wants corrected analysis and refund."
+ },
+ "21705474": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Student loan servicer allegedly reports inaccurate derogatory information on zero-balance accounts; no collector is pursuing a debt."
+ },
+ "18869324": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer denies any account with a company they identify as a debt collector, which is reporting it on their credit file."
+ },
+ "18910045": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly paid only part of property taxes from escrow, contrary to the borrower's elected payment timing, affecting escrow and tax filing."
+ },
+ "21401058": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes derogatory credit report information; named company is a lender, though debt collection product suggests collector reporting."
+ },
+ "21122866": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized debit card transactions after theft, with provisional credit and investigation failures; account closure is secondary."
+ },
+ "21175169": {
+  "label": "1006.38",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Debt collection; consumer requests validation, original contract, payment history and ownership proof, disputing the collector's right to pursue the debt."
+ },
+ "21192625": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes how Capital One, the lender, reports a charged-off revolving account's balance, limit and past-due amount to credit bureaus."
+ },
+ "21436994": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Credit card purchase where the merchant took back the freezer without refunding; goods not as agreed or credit not issued."
+ },
+ "19136911": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Servicer, not a collector, is reporting an unrecognized, possibly fraudulent student loan to credit bureaus; customer wants verification and removal."
+ },
+ "20112922": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Bank closed and restricted the deposit account, holding deposited funds. No disputed transfer or credit decision; closure holds fall under none."
+ },
+ "20685847": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer has not refunded an escrow surplus after transferring the loan and full escrow balance; this is an escrow servicing error."
+ },
+ "20098605": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Contact information not updated, blocking online access and tax form delivery; no payment, escrow, fee, payoff, transfer or foreclosure error alleged."
+ },
+ "19428824": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Collector pursues a chargeback fee debt the customer says is not theirs, supplying unsigned, inaccurate documentation to verify it."
+ },
+ "19734984": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Lender is allegedly misreporting a charged-off loan's balance and status on credit reports; uncredited payments and fees are offered as reasons it's wrong."
+ },
+ "20105713": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt buyer Spring Oaks reports a loan the customer says was opened by identity theft; the dispute is that the debt isn't theirs."
+ },
+ "19974716": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt collector HW Holding reports an account the customer says never existed; this disputes the debt and its credit reporting."
+ },
+ "20010220": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a debt pursued by a collection agency and requests validation and removal from credit reports."
+ },
+ "21194493": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer force-placed insurance, took payments from the customer, and applied the refund to an escrow shortage instead of returning it."
+ },
+ "20834390": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Funds not returned after deposit account closure; no disputed electronic transfer or credit issue. Money held after closure falls under none."
+ },
+ "20110255": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a double charge paid through Cash App and the denied dispute and appeal, a debit card merchant error."
+ },
+ "18724465": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Dispute with credit bureaus to remove a collection entry under FCRA; no collector conduct or lender furnishing error is raised."
+ },
+ "18523651": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer describes own phone and payment difficulties on a since paid-off mortgage; no clear servicer error is alleged."
+ },
+ "18925427": {
+  "label": "1022.43",
+  "account_stated": false,
+  "close_call": true,
+  "why": "PenFed is a lender, not a third-party collector, and the harm cited is credit reporting of an unverified debt, despite debt-validation wording."
+ },
+ "21173986": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "IRA savings closure, unsigned rollover form, withholding and paper distribution check; no electronic transfer, credit, or debt dispute involved."
+ },
+ "21745365": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Problem is account closure obstacles and a service charge from pending interest; no transfer is disputed as erroneous or unauthorized."
+ },
+ "18449398": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Dispute is over eligibility for a promotional hotel credit and misleading search presentation, not a billing error; the charge itself is uncontested."
+ },
+ "18637347": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint concerns confusing dates in fraud alert texts causing card replacements; no charge, credit, payment or statement error is currently disputed."
+ },
+ "21112270": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes a $3200 transfer to an unknown recipient, cites possible account compromise, and objects to Chase denying the claim."
+ },
+ "20565464": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debt buyer reports a collection account the consumer disputes and says was never verified or documented."
+ },
+ "18411444": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Lender closed the credit card without explanation or notice; customer wants the reason. Disputed late-payment reporting is a strong secondary issue."
+ },
+ "21731891": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a deposit-screening fraud flag held by a consumer reporting agency over a scam check; no listed error, dispute or notice procedure covers it."
+ },
+ "20174507": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes authorization of CareCredit charges on a revolving account, citing misunderstanding, and seeks balance and credit reporting correction."
+ },
+ "20225786": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Main complaint is Chime closing deposit accounts without notice or reason and keeping the balance; no transfer disputed, and deposit closures fall outside these procedures."
+ },
+ "18655908": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes a card statement credit posted for less than promised, with the late report stemming from it; promotion exclusion is a plausible alternative."
+ },
+ "19074517": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Bank closed checking account and is holding funds, including a deposit; deposit account closure with money held falls outside the listed procedures."
+ },
+ "20608670": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Robinhood restricted then closed an investing account and is holding the funds; money held after closure, with no disputed transfer."
+ },
+ "19696301": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer did not credit a payment and is charging fees and late charges, a mortgage servicing error."
+ },
+ "21048057": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Identity-theft account opening with a stalled fraud investigation; no specific charge, credit report or collector disputed, though the delinquency notice suggests unauthorized charges."
+ },
+ "21085964": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes an unauthorized transit card charge on a Citi credit card, services not received, and the issuer ruled against them."
+ },
+ "18435248": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card purchase of goods never delivered; merchant accepted the loss, but American Express has not resolved the dispute or refunded."
+ },
+ "20074217": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Dispute was already credited; the complaint is about the account being frozen, deactivated and funds held, which is account closure."
+ },
+ "22573455": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Cardholder disputes a $10,000 credit card charge for services misrepresented and not performed, and says the issuer failed to properly investigate."
+ },
+ "21452124": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Cardholder disputes a credit card charge for merchandise never received, and the issuer reversed the chargeback based on shared package room delivery proof."
+ },
+ "19515041": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes Citibank's denials and inconsistent investigation of credit card transaction disputes, a billing error handling complaint."
+ },
+ "19981433": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer says Wells Fargo mishandled an ATM dispute, with no provisional credit or extension notice under Regulation E."
+ },
+ "23145831": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes duplicate and incorrect debit transactions and MoneyLion's investigation, provisional credit and records handling, all Regulation E error procedures."
+ },
+ "19038074": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Servicer says a paid-off student loan is still owed and reports it unpaid; correcting the credit report is the main remedy sought."
+ },
+ "20515211": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes unauthorized subscription charges and resulting late fees on a Citi card account; credit reporting harm is a side effect of the still-disputed charge."
+ },
+ "21096521": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Cardholder disputes a fraudulent charge on a Goldman Sachs credit card (Apple Card) and says repeated disputes have not resolved it."
+ },
+ "19130596": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized debit card transactions and says Bank of America denied the claim without a proper investigation."
+ },
+ "18654699": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer admits the late payment was accurately reported and asks only for goodwill removal; no error, dispute or notice procedure applies."
+ },
+ "19001690": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Someone else is applying for a card in the customer's name; no charge, credit report or collector is disputed, and the denial itself is welcome."
+ },
+ "18995126": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer failed to apply leftover escrow funds to principal after escrow removal, a mortgage escrow and payment servicing error."
+ },
+ "20554022": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debit card merchant dispute over excess rental car withdrawals; bank reversed provisional credit and allegedly failed to investigate reasonably."
+ },
+ "19067137": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Student loan servicer reported a late payment during deferment; customer wants the credit report corrected."
+ },
+ "19986429": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Lender closed an existing business line of credit after hardship enrollment; customer objects and wants it reinstated."
+ },
+ "19179990": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint is about a refused Cash App replacement card over alleged age discrimination; no disputed transfer, billing error or credit application."
+ },
+ "18957421": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer was denied a Truist credit card application and wants the denial reversed; this concerns notice of adverse action on credit."
+ },
+ "20129509": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a Cash App payment to a merchant who never delivered services, and the company refused a refund because it was authorized."
+ },
+ "19576925": {
+  "label": "none",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Incoherent narrative about rent, housing, lenders and unfamiliar accounts; no identifiable disputed electronic transfer, credit report, collector or other covered error."
+ },
+ "20701939": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes an unauthorized $2500 charge on an Apple Card and the issuer's repeated denial of that dispute."
+ },
+ "20378400": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint is about permanent Cash App account closure without explanation; no disputed transfer, charge, credit application or debt."
+ },
+ "21710706": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputed credit card charge for a booking change not honored; customer contests Chase's rebill and billing-error investigation."
+ },
+ "20384614": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Cancelled Apple Card installment purchase still shows on the card; customer wants the charge and hold reversed, and filed a dispute."
+ },
+ "21836036": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized Cash App transfers drawn from the customer's bank account; customer wants the money recovered and the dispute remains unresolved."
+ },
+ "21641650": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card holder disputes unauthorized charges and says the issuer denied the claim, omitted transactions and mishandled the investigation."
+ },
+ "21110409": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a $5,000 card charge and the issuer's handling under TILA; the autopay collection is a consequence of that billing dispute."
+ },
+ "18918686": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Cardholder disputes unauthorized credit card charges and the issuer's handling, including removal of provisional credits before a final determination."
+ },
+ "21562002": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized Cash App transactions took funds, and the investigation is unresolved past deadlines; account closure is secondary since customer still wants money back."
+ },
+ "22509821": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a credit card purchase of defective merchandise and the issuer's denial of the dispute as untimely."
+ },
+ "19265576": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer still disputes unauthorized credit card charges; the delinquency and credit report damage are side effects of that dispute."
+ },
+ "18844026": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized Apple Card charges, disputed repeatedly, with the issuer reinstating them; a credit card billing error dispute."
+ },
+ "19066121": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage payment rose due to escrow shortage from taxes and insurance; customer awaits servicer's promised escrow reevaluation."
+ },
+ "21719697": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Credit card application appears stalled on identity verification with a deadline, leaving it unresolved; could also be read as a customer service failure."
+ },
+ "20165719": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes an unauthorized credit inquiry on an Equifax report; no account, transaction, debt or furnisher reporting is at issue."
+ },
+ "20826787": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a $380 hotel charge on a credit card and says the issuer refused to process the dispute."
+ },
+ "19937025": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly mishandled fees, foreclosure during modification review, payoff, partial claim funds and payoff quote."
+ },
+ "21403158": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes an unauthorized subscription charge to a debit card that overdrew the bank account; narrative overrides the credit card product."
+ },
+ "21668398": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Lender closed an existing credit card account; customer wants a clear, consistent reason and restoration of rewards forfeited by the closure."
+ },
+ "20492331": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Money held after account closure: mailed cashier's checks never received and not reissued. No electronic transfer or credit dispute."
+ },
+ "21621343": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer mainly contests denied fraud disputes over unauthorized charges on a checking account; closure and returned deposit are secondary."
+ },
+ "21200427": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly misapplied payments and shows unexplained past due balance; customer requests correction and accounting."
+ },
+ "19075037": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Main problem is frozen funds and account closure after a fraud report; customer seeks access to money, not correction of a specific disputed transaction."
+ },
+ "21768244": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized charges drained the customer's Chime account, and Chime concluded they were authorized; this is an electronic fund transfer dispute."
+ },
+ "20186555": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Chase, a lender rather than a debt collector, pursues and has long reported a card the customer believes was opened by identity theft."
+ },
+ "19966676": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes unauthorized Sendwave transactions on a checking account; bank denied the claim and withheld the provisional credit."
+ },
+ "19078437": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly charged taxes on an unsecured lot, misapplied a payment to legal fees, inflated the balance and started foreclosure."
+ },
+ "21679478": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer cannot withdraw PayPal balance because of card-linking requirements; this is an access and service problem, with no disputed or erroneous transfer."
+ },
+ "22849968": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputed recurring charges on a checking account; bank reversed temporary credit and denied the dispute."
+ },
+ "20076968": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized transactions, denied without documentation; account closure is secondary and the disputed money is still sought."
+ },
+ "18640602": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a credit card charge for a transaction that never settled, and the issuer closed the dispute and refuses correction."
+ },
+ "22627883": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unpaid account-opening bonus is a promotion dispute, with no disputed electronic transfer or other covered error."
+ },
+ "21030258": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes deferred interest applied under promotional terms, citing unclear disclosure and seeking goodwill waiver; no billing, posting or calculation error alleged."
+ },
+ "21645501": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Auto lender reported a late payment; customer disputes how it arose and asks for correction. Servicing and customer service complaints are secondary."
+ },
+ "19560641": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes unauthorized card charges on a checking account and says the bank denied the claim without investigating."
+ },
+ "22369089": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Cardholder disputes a canceled purchase whose refund was not credited to the card account, causing late fee and inaccurate credit reporting."
+ },
+ "19905064": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a late payment that Affirm, a lender rather than a collector, reports to credit bureaus on a paid, closed account."
+ },
+ "21728300": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Card issuer keeps reporting a store card the customer says was opened through identity theft; wants documentation or reporting corrected."
+ },
+ "22366045": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card application denied for suspected fraud; customer objects to the reasons given and the adverse action process."
+ },
+ "19000072": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes an unauthorized PayPal charge that posted to their bank account, and PayPal's denial of the fraud claim."
+ },
+ "21283812": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes Current's denial of an $820 debit card dispute for furniture never delivered, a debit card merchant dispute under Regulation E."
+ },
+ "21128875": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Unrecognized card application and hard inquiry; customer wants it stopped. No charge or reported account disputed, and Regulation V direct disputes exclude inquiries."
+ },
+ "19121523": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Lender closed an existing credit card without notice; customer objects and did not know why."
+ },
+ "20779294": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes how the mortgage servicer applied extra payments between interest and principal, a payment application issue, though it may simply follow loan terms."
+ },
+ "21003159": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized debit card transactions after the card was lost, and Chase closed the dispute claim the same day it was filed."
+ },
+ "21218695": {
+  "label": "1022.43",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Lender's old account shows wrong dates on the customer's credit report and is harming their credit; this is a direct furnishing dispute."
+ },
+ "18688931": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a credit card charge for misrepresented add-on services, and the issuer refused to investigate or process the dispute."
+ },
+ "19787539": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint is about an advertised card perk (in-flight Wi-Fi) not working; no statement charge, payment or credit is disputed as a billing error."
+ },
+ "19109482": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes unauthorized withdrawals from a Chime account; declined transactions and rude service are secondary."
+ },
+ "21025868": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card charge for a travel membership the customer says was misrepresented and not as agreed; issuer denied the dispute."
+ },
+ "20299346": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint targets undisclosed deferred-interest promotion and marketing; interest appears charged per plan terms, with no posting, calculation or transaction error alleged."
+ },
+ "20501191": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly misapplied payment and escrow change, creating a false delinquency despite repayment plan compliance."
+ },
+ "19137489": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Transactions of $290 appear on a newly approved credit card never received; card delivery failure and locked online access are also central complaints."
+ },
+ "22570000": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card holder disputes an unauthorized membership renewal charge for an inactive service and asks for reinvestigation after the merchant rebuttal."
+ },
+ "21388840": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes unauthorized transactions with added interest on a credit card; the bank's refusal to process the claim is the main problem."
+ },
+ "21708078": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Paid-off mortgage, but Wells Fargo never recorded the lien release, blocking a sale; this is a mortgage servicing payoff error."
+ },
+ "18497138": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized merchant withdrawal attempts from checking that continue despite revocation and stop-payment requests to Chase."
+ },
+ "18857023": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer received a card they don't recall applying for; no disputed charge, credit report entry or collector is raised."
+ },
+ "21510166": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes Chime's credit bureau reporting of a secured card account opened without consent and wants it removed."
+ },
+ "20565179": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Paper check deposited for a partner came back as fraudulent; check fraud falls outside the listed error and dispute procedures."
+ },
+ "18827430": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": false,
+  "why": "A debt collector's disputed, unverified debt and its credit bureau reporting, with a Regulation F validation demand."
+ },
+ "20552913": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card charge for goods never delivered; Citi denied the dispute and customer still wants the credit."
+ },
+ "20393786": {
+  "label": "none",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Dispute with Google Play and a developer over revoked app content; no payment card, bank account or stored balance is identified."
+ },
+ "19079322": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer failed to pay property tax from escrow on time, causing penalties charged to escrow; classic servicing error."
+ },
+ "21075445": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized credit card charges from stolen mailed cards that the issuer refuses to remove; autopay deduction is secondary."
+ },
+ "18889377": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card charge re-billed after merchant credit and return of defective chair; issuer refused to accept the dispute."
+ },
+ "18957341": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes fraudulent fund transfers from a bank account and the bank's refusal to treat them as fraud; this contradicts the credit card product."
+ },
+ "18706327": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer is delaying release of insurance loss-draft funds and giving no clear inspection criteria, a servicing error."
+ },
+ "21102500": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Unauthorized transactions after account takeover; Block's Cash App is a stored-balance account with a debit card, despite the credit card product selection."
+ },
+ "19263878": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a debit card charge for a failed, re-paid purchase and says the bank denied the dispute."
+ },
+ "19620957": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Mortgage servicer returned partial payments without customer's awareness and denied goodwill adjustment; the main problem is mortgage payment handling."
+ },
+ "18839204": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card customer disputes $7,000 in legal service charges and the issuer's denial of those disputes."
+ },
+ "21496686": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes the card issuer's late-payment and balance reporting to Experian, demands credit file correction, and says it is not a billing dispute."
+ },
+ "18510104": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer has not returned unused escrow balance after refinance payoff, an escrow handling error."
+ },
+ "21301225": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized $2000 transfer from PayPal account after phone theft, claims denied; collection pursuit stems from that disputed transfer."
+ },
+ "19010928": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debit card merchant dispute for services not rendered; Chime refused to open a dispute, which falls under Regulation E error handling."
+ },
+ "18878901": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized credit card charge; provisional and merchant credits were reversed, leaving the disputed amount owed despite repeated dispute attempts."
+ },
+ "20760617": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card charge disputed because Best Buy delivered the wrong brand, and Citibank denied the dispute."
+ },
+ "23009948": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Denied merchant dispute over travel package terms; product is checking/savings, so it is treated as a debit card dispute."
+ },
+ "22118961": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main complaint is repeated unauthorized payments pulled from the customer's checking account into the Macy's card; the fraudulent card purchase is secondary."
+ },
+ "21022082": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes a repayment withdrawn from their deposit account outside the understood direct-deposit terms and wants it refunded."
+ },
+ "19272151": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a $600 electronic withdrawal through an unrecognized bank account linked to PayPal, and PayPal closed the investigation without substantiation."
+ },
+ "23164511": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes two debit charges with wrong amounts on a checking account and the bank's denial of that dispute."
+ },
+ "20101102": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer declined customer's request to cancel escrow account and allegedly lost documents; customer cites RESPA violation."
+ },
+ "21844158": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card charge disputed as duplicate and undelivered; the customer says the issuer closed disputes and recharged $2,600."
+ },
+ "19238060": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Disputes subscription charges billed after cancellation and Discover's finding that they were valid, on a credit card account."
+ },
+ "21290652": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes two unauthorized digital wallet transactions on a checking account, and Wells Fargo denied the claim."
+ },
+ "21129073": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes unauthorized transactions on a Cash App account that Cash App keeps denying; electronic fund transfer error on a stored-balance app."
+ },
+ "19010089": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a Discover credit card charge that posted after a fraud decline, and the issuer's handling of that dispute."
+ },
+ "18600111": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes repeated escrow shortages and cushion demands after mortgage servicing transfers, with missing analyses and notices; a mortgage servicing error."
+ },
+ "19953171": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Debit card dispute, but narrative states a business checking account; Regulation E covers only consumer accounts, so no listed procedure applies."
+ },
+ "21413857": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint is about being refused creation of a digital debit card, an account access issue with no disputed transfer or credit decision."
+ },
+ "22567259": {
+  "label": "1024.35",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly fails to process monthly payments; the credit damage is a side effect of that servicing error."
+ },
+ "20575806": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputed transactions are on a business account, outside Regulation E's consumer account coverage; the complaint is unresponsiveness to that dispute."
+ },
+ "19211944": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Alleged trespass and unauthorized home entry by servicer's agent; no payment, escrow, fee, foreclosure or debt dispute raised."
+ },
+ "21192438": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer says a Cash App payment was unauthorized and the company is not responding, which is an electronic transfer error dispute."
+ },
+ "19669802": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes a late payment the mortgage servicer is showing, which is hurting their credit score; accuracy of credit reporting is the main problem."
+ },
+ "20200755": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized money taken from their Cash App balance and objects to the company's handling and delayed credit."
+ },
+ "20325287": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Apple Card charge for wrong merchandise; issuer twice denied the dispute, which is a credit card billing error."
+ },
+ "18462217": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Auto lender's late-payment reporting to credit bureaus is disputed as unverified or inaccurate; a direct furnishing dispute about an account."
+ },
+ "21309968": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer is delaying release of fire insurance claim proceeds owed for completed repairs, a servicing error involving insurance funds."
+ },
+ "19353939": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Auto loan servicing dispute: lender confirmed payoff, then claimed delinquency and fees. No collector, credit reporting, or unauthorized bank transfer is raised."
+ },
+ "21979474": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Mortgage customer says the bank's actions put the home at risk, pointing to servicing or foreclosure error, though specifics are missing."
+ },
+ "20502947": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card dispute over services misrepresented and not delivered; customer objects to issuer's denial and inadequate investigation."
+ },
+ "18585632": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized debit card purchase, dispute denied by bank; narrative clearly says debit card, overriding the credit card product field."
+ },
+ "21141701": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Mortgage servicer is demanding flood insurance the customer says is unnecessary; this is a servicing insurance dispute about their mortgage."
+ },
+ "21763022": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main grievance is payday-advance fees, tips and express charges contrary to advertised terms, plus membership refund; no clearly disputed electronic transfer."
+ },
+ "23077051": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes issuer's denial and mishandling of a chargeback for an unrefunded trip charge on a Visa Signature credit card."
+ },
+ "18670332": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer shows a payment as missing after a loan transfer, despite proof it was received."
+ },
+ "19348302": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card dispute over missing, damaged and wrong-size merchandise, with the issuer denying it after what the customer calls an inadequate investigation."
+ },
+ "19928020": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Zelle transfer from the customer's banking app never reached the recipient, a missing electronic transfer from a consumer account."
+ },
+ "21194849": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly refused and returned payments, misreported delinquency, added late fees and miscalculated escrow."
+ },
+ "21206422": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer says Cash App sent wage transfers to an unknown person's account without authorization; funds never reached their card."
+ },
+ "19240662": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized card transactions from a Chime checking account and says Chime denied the dispute without adequate investigation."
+ },
+ "21493082": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly misapplied suspense account funds, causing an alleged default; also requests investor information and accounting history."
+ },
+ "21414205": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unresolved fraud claim on checking account transactions; the setoff and negative balance stem from those disputed transactions, which the customer wants corrected."
+ },
+ "22821061": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Check deposited at an ATM never credited to personal account and claim denied; missing ATM deposit fits electronic transfer error procedures."
+ },
+ "18411653": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized credit card transactions that the issuer has not removed despite contact and card replacements."
+ },
+ "18494830": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debit card merchant non-delivery dispute that the bank denied; the customer wants it re-reviewed under error resolution procedures."
+ },
+ "19788434": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint concerns loan servicing and charge-off despite good-faith payments; no disputed transfer, card billing error, credit report or collector is raised."
+ },
+ "21845496": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly miscalculated an escrow shortage, holds possibly inaccurate account records, and failed to respond to the written request and follow-up."
+ },
+ "22715552": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card dispute over concert tickets never received in usable form; the issuer closed the reinvestigation and denied the refund."
+ },
+ "21035314": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer failed to credit a cleared payment and wrongly claimed it was returned; this is a servicing payment error."
+ },
+ "23070364": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Dispute over a promotional cash bonus on a new money market account; no disputed transfer or error procedure applies."
+ },
+ "20695294": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputes a duplicate refund debited from a PayPal balance, leaving it negative; business-service payments make Regulation E coverage debatable."
+ },
+ "21086117": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes late payments a student loan servicer reported to credit bureaus after an unnotified transfer, and wants them removed."
+ },
+ "21577440": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main issue is payment classification as goods-and-services, with resulting fee and tax reporting, not a clear transfer error; incorrect-amount reading is arguable."
+ },
+ "20073246": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Paper check deposit shortfall in a charity's account; no electronic fund transfer, credit card, or other covered error procedure applies."
+ },
+ "20771212": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes 140 unauthorized transactions on a Chime account and the denial of the claim without explanation or documentation."
+ },
+ "21439809": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized debit card purchases from checking account and the bank's denial and reversal of provisional credit."
+ },
+ "19077671": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes an unauthorized PayPal Credit charge, issued by Synchrony, and the denial of that dispute: a revolving credit billing error."
+ },
+ "19570103": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main grievance is overdraft handling and related fees or debits after the customer's own transfer; no clearly unauthorized or erroneous third-party transfer is identified."
+ },
+ "21300760": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer has not delivered the escrow balance refund after refinance payoff, despite repeated requests and a replacement check request."
+ },
+ "20801176": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card merchant refund never credited and dispute credit reversed, leaving the $320 charge on the statement."
+ },
+ "20020711": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes Cash App transactions for goods or services not received; dispute denied without explanation. Electronic debit dispute handling."
+ },
+ "19883696": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer alleges unauthorized Chime transactions left the account overdrawn; this is a disputed electronic transfer on a deposit account."
+ },
+ "21115185": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer wants Capital One to reopen a credit card dispute and credit $690 after the merchant accepted the chargeback."
+ },
+ "19241106": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized charges on a credit card and the issuer's partial denial of provisional credit."
+ },
+ "20957584": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes Chime's denial of claims over payment to a fraudulent seller for undelivered shoes, and wants the money returned."
+ },
+ "21488334": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Debit card merchant dispute for misrepresented apartment fee; provisional credit reversed and follow-up evidence ignored. The single \"credit card issuer\" mention appears to be a slip."
+ },
+ "20784979": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unpaid checking account opening bonus is a promotion dispute, with no disputed electronic transfer or other covered error."
+ },
+ "21075505": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Dispute over Cash App balance payment for a rental lacking listed amenities; company was slow resolving it, a stored-balance merchant dispute."
+ },
+ "21203239": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card dispute over deferred interest, returned merchandise, autopay failure and misdirected statements, with no substantive issuer response; delinquency reporting is a side effect."
+ },
+ "20035499": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly failing to evaluate loss mitigation application, give status updates and payoff figures; this is a mortgage servicing error."
+ },
+ "21069797": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes a Chime-to-Chime transfer induced by scammers and Chime's refusal to act; this is a scam-induced electronic transfer despite the credit card product."
+ },
+ "18973496": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes the bank's denial and handling of an unauthorized transaction claim on a checking or savings account."
+ },
+ "18914992": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized outgoing transfers from a compromised checking account and Bank of America's denial of the claim."
+ },
+ "18801305": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly declared default wrongly after loan transfer, despite on-time payments under a repayment plan that should have carried over."
+ },
+ "19797430": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Cardholder disputes a charge for returned sunglasses that was never credited to the credit card, a classic billing error."
+ },
+ "19851722": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "PayPal balance: $31 credit from a favorably resolved dispute never reached available funds, an uncredited electronic transfer error."
+ },
+ "21442207": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes denied fraud claim for unauthorized recurring debit card charges and requests reinvestigation under Regulation E."
+ },
+ "18657670": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes Chime's denial of unauthorized Pay Friends transfers and debit card transactions made under physical coercion from a checking account."
+ },
+ "19722052": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card statement disputes a balance transfer never delivered, with related fees and interest, and issuer has failed to correct it."
+ },
+ "20786833": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer has not delivered or reissued the escrow account refund, an escrow handling error."
+ },
+ "18658655": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer problems after a transfer: payment application, force-placed flood insurance and unanswered written inquiries, all servicing errors."
+ },
+ "20814621": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Misapplied HELOC payments led to insurance charges, claimed default and foreclosure. HELOC is revolving credit, which Regulation X servicing-error rules exclude."
+ },
+ "18867386": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes Capital One's handling of purchase dispute cases, closing the wrong one, on a credit card account."
+ },
+ "20863640": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Complaint concerns rude employee treatment at a bank location and lack of response; no transaction, credit, debt or reporting error."
+ },
+ "20281092": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer's separate disputes over $4200.00 on a Chime checking or savings account were all denied."
+ },
+ "21139788": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Servicer Nelnet keeps reporting an identity-theft student loan to credit bureaus, overriding a fraud block; the main problem is inaccurate credit reporting."
+ },
+ "18867994": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Fraudulent credit card charges were credited, then re-added; customer still disputes them. Credit bureau reporting is a side effect."
+ },
+ "21929375": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer has not returned the customer's escrow balance despite repeated instructions; this is an escrow servicing error."
+ },
+ "20169783": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Recurring unauthorized debit card charges on a Chime account, with a denied dispute and withdrawals continuing."
+ },
+ "21713542": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Student loan servicer allegedly reports inaccurate late payments and delinquency dates to credit bureaus; customer disputes that reporting."
+ },
+ "18939564": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized credit card charges after wallet theft; issuer denied the fraud claim. EFTA mention doesn't change that the account is a credit card."
+ },
+ "18503331": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes an electronic transfer induced by an impersonation scam from a joint bank account, and the bank's denial and investigation."
+ },
+ "21194677": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized debit card transactions on a deposit account that were denied after investigation and appeal."
+ },
+ "21070124": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Consumer disputes inconsistent, inaccurate payment history and status that Self, a lender, furnishes to credit bureaus despite prior disputes."
+ },
+ "21707061": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer paid the wrong parcel's property taxes from escrow; customer wants reimbursement and interest."
+ },
+ "18649516": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes unauthorized ACH withdrawals and PayPal's deduction from their balance over an already refunded charge; return fees are side effects."
+ },
+ "19444162": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Chime debit card dispute over duplicate and unauthorized merchant charges, which the customer says was closed without proper investigation."
+ },
+ "19366223": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card charge reversed by dispute, then rebilled after cancellation; customer says credit and rebill were mishandled, leaving an uncorrected charge."
+ },
+ "18670687": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Servicer reported missed payments during confirmed forbearance, lowering credit score; interest accrual concern is secondary."
+ },
+ "18604353": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes unauthorized debit card charge on a bank account; bank has not given provisional credit or investigation details under Regulation E."
+ },
+ "19142848": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Scammer with remote computer access moved $2,300 from the bank account; bank reversed its credits and customer wants the money returned."
+ },
+ "22390802": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes an unauthorized renewal charge on a Citibank card, denied by the issuer; credit reporting and collection are side effects."
+ },
+ "18465285": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card dispute over defective, returned glasses with no replacement or refund; issuer denied it after allegedly inadequate review."
+ },
+ "21140926": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Cardholder disputes a credit card charge for a defective suitcase the merchant refused to refund, and wants American Express to resolve the dispute."
+ },
+ "18432797": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card charges disputed for a misleading third-party airline ticket rebooking; Citi denied the remaining dispute, a billing error issue."
+ },
+ "19924002": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized ACH debit from checking account; bank reversed provisional credit and denied the Regulation E dispute."
+ },
+ "18864267": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Dispute over undelivered battery on a PayPal Pay in installments purchase; buy-now-pay-later loan servicing falls outside the listed procedures."
+ },
+ "21314092": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card dispute over unused, non-refunded services where the issuer gave only a partial credit and allegedly mishandled the investigation."
+ },
+ "21574717": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes mortgage servicer's escrow handling: insurance overpayment, shortage calculation and the resulting monthly payment increase."
+ },
+ "20360587": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer mainly asks Chase to re-evaluate the rental protection benefit claim, a card perk; the upheld charge dispute is background."
+ },
+ "18552775": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Uncredited refund on an Affirm pay-later purchase is buy-now-pay-later loan servicing; narrative overrides the credit card product selection."
+ },
+ "21447486": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card dispute over refund for returned registration and tabs; issuer says documents never arrived and has not resolved it."
+ },
+ "18589801": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer sent money via Cash App to wrong person and the refund was never received; misdirected electronic transfer from stored-balance app."
+ },
+ "21724824": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Cardholder disputes mistaken duplicate airline charges and the issuer's delay in resolving the dispute and crediting the credit card balance."
+ },
+ "21195925": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer allegedly lost or misapplied payments, demands lump sums, and fails to answer questions, which is a mortgage servicing error."
+ },
+ "21114134": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized electronic transfers from a Chime account after account takeover, with a denied or mishandled claim; Regulation E error procedure applies."
+ },
+ "20154688": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card purchase of defective furniture; customer asks Synchrony to investigate and refund the disputed charge as goods not as agreed."
+ },
+ "21161360": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer questions how the mortgage servicer is applying a monthly government subsidy payment, a payment application issue under mortgage servicing."
+ },
+ "21386318": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card dispute over a class not provided as agreed; issuer reversed and re-applied the charge, and customer wants partial credit."
+ },
+ "21666786": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes an extra restaurant charge on a credit card statement and Citibank's handling and denial of that billing dispute."
+ },
+ "21878958": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes money missing from checking account after online debit card purchase attempts, and the bank's failure to address it."
+ },
+ "19448605": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unrecognized credit card charges reported; issuer reapplied them, refused to resolve the dispute, and charged interest."
+ },
+ "21663024": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Difficulty setting up mortgage autopay and lack of follow-up is mainly poor service; no misapplied, rejected or lost payment is alleged."
+ },
+ "21168515": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes scam-induced money transfer; bank reversed provisional credit and denied the dispute."
+ },
+ "22467165": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized or scam-induced merchant charges, reversed provisional credits and Wells Fargo's Regulation E investigation; wants remaining $780 restored."
+ },
+ "18432150": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes an unauthorized gas station charge on a credit card and the issuer's denial; late fees and credit reporting are side effects."
+ },
+ "19360440": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer's payoff quote includes a disputed $15,000 prepayment penalty, a servicing error involving fees and payoff."
+ },
+ "19047555": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Merchant dispute over undelivered goods; Chime refused refund. Checking account product indicates a debit card transaction, so Regulation E applies."
+ },
+ "20333538": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes denial of unauthorized debit card purchases and transfer from a checking account, challenging the adequacy of the Regulation E investigation."
+ },
+ "20817695": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Servicer ignored request to spread an escrow shortage over 24 months; mortgage escrow and loss mitigation communication handling falls under servicing errors."
+ },
+ "20211654": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes repeated unauthorized recurring charges withdrawn from a Chime bank account and wants them refunded and stopped."
+ },
+ "21273055": {
+  "label": "1024.35",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Mortgage servicer's escrow payment increase, with disputed short notice and missing escrow analysis, falls under mortgage servicing errors."
+ },
+ "20862550": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Credit union took money from savings, apparently toward a car loan, despite repeated objections; taken without permission, though possibly lawful setoff."
+ },
+ "20365759": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Denied card merchant dispute; Branch Messenger provides debit and wallet accounts, not credit cards, despite the product picked."
+ },
+ "21440945": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized recurring ACH debits from checking and KeyBank's denial of reimbursement; account closure is secondary."
+ },
+ "18407771": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Co-signer disputes the bank's continued monthly charge-off reporting on an auto loan and asks for correction or suppression of the tradeline."
+ },
+ "18656507": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a $500 debit card charge that should have been refunded, and the bank refused provisional credit during the Regulation E investigation."
+ },
+ "20757770": {
+  "label": "none",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Customer disputes international transaction fees charged on a deposit account; fee complaint, no disputed transfer or processing error alleged."
+ },
+ "19906803": {
+  "label": "none",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Complaint targets Chase travel agent's cancellation assurances and denied airline refund request on a voluntarily cancelled booking, not a statement billing error."
+ },
+ "20761398": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a fraudulent locksmith charge on a checking account and says the bank denied it without a reasonable Regulation E investigation."
+ },
+ "20081508": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer admits the late payment report is accurate and asks only for goodwill removal; no error or dispute procedure applies."
+ },
+ "21772565": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card customer disputes an $85 charge for undelivered merchandise and says the issuer refuses to investigate."
+ },
+ "18975588": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a pressured, unsupported $400 spa damage charge on a credit card and says Bank of America mishandled and denied the dispute."
+ },
+ "21086929": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes $760 in debit card transactions and Chime's denial of both disputes without adequate investigation."
+ },
+ "20427844": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a $700 debit card withdrawal from checking made without consent, and the bank denied the dispute."
+ },
+ "21749300": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes money transfers involving Chime, including an amount Chime says is owed and a denied, poorly investigated dispute."
+ },
+ "20963051": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputed transaction is a bank wire induced by an impersonation scam; bank wires fall outside Regulation E error procedures and are labeled none."
+ },
+ "18562555": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card charge for airline tickets never delivered; Citibank reversed the dispute credit, and the customer still wants the $890 back."
+ },
+ "18498732": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes an unauthorized subscription charge taken from a bank account, with provisional credit reversed; narrative overrides the credit card product."
+ },
+ "18406029": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized ATM cash withdrawals from a Chime debit account, with disputes repeatedly denied; narrative's debit card contradicts the credit card product."
+ },
+ "19682298": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes card-reader transactions far above the intended $50 donation on a checking account, and Wells Fargo denied the claim."
+ },
+ "18916306": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputes unauthorized withdrawals and transfers from savings after a scam call, with refund denied; credit card purchases are a secondary component."
+ },
+ "19797333": {
+  "label": "1022.43",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Lender allegedly reports inaccurate late payments to credit bureaus despite an approved hardship plan; main problem is credit report accuracy."
+ },
+ "21030430": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card charge disputed as unauthorized; issuer reversed the temporary credit, denied appeals and added a late fee."
+ },
+ "18399948": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes a Cash App payment for undelivered services and says Cash App mishandled and wrongly denied the dispute."
+ },
+ "22712448": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Dispute is an unpaid deposit account promotion bonus; no transfer error, credit, debt or reporting issue."
+ },
+ "20134261": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer asks for review of Capital One's reversal of a provisional credit on a credit card dispute over an unhonored advertising promotion."
+ },
+ "21132609": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes financed charge for a defective, improperly installed system and says Synchrony mishandled and denied the dispute on a credit card account."
+ },
+ "20296727": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card holder disputes merchant charges for services never rendered and says the issuer delayed and mishandled the dispute."
+ },
+ "19996551": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes an unauthorized Cash App Pay charge from a locked card, which the company denied; an electronic transfer from a stored-balance app."
+ },
+ "19672045": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card purchase of blinds delivered late, incorrect, damaged and incomplete; goods not as agreed is a billing error."
+ },
+ "18860060": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Scam-induced $1,000 transfer from the bank account via Cash App; company denied the claim. Regulation E electronic transfer dispute."
+ },
+ "20342754": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes a $1000 debit card charge on checking as unauthorized and wrong amount, and SoFi's denial and provisional credit reversal."
+ },
+ "20329763": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Student loan servicer misprocessed a payment and now reports the account unpaid to credit bureaus, damaging the customer's credit score."
+ },
+ "20486610": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Card issuer mishandled a fraud dispute, wrongly reversing legitimate recurring charges, causing delinquency, late fees and negative reporting."
+ },
+ "20602922": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a duplicate debit from a Capital One bank account and the bank's denial of that claim."
+ },
+ "19222229": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Customer disputes an unauthorized hotel debit card hold on a checking account that the bank refuses to release."
+ },
+ "19269060": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Cardholder disputes fraudulent payments, reversals and resulting balance on a Mastercard, and the issuer's denial of the fraud claim."
+ },
+ "20776434": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized debit card transactions and the denial of that dispute, an electronic fund transfer error."
+ },
+ "21622374": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes repeated unauthorized merchant transactions on a Chime account and the handling of that dispute, seeking reimbursement under Regulation E."
+ },
+ "18897836": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Account suspension is blocking access to the customer's balance; no transfer is disputed as unauthorized, wrong or missing."
+ },
+ "21873602": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Scam-induced gift card purchases from credit union funds, PIN mentioned, EFTA cited; customer disputes the denied claim and wants money returned."
+ },
+ "19782815": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card charge for goods or services not received, and the issuer denied the dispute after rebilling."
+ },
+ "22641415": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes an unauthorized debit card transaction the bank allowed after misreading a fraud report as approval."
+ },
+ "20052571": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Funds frozen or taken under an alleged tax court order; this is legal process on a deposit account, not a disputed electronic transfer."
+ },
+ "20028760": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized transactions on a Way2go prepaid benefits card, despite the credit card product selection; electronic fund transfer dispute."
+ },
+ "19972289": {
+  "label": "none",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Reports a suspected phishing call posing as Chase fraud staff; customer hung up, and no money movement or charge is actually disputed."
+ },
+ "21305395": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a card charge duplicating a checking account payment, and Wells Fargo's denial and investigation of that billing dispute."
+ },
+ "20405738": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized OnlyFans transactions on a Chime checking account and says Chime declined to investigate or provide supporting documents."
+ },
+ "20877531": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Lender reports late payments on a disputed post-GAP-payoff auto loan balance; customer wants balance zeroed and negative credit reporting removed."
+ },
+ "22636757": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer contests Citibank's denial of a credit card dispute over a timeshare merchant charge, services never rendered, and reversal of conditional credit."
+ },
+ "21111285": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes an unauthorized $21.00 charge to their Cash App account, an electronic transfer from a stored-balance app."
+ },
+ "18717807": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes Capital One's own credit reporting of a charged-off account: repeated charge-off codes, re-aging and balance accuracy."
+ },
+ "19987094": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Returned item never credited to a Macy's credit card, causing interest and balance growth; customer seeks refund and correction of billing error."
+ },
+ "21156620": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card charge for disputed vehicle damage; issuer closed the dispute despite submitted documents, a mishandled billing error dispute."
+ },
+ "18653812": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes continuing unauthorized merchant charges on a credit card and the issuer's failure to stop them despite fraud claims."
+ },
+ "20757546": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer contests Chime's denial of a debit card merchant dispute over dating-site credits bought under alleged misrepresentation, and seeks a refund."
+ },
+ "22294200": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Disputed unauthorized transfers are from a business checking account, which falls outside Regulation E's consumer-account coverage despite the customer citing it."
+ },
+ "19622028": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer contests bank's handling of a dispute on a checking account: conflicting approval statements, timelines and provisional credit eligibility."
+ },
+ "19929106": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes transactions on a Chime account that the merchant called fraudulent; Chime denied the claim and funds remain missing."
+ },
+ "21411891": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card holder disputes a car rental charge far above the expected amount, without proof; a wrong-amount billing error."
+ },
+ "20378508": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer objects to a credit card application being denied by the lender; this is an adverse action notice issue."
+ },
+ "21212709": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Mainly student loan servicing: default and missing contact from MOHELA. FCRA is cited, but no credit report entry is clearly described."
+ },
+ "20080691": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Unauthorized merchant charges with denied disputes on a product selected as credit card; Chime offers a Credit Builder card, though debit is plausible."
+ },
+ "19968365": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes an unauthorized purchase charged to their debit card on a Chime account and wants the money back."
+ },
+ "21447503": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes two unauthorized outgoing bank wires; bank wires fall outside Regulation E error procedures and are explicitly labeled none."
+ },
+ "19174123": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized charges on Discover credit card accounts, with fraud claims denied without explanation; this is a credit card billing error dispute."
+ },
+ "19142501": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card charge for tickets never delivered, and Chase denied the dispute; this is a billing error procedure."
+ },
+ "20015494": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized withdrawals from a Cash App stored balance after account takeover, unresolved and unreimbursed; lockout is secondary."
+ },
+ "21096506": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Disputes fraudulent charges with finance charges and credit bureau reporting, which points to revolving credit despite the checking product selected."
+ },
+ "20804518": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes unauthorized charges by an unknown company, and Chime denied the claim on a checking or savings account."
+ },
+ "21934854": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card dispute over a merchant's promised refund never credited, and the issuer's denial of that billing dispute."
+ },
+ "20179536": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes an unauthorized $800 credit card charge and appeals the issuer's denial of the fraud claim."
+ },
+ "21287794": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes coerced credit card purchases and cash advances as unauthorized, and Chase denied the fraud claim."
+ },
+ "22242536": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes thieves' unauthorized charges on a Citi credit card and says the issuer refuses to remove them or credit the account."
+ },
+ "21097476": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit application denied for failed identity verification; customer cites adverse action letter and seeks reconsideration."
+ },
+ "21142522": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes the accuracy of late payment reporting by an auto lender and requests removal or correction of credit report information."
+ },
+ "18872745": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer denies several charges on a Chase credit card account, which is an unauthorized-charge billing error."
+ },
+ "22120153": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes debit card charges for a canceled reservation, an uncredited refund, and the credit union's denial of the dispute."
+ },
+ "19064933": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes fraudulent charges on a Chime checking or savings account and the denied dispute, which falls under electronic fund transfer error procedures."
+ },
+ "19358909": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Credit card disputes on transactions, with rebilling, balance increases and inconsistent resolution letters; the main complaint is the issuer's mishandling of billing disputes."
+ },
+ "20885010": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Disputes a $1,200 vehicle payment, denied by their financial institution after merchant's response; checking product indicates a debit merchant dispute."
+ },
+ "18428621": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes unauthorized credit card charges and the issuer denied the fraud claim; the threatened credit reporting is a side effect."
+ },
+ "21069584": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Cardholder disputes charges for allegedly counterfeit, misrepresented goods and the issuer's partial denial; this is a credit card billing error dispute."
+ },
+ "20700504": {
+  "label": "1005.11",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes unauthorized card transactions on a deposit-type account and says the company denied the dispute without adequate explanation or documentation."
+ },
+ "19169654": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a lender's charged-off auto loan reporting on credit reports and asks the lender to verify, correct or delete it."
+ },
+ "21984664": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes unauthorized credit card charges, plus related interest, which the issuer denied after investigation."
+ },
+ "21074389": {
+  "label": "1005.11",
+  "account_stated": true,
+  "close_call": false,
+  "why": "ATM failed to dispense $100 but recorded it as paid, and the dispute was denied; an electronic fund transfer error."
+ },
+ "20070990": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes SoFi's denial of a credit card charge for a service never rendered, with the merchant refund never credited."
+ },
+ "21451911": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Goodwill request to remove a late payment the customer does not claim is wrong; no billing or reporting error is alleged."
+ },
+ "19673972": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Customer disputes a card charge for undelivered groceries and says Citibank reversed the credit and ignored the follow-up."
+ },
+ "21686402": {
+  "label": "1006.38",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes an unvalidated, inflated debt a third-party collector is pursuing; inconsistent credit bureau reporting by the lender is a secondary issue."
+ },
+ "18406665": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card refund of $120 never credited to the statement, and American Express closed the dispute and reversed provisional credit."
+ },
+ "21105333": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Unauthorized transactions on a card; product field identifies it as a credit card, so billing error procedures apply."
+ },
+ "21063102": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Cardholder disputes unauthorized charges that were removed after a complaint, then reinstated on the card account."
+ },
+ "20046991": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Disputes card charge re-billing a reimbursed autopay amount as a purchase, plus resulting interest, on a credit card statement."
+ },
+ "18692285": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized credit card charges after wallet theft, and the issuer denied the dispute."
+ },
+ "19348760": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Unauthorized $1,100 credit card charge; customer disputes the issuer's repeated denial of the claim."
+ },
+ "20074091": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main aim is correcting Citibank's old negative balance and delinquency reporting on the credit report; charge documentation supports that dispute."
+ },
+ "19943512": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Stolen credit card, unauthorized charges, repeated dispute denials and missing explanation documents fall under credit card billing error procedures."
+ },
+ "19004281": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer disputes recurring monthly maintenance fees on a closed credit card and says the company is resisting resolution."
+ },
+ "21486488": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main problem is servicer's inaccurate late reporting to credit bureaus after loan modification; mortgage servicing error under 1024.35 is a plausible alternative."
+ },
+ "21644251": {
+  "label": "1026.13",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Customer wants disputed merchant amounts credited back to the credit card; issuer keeps them under investigation without resolution."
+ },
+ "18566298": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card charge for an airline ticket never issued; customer disputes non-delivery and Chase refused to reopen the billing dispute."
+ },
+ "21415297": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Merchant contests a chargeback decided for the cardholder; this is a card-acceptance dispute, not the complainant's own billing error or consumer account."
+ },
+ "21295747": {
+  "label": "1026.13",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Approved airline refund on a card-purchased ticket never credited after card closure, and issuer denied the dispute: a credit card billing error."
+ },
+ "21683708": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main request is correcting Chase's credit bureau reporting of late payments and charges from identity theft; unauthorized card charges are secondary."
+ },
+ "21087933": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Credit card application denied after identity verification couldn't be completed; customer objects to the denial, hard inquiry and unreachable verification line."
+ },
+ "20835056": {
+  "label": "1002.9",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Main complaint is denial of personal and car loans, alleging racial bias; vague overcharged fees and account closure are secondary."
+ },
+ "18413260": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes a lender's credit bureau reporting of balance, charge-off status and payment history, requesting investigation and correction."
+ },
+ "20320695": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Paid-off student loan still reported as in default; main fix is correcting credit reporting by a lender or servicer, not a debt collector."
+ },
+ "19340297": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Card issuer itself reporting wrong balances, past-due and charge-off status on a paid account; main problem is credit report accuracy."
+ },
+ "20359049": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Wells Fargo, as lender, is reporting disputed charge-off and repossession information on an auto loan; narrative overrides the credit card product."
+ },
+ "18707973": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "The customer disputes inaccurate, inconsistent credit bureau reporting of an auto loan furnished by the lender, not a debt collector."
+ },
+ "18914024": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Main complaint is servicer's credit reporting after a mailed direct dispute, lacking dispute notation; the unanswered discharge application is secondary loan servicing."
+ },
+ "21231270": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Lender reports a disputed repossession, charge-off and deficiency balance to credit bureaus; customer wants verification or deletion."
+ },
+ "21908661": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Auto lender, not a debt collector, reports a reaffirmed loan wrongly or incompletely to credit bureaus; the customer wants the reporting corrected."
+ },
+ "19954328": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes Bank of America's credit bureau reporting of a charged-off account and demands verification or deletion; no specific billing error is raised."
+ },
+ "18906467": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main complaint is Citibank's inaccurate delinquency reporting, disputed directly with the bank; missing statements is the supporting argument."
+ },
+ "21613835": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Main problem is a lender furnishing false late payments and wrong payment amounts to credit bureaus on a paid, closed vehicle loan."
+ },
+ "19967464": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card application declined for failed identity verification; customer objects and wants a fair review."
+ },
+ "18654720": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Card application denied over an old bankruptcy-related loss; customer objects and seeks a way to restore eligibility, though mainly by settling the old account."
+ },
+ "20280589": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer wants a Cash App suspension lifted and a new card; no disputed transaction or credit decision is raised."
+ },
+ "18644790": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Identity theft account opened in the customer's name, with no charge, credit report entry or collector disputed."
+ },
+ "21546960": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Identity-theft accounts on the credit report; 1022.43 covers this, though TransUnion is a bureau, not the furnishing lender."
+ },
+ "19043069": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Lender denied a credit card application after one contact attempt; customer disputes the adverse action and refusal to reopen."
+ },
+ "19245007": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card application was declined without a stated reason, which falls under the adverse action notice requirement."
+ },
+ "21164163": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Narrative is an adverse action notice showing a lender denied a credit application, so the Regulation B notice procedure applies."
+ },
+ "19659997": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Alleges surname discrimination leaving them shut out of credit, suggesting a denial or closed line, though no specific application or action is described."
+ },
+ "22578337": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card application declined and another left pending; customer alleges age discrimination and requests a clear explanation for the denial."
+ },
+ "21034922": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card application declined over allegedly wrong credit report information; customer wants reconsideration. Adverse action on a credit application is the main problem."
+ },
+ "19947369": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer objects to Citibank repeatedly denying credit card applications, including a secured card, and wants the reasons and approval."
+ },
+ "18700145": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer objects to Citibank's credit card application denial and wants the information behind the adverse action identified, corrected and reconsidered."
+ },
+ "21108347": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Applications for a new American Express card were denied twice over old business debt; customer objects and wants approval."
+ },
+ "19218790": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Credit card application denied or closed without explanation; fee refund sought. No card issued, so no statement billing error."
+ },
+ "22327092": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Citi denied a credit card application citing a delinquent obligation; customer wants reconsideration. The identity-theft student loan is background to the denial."
+ },
+ "18508102": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Lender denied a credit limit increase application; customer disputes the stated reason and alleges discrimination, which falls under adverse action notice."
+ },
+ "21638099": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card application denied, promised explanation letter never received, and customer wants the reason: an adverse action notice issue."
+ },
+ "21175483": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Chase denied a credit card application and refused to give reasons or documentation; the customer objects and wants an explanation."
+ },
+ "23133044": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Citi declined a credit card application over an internal restriction flag; customer contests the reason and wants reconsideration."
+ },
+ "18576272": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main grievance is delayed return of the security deposit after Discover closed the secured card; no billing error disputed, closure itself barely contested."
+ },
+ "20179328": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Main complaint is the denied new credit card application and unclear reasons; the old parking dispute is background only."
+ },
+ "21558988": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Credit card application denied for unverified identity; customer requested the reasons and information used and received no response."
+ },
+ "22318303": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Automatic decline of a credit card application, no adverse action letter with reasons received, and customer seeks reconsideration."
+ },
+ "18494131": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer was denied a new credit card and a line increase, and says the lender refused to send the required notice and reasons."
+ },
+ "18446023": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Business credit card application denied for unverified identity; customer wants a specific reason and reconsideration, which falls under adverse action notice."
+ },
+ "21858520": {
+  "label": "1022.43",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Card issuer's credit report shows a charge-off on an account the customer says is paid and closed, harming credit."
+ },
+ "19615322": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer disputes the stated reasons for denying a credit card application and says the inaccurate adverse action notice cost them the promotional bonus."
+ },
+ "20185701": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Credit card application left incomplete because the lender demands a signed Social Security card; applicant objects to this condition."
+ },
+ "18885700": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Issuer closed a newly approved card without notice; customer objects. Hard inquiry removal and past identity theft are secondary."
+ },
+ "19283372": {
+  "label": "1002.9",
+  "account_stated": false,
+  "close_call": false,
+  "why": "Capital One repeatedly denies new credit card applications, citing past account activity; customer objects to the reason for denial."
+ },
+ "23116033": {
+  "label": "1002.9",
+  "account_stated": false,
+  "close_call": true,
+  "why": "Citibank cut off the card relationship and refuses future business; customer disputes the reason, wants proof and appeals. Credit adverse action."
+ },
+ "19089570": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "American Express denied a credit card application and the customer objects, so the adverse action notice procedure applies."
+ },
+ "19988929": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "American Express denied a card application, and the customer disputes each stated denial reason, so the adverse action notice procedure applies."
+ },
+ "19018605": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer's credit card application was denied, reasons given, and reconsideration upheld the denial; this is an adverse action notice matter."
+ },
+ "19911883": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer's credit card applications were twice denied for unverified information, and they want the specific reason."
+ },
+ "21938118": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Barclays denied a credit application based on an old discharged account; customer wants the basis explained, verification and reconsideration."
+ },
+ "20098215": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Main problem is a fraudulent card application the customer never made; they are not contesting the denial, and no charge or collector is disputed."
+ },
+ "21098909": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Lender denied credit card applications and customer disputes generic adverse action reasons; misleading pre-approval marketing is the competing reading."
+ },
+ "22659137": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Applicant was denied a Citibank credit card and disputes the vague, contradictory reasons given for the denial: an adverse action notice issue."
+ },
+ "18508058": {
+  "label": "none",
+  "account_stated": true,
+  "close_call": true,
+  "why": "Customer wants debt moved from ex-spouse's card account into own name after a card mix-up; no charge, amount or credit application denial is disputed."
+ },
+ "21163917": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Citi denied a credit card application over unverified address; customer objects and wants reconsideration."
+ },
+ "21492820": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Business credit card application left unresolved without decision or notice; the extra hard inquiry is a side effect of the stalled application."
+ },
+ "20047912": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Capital One denied a pre-approved credit card application and refused reconsideration after a fraud alert was lifted; customer objects to the denial."
+ },
+ "21249213": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "Customer applied for a credit card and cannot obtain the denial letter after repeated calls; wants the adverse action notice."
+ },
+ "19078575": {
+  "label": "1002.9",
+  "account_stated": true,
+  "close_call": false,
+  "why": "American Express denied a credit card application; customer objects to the denial and requests reconsideration, which falls under adverse action notice."
+ }
+}
