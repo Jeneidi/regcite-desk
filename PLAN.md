@@ -1,0 +1,56 @@
+# Plan for version 2
+
+Written and committed before anyone looked at the final test.
+
+## Where version 1 stood
+
+Version 1 sends one prompt to Claude Haiku 5.5 and asks for 1005.11, 1026.13 or none. It matched 35 of 60 customer-chosen categories (58.3%). Rerunning `scripts/run_eval.py` on the saved replies gives the same number.
+
+Its weak points:
+
+- 60 cases, all from one archive file, and the keyword baseline was tuned on them.
+- The answer key is the category the customer clicked. "Banking errors" includes rude staff and lost jewellery. Many "closing an account" complaints are really about stolen money.
+- It covers two rules, so most complaints get "none".
+- It has no way to say "this complaint does not say which kind of account it is".
+
+## Primary measure
+
+Accuracy on three answers (1005.11, 1026.13, neither), from the narrative alone, against checked labels.
+
+A checked label comes from Claude Sonnet 5.6 reading the complaint with `data/CODEBOOK.md`. It sees the narrative, product and company. It never sees the customer's issue category or any system's answer. The codebook was written from the regulation text after reading about 50 development complaints. A second reader (Claude Opus 5.6) relabels a random sample of the final test blind, to measure agreement. No lawyer checked the labels.
+
+Secondary: the same accuracy against the raw customer categories, seven-way accuracy over six rules plus none, and accuracy against coverage when unclear cases go to a person.
+
+## Data
+
+Public CFPB complaints from a pinned Hugging Face copy, drawn by `scripts/fetch_complaints.py`. Near-identical letters are removed within and across splits.
+
+| Split | Dates | Cases | Use |
+|---|---|---:|---|
+| Training | January 2023 to June 2025 | about 300,000 | trains the text model on customer categories |
+| Development | July to December 2025 | 210 core, 80 extra | all prompt and rule choices |
+| Final | January to June 2026 | 450 core, 200 extra | one run |
+
+The core cases keep version 1's recipe: one third per answer, with "neither" split between near misses and other products. The primary measure uses only the 450 core cases. The extra cases cover four added rules.
+
+## What counts as a win
+
+1. Version 2 minus version 1 on the 450 core cases: at least 15 points, and the paired 95% interval stays above zero.
+2. Version 2 reaches at least 80% on checked labels while answering every case.
+3. The gain on the raw customer categories also has an interval above zero.
+
+Also compared on the same cases: tuned BM25 and a text model trained on customer categories.
+Intervals resample complaints. A second interval resamples companies.
+
+## Order of work
+
+1. Commit this plan, the codebook and the cases.
+2. Label the final test and commit the labels. The second reader finishes before any system runs on it.
+3. Build version 2 on the development cases only. Commit it.
+4. Run version 1, version 2 and the baselines once on the final test.
+
+If the method changes after step 4, this test is spent and a new one is drawn.
+
+## Models and spend
+
+Systems use Claude Haiku 5.5. Labels use Claude Sonnet 5.6. Total list price cap: $20.

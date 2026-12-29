@@ -8,3 +8,5 @@ node_modules/
 site/data/llm_cache/
 site/data/*.tmp
 .vercel
+data/*.parquet
+data/cache/
