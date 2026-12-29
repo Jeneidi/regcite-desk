@@ -1,6 +1,7 @@
 """Score version 1, version 2 and two non-AI baselines on the same complaints.
 
-Usage: run_triage.py dev|final [--replay]
+Usage: run_triage.py dev|final|final2 [--replay]
+"final" is the first final test, which was spent (see PLAN.md). "final2" is the one the site reports.
 Replies are saved in data/runs_<split>.json. With --replay nothing is sent to a model.
 """
 
@@ -89,6 +90,7 @@ def main(split: str, replay: bool) -> None:
         saved.write_text(json.dumps(runs, indent=1, ensure_ascii=False) + "\n")
 
     card_model, word_model = WordModel(SITE / "model_card.json"), WordModel(SITE / "model_three_way.json")
+    six_model = WordModel(SITE / "model_six_rules.json")
     index, cutoff = RegulationIndex(old_rules), bm25_cutoff(old_rules)
     answers = {case["id"]: triage(case["narrative"], runs["version_2"][case["id"]]["raw"], card_model, rules) for case in cases}
     picks: dict[str, dict[str, str]] = {"version_2": {i: three(a["section"]) for i, a in answers.items()},
@@ -137,16 +139,33 @@ def main(split: str, replay: bool) -> None:
                            "by_section": {s: {"cases": sum(a == s for a in seven.values()),
                                               "recall": share([answers[i]["section"] == s for i, a in seven.items() if a == s]),
                                               "precision": share([seven[i] == s for i in seven if answers[i]["section"] == s])} for s in SECTIONS}}
+    six = {}
+    for case in cases:
+        chances = six_model.predict(case["narrative"])
+        six[case["id"]] = max(chances, key=chances.get)
+    gaps = [float(hit) - float(six[i] == answer) for hit, (i, answer) in zip(hits, seven.items())]
+    result["seven_way"]["word_model_accuracy"] = share([six[i] == answer for i, answer in seven.items()])
+    result["seven_way"]["gain_over_word_model"] = {"points": round(sum(gaps) / len(gaps), 4), "interval": interval([[gap] for gap in gaps])}
     result["words_found"] = share([answers[i].get("words_found", False) for i in answers])
     result["category_matches_checked"] = share([truth["checked"][i] == truth["customer_category"][i] for i in truth["checked"]])
     result["list_cost_per_case_usd"] = {name: round(sum(r["cost_usd"] for r in runs[name].values()) / len(runs[name]), 5) for name in ("version_1", "version_2")}
     second = DATA / f"{split}_second_reader.json"
     if second.exists():
-        reader = load(second)
-        result["second_reader"] = {"cases": len(reader), "agree_seven_way": sum(labels[i]["label"] == v for i, v in reader.items()),
-                                   "version_1_correct": sum(picks["version_1"][i] == three(v) for i, v in reader.items()),
-                                   "version_2_correct": sum(picks["version_2"][i] == three(v) for i, v in reader.items())}
-    out = SITE / "results.json" if split == "final" else DATA / "results_dev.json"
+        reader = {i: row if isinstance(row, dict) else {"label": row} for i, row in load(second).items()}
+        result["second_reader"] = {"cases": len(reader), "agree_seven_way": sum(labels[i]["label"] == row["label"] for i, row in reader.items())}
+        for name, pick in picks.items():
+            result["second_reader"][f"{name}_correct"] = sum(pick[i] == three(row["label"]) for i, row in reader.items())
+        for other in ("version_1", "version_1_forgiven", "word_model"):
+            gaps = [float(picks["version_2"][i] == three(row["label"])) - float(picks[other][i] == three(row["label"])) for i, row in reader.items()]
+            result["second_reader"][f"gain_over_{other}"] = {"points": round(sum(gaps) / len(gaps), 4), "interval": interval([[gap] for gap in gaps])}
+        same = [answers[i]["rule"]["cite"] == f"12 CFR {row['paragraph']}" for i, row in reader.items()
+                if row.get("paragraph") and row["label"] == answers[i]["section"]]
+        result["second_reader"]["paragraph"] = {"cases": len(same), "same": sum(same)}
+        if split == "final":  # version 2's designer was this reader, so those 100 cases were not unseen
+            result["split_by_designer_reading"] = {
+                group: {name: share([pick[i] == truth["checked"][i] for i in ids]) for name, pick in picks.items()} | {"cases": len(ids)}
+                for group, ids in (("read", list(reader)), ("unread", [i for i in truth["checked"] if i not in reader]))}
+    out = SITE / "results.json" if split == "final2" else DATA / f"results_{split}.json"
     out.write_text(json.dumps(result, indent=1) + "\n")
     print(json.dumps(result, indent=1))
 

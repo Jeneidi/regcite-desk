@@ -27,7 +27,7 @@ Public CFPB complaints from a pinned Hugging Face copy, drawn by `scripts/fetch_
 
 | Split | Dates | Cases | Use |
 |---|---|---:|---|
-| Training | January 2023 to June 2025 | about 300,000 | trains the text model on customer categories |
+| Training | January 2023 to June 2025 | 57,000, drawn from about 217,000 usable ones | trains the word models on customer categories |
 | Development | July to December 2025 | 210 core, 80 extra | all prompt and rule choices |
 | Final | January to June 2026 | 450 core, 200 extra | one run |
 
@@ -76,3 +76,37 @@ The final test ran once on December 29, 2026. Nothing about version 2 changed af
 Version 1 did much better on checked labels (80.4%) than its old 58.3% suggested, which left less room to gain.
 
 One comparison was added after the run: version 1 with its 500-character reply limit waived. It gets 83.3%, and the gain is then 6.7 points (2.9 to 10.4).
+
+## The first final test was not clean
+
+An independent check found a problem. The second reader of the first final test was also the designer of version 2. It read and labelled 100 of the 450 core cases before it wrote version 2. Those cases were not unseen, and most of the gain sits in them.
+
+| First final test, checked labels | Cases | Version 1 | Version 1, long replies forgiven | Version 2 | Gain over forgiven |
+|---|---:|---:|---:|---:|---:|
+| Read by the designer | 100 | 71.0% | 73.0% | 93.0% | 20.0 points |
+| Not read | 350 | 83.1% | 86.3% | 89.1% | 2.9 points |
+
+So that test is spent. Its files stay in the repo as `final`. No headline uses them.
+
+## Second final test
+
+Written and committed before any label or system reply exists for it.
+
+- **Frozen.** Version 2 is the prompt, code and word model from commit 184e358. None of them has changed. Only the rule paragraph shown when no listed error fits has changed: it is now the definition of an error. That does not affect any score below except the paragraph check.
+- **Cases.** 750 core and 160 extra complaints from January to June 2026, drawn by script into `data/final2_cases.json`. None was used before. None shares half of its five-word runs with an earlier test case, another case in this test, or any of the training complaints. The builder has not opened them, and the scripts print only counts.
+- **First reader.** Claude Sonnet 5.6 with the same guide as before, in separate calls.
+- **Second reader.** Claude Sonnet 5.6 again, in separate calls, on 250 random core cases. It gets the official rule text and not the guide, because the guide and version 2's prompt had the same author. It also names the paragraph that fits.
+- **Comparison.** Version 1 with its reply limit forgiven is the main opponent, because it is the stronger form. Version 1 as shipped, the word model and BM25 are also reported.
+- **Six rules.** Version 1 never covered six rules, so a new word model trained on all six is the comparison there.
+
+What counts as a win:
+
+1. Version 2 beats version 1 with long replies forgiven on the 750 core cases, and the paired 95% interval stays above zero.
+2. Version 2 gets at least 85% on checked labels while answering every case.
+3. Version 2 also beats that version 1 on the second reader's labels, with the interval above zero.
+
+From the unread cases above, the expected gain is about 3 to 7 points.
+
+Two changes to version 2 were tried on the 940 older labelled cases and dropped. Retraining the account word model on 90,000 complaints gave 86.9% on six rules against 87.0%. Learning the final answer from the facts and word models together gave at most 87.3%. Neither is a real gain, so version 2 stays as it was.
+
+The systems run once, after both readers finish and their labels are committed. Extra spend cap: $20 at list price.

@@ -20,7 +20,7 @@ SECTIONS = {
         "wrong_amount": ("(a)(1)(ii)", "(ii) An incorrect electronic fund transfer"),
         "not_credited": ("(a)(1)(ii)", "(ii) An incorrect electronic fund transfer"),
         "statement_missing": ("(a)(1)(iii)", "(iii) The omission of an electronic fund transfer"),
-        "default": ("(c)(1)", "(c) Time limits and extent of investigation"),
+        "default": ("(a)(1)", "(a) Definition of error"),
     }),
     "1026.13": ("Credit card billing errors rule", {
         "unauthorized": ("(a)(1)", "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer"),
@@ -28,7 +28,7 @@ SECTIONS = {
         "not_as_agreed": ("(a)(3)", "(3) A reflection on or with a periodic statement of an extension of credit for property"),
         "not_credited": ("(a)(4)", "(4) A reflection on a periodic statement of the creditor's failure to credit"),
         "statement_missing": ("(a)(7)", "(7) The creditor's failure to mail"),
-        "default": ("(f)", "(f) Procedures if different billing error"),
+        "default": ("(a)", "(a) Definition of billing error"),
     }),
     "1002.9": ("Credit denial notice rule", {"default": ("(a)(2)", "(2) Content of notification when adverse action is taken")}),
     "1006.38": ("Debt collection disputes rule", {"default": ("(d)(2)", "(2) Response to disputes")}),

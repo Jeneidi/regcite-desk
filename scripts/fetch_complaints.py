@@ -3,7 +3,8 @@
 The CFPB stopped shipping narratives in the main download in 2026, so this reads a pinned
 Hugging Face copy made while they were still included. Needs duckdb. Writes:
   data/dev_cases.json    July to December 2025, used for all tuning
-  data/final_cases.json  January 2026 onward, used once
+  data/final_cases.json  January 2026 onward, the first final test, now spent (see PLAN.md)
+  data/final2_cases.json January 2026 onward, the second final test, no case or near copy used before
   data/train.parquet     January 2023 to June 2025, not committed (large), trains the text model
 """
 
@@ -13,6 +14,8 @@ import json
 import random
 import re
 import sys
+from collections import Counter
+from itertools import chain
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -53,6 +56,56 @@ def extra_label(product: str, issue: str, sub_issue: str) -> str:
 def fingerprint(text: str) -> str:
     """Template letters differ only in dates and amounts, so compare letters only."""
     return re.sub(r"[^a-z]|x{2,}", "", text.lower())[:160]
+
+
+def five_word_runs(text: str) -> set[str]:
+    words = [word for word in re.findall(r"[a-z]+", text.lower()) if not re.fullmatch(r"x{2,}", word)]
+    return {" ".join(words[i:i + 5]) for i in range(len(words) - 4)}
+
+
+class CopyIndex:
+    """Finds texts that share at least half of the shorter one's five-word runs."""
+
+    def __init__(self) -> None:
+        self.sizes: dict[str, int] = {}
+        self.where: dict[str, list[str]] = {}
+
+    def add(self, name: str, text: str) -> None:
+        runs = five_word_runs(text)
+        self.sizes[name] = len(runs)
+        for run in runs:
+            self.where.setdefault(run, []).append(name)
+
+    def copies(self, text: str) -> list[str]:
+        runs = five_word_runs(text)
+        shared = Counter(name for run in runs for name in self.where.get(run, ()))
+        return [name for name, count in shared.items() if count >= 0.5 * min(len(runs), self.sizes[name])]
+
+
+def draw_second_final(rows: list[dict], used: list[dict], train_texts, seed: int) -> list[dict]:
+    """750 core and 160 extra cases, none of them used before or a near copy of an earlier or training complaint."""
+    used_ids = {case["id"] for case in used}
+    rows = sorted((row for row in rows if row["id"] not in used_ids), key=lambda row: row["id"])
+    random.Random(seed).shuffle(rows)
+    want = {key: round(250 * share) for key, share in CORE.items()} | {f"extra:{key}": 40 for key in EXTRA}
+    pool, taken, index = [], Counter(), CopyIndex()
+    for row in rows:
+        key = row["stratum"] if row["stratum"] in CORE and taken[row["stratum"]] < 3 * want[row["stratum"]] else f"extra:{row['category_extra']}"
+        if key in want and taken[key] < 3 * want[key]:  # spares replace the copies dropped below
+            taken[key] += 1
+            pool.append({**row, "stratum": key})
+            index.add(row["id"], row["narrative"])
+    copied = {name for text in chain((case["narrative"] for case in used), train_texts) for name in index.copies(text)}
+    picked, own = [], CopyIndex()
+    for row in pool:
+        if want[row["stratum"]] and row["id"] not in copied and not own.copies(row["narrative"]):
+            want[row["stratum"]] -= 1
+            own.add(row["id"], row["narrative"])
+            picked.append(row)
+    if any(want.values()):
+        raise RuntimeError(f"not enough complaints: {want}")
+    print("dropped as near copies of earlier or training complaints:", len(copied), "of", len(pool))
+    return picked
 
 
 def draw(rows: list[dict], core: int, extra: int, seen: set[str], seed: int) -> list[dict]:
@@ -96,7 +149,10 @@ def main() -> None:
     seen: set[str] = set()
     dev = draw([row for row in rows if row["date_received"] < "2026-01-01"], 70, 20, seen, seed=11)
     final = draw([row for row in rows if row["date_received"] >= "2026-01-01"], 150, 50, seen, seed=2026)
-    for name, cases in (("dev", dev), ("final", final)):
+    used = dev + final + json.loads((ROOT / "site/data/eval_cases.json").read_text())
+    train_texts = (text for (text,) in db.execute(f"select narrative from '{train}'").fetchall())
+    final2 = draw_second_final([row for row in rows if row["date_received"] >= "2026-01-01"], used, train_texts, seed=2027)
+    for name, cases in (("dev", dev), ("final", final), ("final2", final2)):
         (OUT / f"{name}_cases.json").write_text(json.dumps(cases, indent=1, ensure_ascii=False) + "\n")
         print(name, len(cases), min(c["date_received"] for c in cases), max(c["date_received"] for c in cases))
 
