@@ -78,6 +78,24 @@ def test_splits_do_not_overlap_and_final_is_later():
     assert len(prints) == len(set(prints)) == 940
 
 
+def test_second_final_test_is_fresh():
+    dev, first, second = (json.loads((run_triage.DATA / f"{name}_cases.json").read_text()) for name in ("dev", "final", "final2"))
+    index = fetch_complaints.CopyIndex()
+    for case in second:
+        index.add(case["id"], case["narrative"])
+    assert max(c["date_received"] for c in dev) < min(c["date_received"] for c in second)
+    assert not {name for case in dev + first for name in index.copies(case["narrative"])}
+    assert all(set(index.copies(case["narrative"])) <= {case["id"]} for case in second)
+    assert len(second) == 910
+
+
+def test_copy_index_finds_edited_letters():
+    index = fetch_complaints.CopyIndex()
+    index.add("a", "I am writing to dispute a charge on my account that I never made with XXXX in March.")
+    assert index.copies("Hello. I am writing to dispute a charge on my account that I never made, thank you.") == ["a"]
+    assert index.copies("The mortgage servicer lost my escrow payment and will not answer the phone.") == []
+
+
 def test_prompt_hides_the_answer_key():
     final = json.loads((run_triage.DATA / "final_cases.json").read_text())
     case = final[0]

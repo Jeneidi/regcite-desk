@@ -63,7 +63,7 @@ Development results on 210 core cases, checked labels: version 2 91.9%, version 
 
 Version 1 runs with the same prompt, model and parser as before, from an empty folder with a neutral system prompt. On the original 60 cases this setup matches 37 instead of 35.
 
-## Result
+## Result of the first final test (spent, see below)
 
 The final test ran once on December 29, 2026. Nothing about version 2 changed afterwards.
 
@@ -110,3 +110,15 @@ From the unread cases above, the expected gain is about 3 to 7 points.
 Two changes to version 2 were tried on the 940 older labelled cases and dropped. Retraining the account word model on 90,000 complaints gave 86.9% on six rules against 87.0%. Learning the final answer from the facts and word models together gave at most 87.3%. Neither is a real gain, so version 2 stays as it was.
 
 The systems run once, after both readers finish and their labels are committed. Extra spend cap: $20 at list price.
+
+## Result of the second final test
+
+It ran once, on December 29 and 30, 2026. Nothing about version 2 has changed since.
+
+| Goal | Result | Met |
+|---|---|---|
+| Beat version 1 with long replies forgiven, interval above zero | 90.8% against 81.1%: 9.7 points, 6.8 to 12.7 | Yes |
+| At least 85% on checked labels, answering every case | 90.8% | Yes |
+| Beat it on the second reader's labels too, interval above zero | 89.2% against 83.2%: 6.0 points, 0.8 to 11.2 | Yes |
+
+The gain is larger than the 3 to 7 points expected.

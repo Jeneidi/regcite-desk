@@ -1,4 +1,4 @@
-"""Save the site's example complaints: two per checked label, drawn at random from the final test, right or wrong."""
+"""Save the site's example complaints: two per checked label, drawn at random from the second final test, right or wrong."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from src.triage import WordModel, triage
 
 
 def main() -> None:
-    cases, labels, runs = load(DATA / "final_cases.json"), load(DATA / "final_labels.json"), load(DATA / "runs_final.json")
+    cases, labels, runs = load(DATA / "final2_cases.json"), load(DATA / "final2_labels.json"), load(DATA / "runs_final2.json")
     rules, card = load(SITE / "rules.json"), WordModel(SITE / "model_card.json")
     rng, picked = random.Random(3), []
     for section in SECTIONS:

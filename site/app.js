@@ -145,10 +145,9 @@ async function runLive() {
   try {
     if (!key) {
       setLiveStatus("Checking in your browser…");
-      state.wordModel ||= await getJson("model_three_way.json");
+      state.wordModel ||= await getJson("model_six_rules.json");
       const [[section, chance]] = Object.entries(predict(state.wordModel, complaint)).sort((a, b) => b[1] - a[1]);
-      if (section === NONE) $("#live-output").innerHTML = "<strong>Neither payment rule</strong><p>The word model knows only the debit and credit card rules. Add a key to check all six.</p>";
-      else showLive(section, pinpoint(section, NONE), "");
+      showLive(section, pinpoint(section, NONE), "");
       return setLiveStatus(`Word model, ${Math.round(chance * 100)}% sure. Nothing left your browser. A person should review this.`, "success");
     }
     sessionStorage.setItem(`regcite-${provider}-key`, key);
