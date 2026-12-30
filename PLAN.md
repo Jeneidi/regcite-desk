@@ -205,3 +205,5 @@ Version 1 is the first public form of this project. It was left out of the third
 - **System.** The prompt, model and parser from `scripts/run_eval.py`, one run. The comparison uses its stronger form, with the 500-character reply limit forgiven. The form as shipped is reported too.
 - **Report.** The gain and its 95% interval, whatever it is, marked "added after the run". Expected from an independent check on 200 of these cases: about 11 points.
 - **Spend cap.** $6 at list price.
+
+**Result.** Version 1 ran once on December 30, 2026, for $4.12. It gets 494 of 600 right (82.3%) with long replies forgiven and 489 (81.5%) as shipped. The desk gets 556 (92.7%). The gain is 10.3 points (7.5 to 13.2) over the stronger form and 11.2 (8.3 to 14.0) over the shipped one. Nothing was changed afterwards.

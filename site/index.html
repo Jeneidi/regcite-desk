@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RegCite Desk | Which rule fits a bank complaint?</title>
-  <meta name="description" content="RegCite Desk reads a bank complaint and finds the federal rule to open first. On 760 new complaints from 2026 it was ready to file 86.3%, and 93.9% of those were right.">
+  <meta name="description" content="RegCite Desk reads a bank complaint and finds the federal rule to open first. It was right on 89.3% of 760 new complaints from 2026, against 86.4% for the previous version.">
   <meta name="theme-color" content="#7FB2FF">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%237FB2FF'/%3E%3Cpath d='M12 3l8 5H4zM3 18h18v3H3zM5 10h2.5v6H5zm5.75 0h2.5v6h-2.5zm5.75 0H19v6h-2.5z' fill='%23111'/%3E%3C/svg%3E">
@@ -43,7 +43,7 @@
     <section class="hero wrap" id="top" aria-labelledby="title">
       <div class="hero-text">
       <h1 id="title" class="display"><span class="line"><span>Find the rule</span></span> <span class="line"><span>behind a bank</span></span> <span class="line"><span>complaint.</span></span></h1>
-      <p class="lead hero-sub">RegCite Desk reads a customer’s complaint and names the federal rule a bank reviewer should open first. When it is not sure, it asks one question or calls a person. On 760 new complaints from 2026 it was ready to file 86.3%, and 93.9% of those were right.</p>
+      <p class="lead hero-sub">RegCite Desk reads a customer’s complaint and names the federal rule a bank reviewer should open first. When it is not sure, it asks one question or calls a person. It was right on 89.3% of 760 new complaints from 2026. The previous version got 86.4%, and one plain prompt to the same AI got 87.8%, a tie.</p>
       <div class="hero-actions"><a class="btn btn-primary" href="#try">Try real complaints</a><a class="btn btn-ghost" href="#how">See how it works</a></div>
       </div>
 <svg class="hero-scene scene" viewBox="0 80 800 560" aria-hidden="true">
@@ -175,17 +175,19 @@
           </dl>
         </div><div><h3 class="h3">What if it is not sure?</h3><p class="prose">Then it says so. Many customers write “my card” and never say credit or debit, and the two have different rules. No reader can guess that well, so the desk asks one question. When the doubt is about something else, a person sees both candidates and decides.</p></div></div></div></section>
 
-    <section class="section band center" id="results" aria-labelledby="results-title"><div class="wrap"><h2 id="results-title" class="h2">93.9% right on what it files.</h2>
-      <p class="lead">Every method read the same 760 complaints from March to June 2026 and picked one of six rules or none. The desk was finished before these complaints were picked, and the test ran once.</p>
+    <section class="section band center" id="results" aria-labelledby="results-title"><div class="wrap"><h2 id="results-title" class="h2">89.3% right on 760 new complaints.</h2>
+      <p class="lead">Every method read the same 760 complaints from March to June 2026 and picked one of six rules or none. Both forms of the desk were finished before these complaints were picked. The better one is shown. The test ran once.</p>
       <div class="stats">
-        <div class="stat"><b>86.3%</b><span>Ready to file. 31 of these 656 first needed one question, answered here from the complaint form.</span></div>
-        <div class="stat"><b>93.9%</b><span>Right among those 656. The previous version gets 88.9% on the 656 it is surest of.</span></div>
+        <div class="stat"><b>89.3%</b><span>The desk, answering every complaint from the text alone.</span></div>
+        <div class="stat"><b>87.8%</b><span>One plain prompt to the same AI. A tie: the 1.6 point gap could be chance.</span></div>
+        <div class="stat"><b>86.4%</b><span>The previous version. The desk is 2.9 points better (95% range 0.8 to 5.0).</span></div>
+        <div class="stat"><b>86.3%</b><span>Ready to file when the desk may hold back. 31 of these 656 first needed one question, answered here from the complaint form.</span></div>
+        <div class="stat"><b>93.9%</b><span>Right among those 656. The plain prompt gets 92.8% on the 656 it is surest of.</span></div>
         <div class="stat"><b>91 of 104</b><span>Complaints passed to a person where the right rule was one of the two shown.</span></div>
-        <div class="stat"><b>89.3%</b><span>Right when it must answer every complaint from the text alone. The previous version gets 86.4%.</span></div>
-        <div class="stat"><b>87.8%</b><span>One plain prompt to the same AI. The 1.6 point gap could be chance.</span></div>
-        <div class="stat"><b>75.9%</b><span>A word model trained on 93,000 older complaints, with no AI reading.</span></div>
       </div>
-      <p class="note">So the desk does not read better than a well written prompt. It adds checked quotes, the official paragraph and a clear next step. On filed complaints it beats the previous version by 5.0 points (95% range 3.0 to 7.4) and the plain prompt by 1.1 (-0.8 to 2.9). If the plain prompt may ask the same question, they tie. Two of three goals set before the test were missed, and the form shown here was picked from two that ran in it. A stronger AI labelled the answers before any system ran. A second AI reader agreed on 180 of 200. No lawyer checked them. Two earlier tests were thrown out. The README says why.</p>
+      <p class="note">So the desk does not read better than a well written prompt. It adds the official paragraph, checked quotes and a clear next step. Against the first public version, the gain is 10.3 points (95% range 7.5 to 13.2): 92.7% against 82.3% on 600 complaints with three possible answers. The plain prompt gets 91.0% there. That comparison was added after the run.</p>
+      <p class="note">On filed complaints the previous version gets 88.9%, a gap of 5.0 points (95% range 3.0 to 7.4). That flatters the desk: the previous version gave 640 of 760 answers the same top score, so it cannot hold back its mistakes. The gap to the plain prompt there is 1.1 (-0.8 to 2.9), and none if that prompt may ask the same question.</p>
+      <p class="note">Two of three goals set before the test were missed, and the form shown here was picked from two that ran in it. A stronger AI labelled the answers before any system ran. A second AI reader agreed on 180 of 200. No lawyer checked them. Two earlier tests were thrown out. The README says why.</p>
     </div></section>
 
     <section class="section wrap" id="how" aria-labelledby="how-title"><div class="split"><div><h2 id="how-title" class="h2">How it works</h2><p class="prose">One AI reading, checked by plain code. The code never lets the AI write rule text.</p></div><ol class="steps">
@@ -197,7 +199,7 @@
     <section class="section wrap" id="try" aria-labelledby="try-title"><div class="split">
         <h2 id="try-title" class="h2">Try it</h2>
         <div>
-          <p class="prose">These shorter complaints were drawn at random from the 2026 test: seven ready to file, four that need a question and four for a person. Mistakes are left in and marked.</p>
+          <p class="prose">These shorter complaints were drawn at random from the 2026 test: seven ready to file, four that need a question and four for a person. Mistakes are left in and marked. The list opens on one it filed correctly.</p>
         </div>
       </div>
       <div class="picker"><label class="label" for="case-select">Pick a complaint</label><select id="case-select" class="control" name="case"></select></div>
@@ -221,7 +223,7 @@
     <section class="section band" aria-labelledby="live-title"><div class="wrap"><div class="split">
         <div>
           <h2 id="live-title" class="h2">Try your own complaint</h2>
-          <p class="prose">Type a complaint and check it. Without a key, a small word model answers inside your browser. It got 75.9% right in the test. With an Anthropic key you get the full desk. The key stays in this tab and goes only to Anthropic.</p>
+          <p class="prose">Type a complaint and check it. Without a key, a small word model answers inside your browser. It got 75.9% right in the test, against 89.3% for the full desk. With an Anthropic key you get the full desk. The key stays in this tab and goes only to Anthropic.</p>
         </div>
         <div class="live">
           <div class="live-grid"><label class="label" for="api-key">Anthropic key (optional)<input id="api-key" class="control" name="api-key" type="password" autocomplete="off" spellcheck="false" placeholder="Paste a key…"></label></div>

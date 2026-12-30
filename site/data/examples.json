@@ -1,25 +1,5 @@
 [
  {
-  "id": "19894596",
-  "date_received": "2026-03-02",
-  "narrative": "XX/XX/year> {$250.00} XX/XX/year> {$2400.00} XX/XX/year> {$750.00} I dont recognize any of this this sound like identity theft and I have been in this situation before with identity theft and i havent received any merchandise for none of these pricing never knew anything about these things I think that somebody is using my identity",
-  "checked": "1006.38",
-  "section": "1026.13",
-  "second": "1005.11",
-  "sure": 45,
-  "route": "ask",
-  "why_person": "",
-  "words": "I dont recognize any of this this sound like identity theft",
-  "words_found": true,
-  "wants": "Remove the unrecognized charges of $250, $2400 and $750 that the customer says are identity theft",
-  "account": "not_stated",
-  "why": "Customer does not recognize three charges and received no goods, suggesting unauthorized card use. Account type and payment channel are not stated.",
-  "rule": {
-   "cite": "12 CFR 1026.13(a)(1)",
-   "text": "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan."
-  }
- },
- {
   "id": "20299962",
   "date_received": "2026-03-16",
   "narrative": "I initiated a transfer from my account with Huntington National Bank to my XXXX account. After the transfer, the full amount of my funds was not deposited into my XXXX account. I contacted XXXX multiple times regarding the missing funds. XXXX representatives informed me that they reversed the funds back to Huntington National Bank and advised me to contact Huntington for resolution. Because the funds were not available in either account, I filed a dispute with Huntington. Huntington initially issued a temporary credit, but on XX/XX/year>, the credit was reversed after Huntington received a rebuttal from XXXX stating there was no error with the transaction. However, XXXX continues to tell me that they already reversed the funds back to Huntington, while Huntington states the rebuttal from XXXX indicates there was no issue with the transfer. As a result, both institutions appear to be providing conflicting information, and my funds remain unresolved. I am requesting that the CFPB investigate this transaction and require Huntington National Bank and XXXX to determine where the funds are currently located and ensure the missing amount is returned to my account.",
@@ -37,6 +17,26 @@
   "rule": {
    "cite": "12 CFR 1005.11(a)(1)(ii)",
    "text": "(ii) An incorrect electronic fund transfer to or from the consumer's account;"
+  }
+ },
+ {
+  "id": "19894596",
+  "date_received": "2026-03-02",
+  "narrative": "XX/XX/year> {$250.00} XX/XX/year> {$2400.00} XX/XX/year> {$750.00} I dont recognize any of this this sound like identity theft and I have been in this situation before with identity theft and i havent received any merchandise for none of these pricing never knew anything about these things I think that somebody is using my identity",
+  "checked": "1006.38",
+  "section": "1026.13",
+  "second": "1005.11",
+  "sure": 45,
+  "route": "ask",
+  "why_person": "",
+  "words": "I dont recognize any of this this sound like identity theft",
+  "words_found": true,
+  "wants": "Remove the unrecognized charges of $250, $2400 and $750 that the customer says are identity theft",
+  "account": "not_stated",
+  "why": "Customer does not recognize three charges and received no goods, suggesting unauthorized card use. Account type and payment channel are not stated.",
+  "rule": {
+   "cite": "12 CFR 1026.13(a)(1)",
+   "text": "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan."
   }
  },
  {

@@ -1,6 +1,7 @@
 """Save the site's example complaints from the third final test, drawn at random, right or wrong.
 
 One per checked label, plus up to four each that the desk sent to the customer and to a person.
+The first one it filed correctly under a rule moves to the top, so the page opens on a normal case.
 """
 
 from __future__ import annotations
@@ -29,6 +30,9 @@ def main() -> None:
         group = [row for row in rows if row["route"] == route and row["section"] != "error"]
         picked += rng.sample(group, min(4, len(group)))
     rng.shuffle(picked)
+    first = next(row for row in picked if row["route"] == "file" and row["section"] == row["checked"] != "none")
+    picked.remove(first)
+    picked.insert(0, first)
     (SITE / "examples.json").write_text(json.dumps(picked, indent=1, ensure_ascii=False) + "\n")
     print([(row["route"], row["checked"], row["section"]) for row in picked])
 

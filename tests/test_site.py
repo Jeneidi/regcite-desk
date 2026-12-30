@@ -41,4 +41,18 @@ def test_page_and_readme_show_the_saved_results():
     numbers = [result["systems"][name]["correct"] / result["cases"] for name in ("desk", "plain_prompt", "version_2", "word_model")]
     for value in [*numbers, asked["filed_share"], asked["filed_accuracy"], asked["over_version_2"]["same_share_accuracy"]]:
         assert f"{value * 100:.1f}%" in page and f"{value * 100:.1f}%" in readme
+    first = load(SITE / "results.json")["version_1_added_later"]
+    for value in (first["desk"]["accuracy"], first["version_1_forgiven"]["accuracy"]):
+        assert f"{value * 100:.1f}%" in page and f"{value * 100:.1f}%" in readme
+    gain = result["gain"]["over_version_2"]
+    assert f"{result['systems']['plain_prompt']['payment_rules_accuracy'] * 100:.1f}%" in page
+    for text in (page, readme):
+        assert f"{gain['all'] * 100:.1f} points better" in text and "{:.1f} to {:.1f}".format(*(100 * end for end in gain["all_interval"])) in text
+        assert f"{first['version_1_forgiven']['gain'] * 100:.1f} points" in text
+        assert f"{result['version_2_top_score']['cases']} of " in text
     assert "\u2014" not in page + readme
+
+
+def test_page_opens_on_a_filed_correct_example():
+    first = load(SITE / "examples.json")[0]
+    assert first["route"] == "file" and first["section"] == first["checked"] != "none"
