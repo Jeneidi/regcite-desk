@@ -6,30 +6,33 @@ import subprocess
 
 import pytest
 
-from scripts.run_triage import DATA, SITE
-from src import triage
+from scripts import run_desk
+from scripts.run_triage import DATA, SITE, load
+from src import desk, triage
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="node is not installed")
 def test_browser_and_python_agree():
-    cases = json.loads((DATA / "dev_cases.json").read_text())
-    runs = json.loads((DATA / "runs_dev.json").read_text())["version_2"]
-    payload = [{"text": case["narrative"], "raw": runs[case["id"]]["raw"]} for case in cases]
+    cases, runs = run_desk.load_split("check")[0], load(DATA / "runs_check.json")["version_3"]
+    payload = [{"id": case["id"], "date": case["date_received"], "text": case["narrative"], "raw": runs[case["id"]]["raw"]} for case in cases]
     script = """
       const site = require('./site/app.js'), fs = require('fs');
-      const model = JSON.parse(fs.readFileSync('site/data/model_card.json')), three = JSON.parse(fs.readFileSync('site/data/model_six_rules.json'));
-      const rows = JSON.parse(fs.readFileSync(0)).map(({ text, raw }) => {
-        const facts = site.parseFacts(raw);
-        return [site.decide(facts, site.predict(model, text).credit_card).section, site.predict(three, text).none, site.wordsFound(facts.problem_words, text)];
-      });
-      console.log(JSON.stringify(rows));"""
+      const json = (name) => JSON.parse(fs.readFileSync('site/data/' + name));
+      const words = json('model_six_rules.json'), rules = json('rules.json'), past = site.indexPast(json('past_cases.json'));
+      console.log(JSON.stringify(JSON.parse(fs.readFileSync(0)).map(({ id, date, text, raw }) => {
+        const answer = site.decide(text, raw, rules);
+        return { answer, credit: site.afterQuestion(answer, true, rules).rule.cite, bank: site.afterQuestion(answer, false, rules).rule.cite,
+          none: site.predict(words, text).none, prompt: site.userPrompt(text, site.similar(past, text, date, id)) };
+      })));"""
     done = subprocess.run(["node", "-e", script], cwd=SITE.parents[1], input=json.dumps(payload), capture_output=True, text=True, check=True)
-    card, three = triage.WordModel(SITE / "model_card.json"), triage.WordModel(SITE / "model_six_rules.json")
-    for case, (section, none, words) in zip(cases, json.loads(done.stdout), strict=True):
-        facts = triage.parse_facts(runs[case["id"]]["raw"])
-        assert section == triage.decide(facts, card.predict(case["narrative"])["credit_card"])["section"]
-        assert none == pytest.approx(three.predict(case["narrative"])["none"])
-        assert words == triage.found(facts["problem_words"], case["narrative"])
+    words, rules, past = triage.WordModel(SITE / "model_six_rules.json"), load(SITE / "rules.json"), desk.PastCases(load(SITE / "past_cases.json"))
+    for case, page in zip(cases, json.loads(done.stdout), strict=True):
+        text = case["narrative"]
+        answer = desk.decide(text, runs[case["id"]]["raw"], rules)
+        assert page["answer"] == {key: answer[key] for key in page["answer"]}
+        assert [page["credit"], page["bank"]] == [desk.after_question(answer, card, rules)["rule"]["cite"] for card in (True, False)]
+        assert page["none"] == pytest.approx(words.predict(text)["none"])
+        assert page["prompt"] == desk.user_prompt(text, past.similar(text, case["date_received"], case["id"]))
 
 
 def test_page_shows_the_saved_results():

@@ -1,7 +1,7 @@
-"""Blind reference labels from Claude Sonnet. Usage: label_cases.py dev|final|final2 [--second]
+"""Blind reference labels from Claude Sonnet. Usage: label_cases.py dev|final|final2|final3 [--second]
 
 First reader: every complaint, with the written guide data/CODEBOOK.md.
-Second reader (--second): 250 random core complaints, with the official rule text and no guide.
+Second reader (--second): random core complaints (250 in the second final test, 200 in the third), with the official rule text and no guide.
 It also names the paragraph that fits. Neither reader sees the customer's issue category, the
 other reader, or any system's answer. Only counts are printed, so nobody building the tool reads a test case.
 """
@@ -40,7 +40,7 @@ def second_reader_prompt() -> str:
 
 def second_reader(split: str) -> None:
     core = [case for case in json.loads((ROOT / f"data/{split}_cases.json").read_text()) if not case["stratum"].startswith("extra")]
-    sample = random.Random(99).sample(core, 250)
+    sample = random.Random(99).sample(core, 200 if split == "final3" else 250)
     replies = run_all([(case["id"], second_reader_prompt(), complaint(case)) for case in sample], MODEL, ROOT / f"data/cache/second_{split}.jsonl")
     labels = {}
     for case_id, reply in replies.items():

@@ -25,6 +25,19 @@
     "text": "(a) Definition of error—(1) Types of transfers or inquiries covered. The term “error” means:"
    }
   },
+  "choices": {
+   "1005.11(a)(1)(i)": "(i) An unauthorized electronic fund transfer;",
+   "1005.11(a)(1)(ii)": "(ii) An incorrect electronic fund transfer to or from the consumer's account;",
+   "1005.11(a)(1)(iii)": "(iii) The omission of an electronic fund transfer from a periodic statement;",
+   "1005.11(a)(1)(iv)": "(iv) A computational or bookkeeping error made by the financial institution relating to an electronic fund transfer;",
+   "1005.11(a)(1)(v)": "(v) The consumer's receipt of an incorrect amount of money from an electronic terminal;",
+   "1005.11(a)(1)(vii)": "(vii) The consumer's request for documentation required by § 1005.9 or § 1005.10(a) or for additional information or clarification concerning an electronic fund transfer, including a request the consumer makes to determine whether an error exists under paragraphs (a)(1)(i) through (vi) of this section.",
+   "1005.11(a)(1)": "(a) Definition of error—(1) Types of transfers or inquiries covered. The term “error” means:"
+  },
+  "duty": {
+   "cite": "12 CFR 1005.11(c)(1)",
+   "text": "(c) Time limits and extent of investigation—(1) Ten-day period. A financial institution shall investigate promptly and, except as otherwise provided in this paragraph (c), shall determine whether an error occurred within 10 business days of receiving a notice of error. The institution shall report the results to the consumer within three business days after completing its investigation. The institution shall correct the error within one business day after determining that an error occurred."
+  },
   "paragraphs": [
    "(a) Definition of error—(1) Types of transfers or inquiries covered. The term “error” means:",
    "(i) An unauthorized electronic fund transfer;",
@@ -99,6 +112,19 @@
     "text": "(a) Definition of billing error. For purposes of this section, the term billing error means:"
    }
   },
+  "choices": {
+   "1026.13(a)(1)": "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.",
+   "1026.13(a)(3)": "(3) A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed.",
+   "1026.13(a)(4)": "(4) A reflection on a periodic statement of the creditor's failure to credit properly a payment or other credit issued to the consumer's account.",
+   "1026.13(a)(5)": "(5) A reflection on a periodic statement of a computational or similar error of an accounting nature that is made by the creditor.",
+   "1026.13(a)(6)": "(6) A reflection on a periodic statement of an extension of credit for which the consumer requests additional clarification, including documentary evidence.",
+   "1026.13(a)(7)": "(7) The creditor's failure to mail or deliver a periodic statement to the consumer's last known address if that address was received by the creditor, in writing, at least 20 days before the end of the billing cycle for which the statement was required.",
+   "1026.13(a)": "(a) Definition of billing error. For purposes of this section, the term billing error means:"
+  },
+  "duty": {
+   "cite": "12 CFR 1026.13(c)(2)",
+   "text": "(2) The creditor shall comply with the appropriate resolution procedures of paragraphs (e) and (f) of this section, as applicable, within 2 complete billing cycles (but in no event later than 90 days) after receiving a billing error notice."
+  },
   "paragraphs": [
    "(a) Definition of billing error. For purposes of this section, the term billing error means:",
    "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan.",
@@ -150,6 +176,16 @@
     "text": "(2) Content of notification when adverse action is taken. A notification given to an applicant when adverse action is taken shall be in writing and shall contain a statement of the action taken; the name and address of the creditor; a statement of the provisions of section 701(a) of the Act; the name and address of the Federal agency that administers compliance with respect to the creditor; and either:"
    }
   },
+  "choices": {
+   "1002.9(a)(1)(i)": "(i) 30 days after receiving a completed application concerning the creditor's approval of, counteroffer to, or adverse action on the application;",
+   "1002.9(a)(2)(i)": "(i) A statement of specific reasons for the action taken; or",
+   "1002.9(a)(1)(iii)": "(iii) 30 days after taking adverse action on an existing account; or",
+   "1002.9(a)(2)": "(2) Content of notification when adverse action is taken. A notification given to an applicant when adverse action is taken shall be in writing and shall contain a statement of the action taken; the name and address of the creditor; a statement of the provisions of section 701(a) of the Act; the name and address of the Federal agency that administers compliance with respect to the creditor; and either:"
+  },
+  "duty": {
+   "cite": "12 CFR 1002.9(a)(1)",
+   "text": "(a) Notification of action taken, ECOA notice, and statement of specific reasons—(1) When notification is required. A creditor shall notify an applicant of action taken within:"
+  },
   "paragraphs": [
    "(a) Notification of action taken, ECOA notice, and statement of specific reasons—(1) When notification is required. A creditor shall notify an applicant of action taken within:",
    "(i) 30 days after receiving a completed application concerning the creditor's approval of, counteroffer to, or adverse action on the application;",
@@ -190,6 +226,14 @@
     "text": "(2) Response to disputes. Upon receipt of a dispute submitted by the consumer in writing within the validation period, a debt collector must cease collection of the debt, or any disputed portion of the debt, until the debt collector:"
    }
   },
+  "choices": {
+   "1006.38(c)": "(c) Requests for original-creditor information. Upon receipt of a request for the name and address of the original creditor submitted by the consumer in writing within the validation period, a debt collector must cease collection of the debt until the debt collector:",
+   "1006.38(d)(2)": "(2) Response to disputes. Upon receipt of a dispute submitted by the consumer in writing within the validation period, a debt collector must cease collection of the debt, or any disputed portion of the debt, until the debt collector:"
+  },
+  "duty": {
+   "cite": "12 CFR 1006.38(d)(2)",
+   "text": "(2) Response to disputes. Upon receipt of a dispute submitted by the consumer in writing within the validation period, a debt collector must cease collection of the debt, or any disputed portion of the debt, until the debt collector:"
+  },
   "paragraphs": [
    "(a) Definitions. For purposes of this section, the following definitions apply:",
    "(1) Duplicative dispute means a dispute submitted by the consumer in writing within the validation period that:",
@@ -218,6 +262,16 @@
     "cite": "12 CFR 1022.43(a)",
     "text": "(a) General rule. Except as otherwise provided in this section, a furnisher must conduct a reasonable investigation of a direct dispute if it relates to:"
    }
+  },
+  "choices": {
+   "1022.43(a)(1)": "(1) The consumer's liability for a credit account or other debt with the furnisher, such as direct disputes relating to whether there is or has been identity theft or fraud against the consumer, whether there is individual or joint liability on an account, or whether the consumer is an authorized user of a credit account;",
+   "1022.43(a)(2)": "(2) The terms of a credit account or other debt with the furnisher, such as direct disputes relating to the type of account, principal balance, scheduled payment amount on an account, or the amount of the credit limit on an open-end account;",
+   "1022.43(a)(3)": "(3) The consumer's performance or other conduct concerning an account or other relationship with the furnisher, such as direct disputes relating to the current payment status, high balance, date a payment was made, the amount of a payment made, or the date an account was opened or closed; or",
+   "1022.43(a)(4)": "(4) Any other information contained in a consumer report regarding an account or other relationship with the furnisher that bears on the consumer's creditworthiness, credit standing, credit capacity, character, general reputation, personal characteristics, or mode of living."
+  },
+  "duty": {
+   "cite": "12 CFR 1022.43(e)(1)",
+   "text": "(1) Conduct a reasonable investigation with respect to the disputed information;"
   },
   "paragraphs": [
    "(a) General rule. Except as otherwise provided in this section, a furnisher must conduct a reasonable investigation of a direct dispute if it relates to:",
@@ -264,6 +318,23 @@
     "cite": "12 CFR 1024.35(e)(1)",
     "text": "(e) Response to notice of error—(1) Investigation and response requirements—(i) In general. Except as provided in paragraphs (f) and (g) of this section, a servicer must respond to a notice of error by either:"
    }
+  },
+  "choices": {
+   "1024.35(b)(1)": "(1) Failure to accept a payment that conforms to the servicer's written requirements for the borrower to follow in making payments.",
+   "1024.35(b)(2)": "(2) Failure to apply an accepted payment to principal, interest, escrow, or other charges under the terms of the mortgage loan and applicable law.",
+   "1024.35(b)(3)": "(3) Failure to credit a payment to a borrower's mortgage loan account as of the date of receipt in violation of 12 CFR 1026.36(c)(1).",
+   "1024.35(b)(4)": "(4) Failure to pay taxes, insurance premiums, or other charges, including charges that the borrower and servicer have voluntarily agreed that the servicer should collect and pay, in a timely manner as required by § 1024.34(a), or to refund an escrow account balance as required by § 1024.34(b).",
+   "1024.35(b)(5)": "(5) Imposition of a fee or charge that the servicer lacks a reasonable basis to impose upon the borrower.",
+   "1024.35(b)(6)": "(6) Failure to provide an accurate payoff balance amount upon a borrower's request in violation of section 12 CFR 1026.36(c)(3).",
+   "1024.35(b)(7)": "(7) Failure to provide accurate information to a borrower regarding loss mitigation options and foreclosure, as required by § 1024.39.",
+   "1024.35(b)(8)": "(8) Failure to transfer accurately and timely information relating to the servicing of a borrower's mortgage loan account to a transferee servicer.",
+   "1024.35(b)(9)": "(9) Making the first notice or filing required by applicable law for any judicial or non-judicial foreclosure process in violation of § 1024.41(f) or (j).",
+   "1024.35(b)(10)": "(10) Moving for foreclosure judgment or order of sale, or conducting a foreclosure sale in violation of § 1024.41(g) or (j).",
+   "1024.35(b)(11)": "(11) Any other error relating to the servicing of a borrower's mortgage loan."
+  },
+  "duty": {
+   "cite": "12 CFR 1024.35(e)(1)(i)",
+   "text": "(e) Response to notice of error—(1) Investigation and response requirements—(i) In general. Except as provided in paragraphs (f) and (g) of this section, a servicer must respond to a notice of error by either:"
   },
   "paragraphs": [
    "(a) Notice of error. A servicer shall comply with the requirements of this section for any written notice from the borrower that asserts an error and that includes the name of the borrower, information that enables the servicer to identify the borrower's mortgage loan account, and the error the borrower believes has occurred. A notice on a payment coupon or other payment form supplied by the servicer need not be treated by the servicer as a notice of error. A qualified written request that asserts an error relating to the servicing of a mortgage loan is a notice of error for purposes of this section, and a servicer must comply with all requirements applicable to a notice of error with respect to such qualified written request.",

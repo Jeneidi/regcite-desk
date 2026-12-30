@@ -1,26 +1,16 @@
 const DATA_ROOT = "data/";
 const NONE = "none";
-const SURE = 0.8;
-const state = { examples: [], rules: [], cardModel: null, wordModel: null, prompt: "", reviewed: new Set() };
+const FILE_AT = 60;
+const SHOWN = 6;
+const PAYMENT = ["1005.11", "1026.13"];
+const SECTIONS = ["1005.11", "1026.13", "1002.9", "1006.38", "1022.43", "1024.35", NONE];
+const KEY = "regcite-anthropic-key";
+const state = { examples: [], rules: [], wordModel: null, past: null, prompt: "", reviewed: new Set(), replies: {}, live: null };
 const $ = (selector) => document.querySelector(selector);
 const getJson = async (name) => {
   const response = await fetch(DATA_ROOT + name);
   if (!response.ok) throw new Error(`${name} returned error ${response.status}`);
   return response.json();
-};
-
-const KINDS = ["unauthorized", "wrong_amount", "not_as_agreed", "not_credited", "statement_missing", "dispute_handling", "none"];
-const ALLOWED = {
-  problem: ["money_dispute", "credit_refused_or_cut", "debt_disputed", "credit_report_wrong", "mortgage_servicing", "other"],
-  account: ["deposit", "prepaid", "app_balance", "credit_card", "mortgage", "other_loan", "not_stated", "other"],
-  method: ["card", "electronic", "cash_machine", "paper_check", "bank_wire", "crypto", "remittance", "not_stated"],
-  kind: KINDS,
-};
-const FACT_WORDS = {
-  money_dispute: "Disputed money", credit_refused_or_cut: "Credit refused or cut", debt_disputed: "Disputed debt",
-  credit_report_wrong: "Wrong credit report", mortgage_servicing: "Mortgage handling", other: "Something else",
-  deposit: "Bank account or debit card", prepaid: "Prepaid card", app_balance: "Payment app", credit_card: "Credit card",
-  mortgage: "Mortgage", other_loan: "Other loan", not_stated: "Not stated",
 };
 
 function escapeHtml(value) {
@@ -51,58 +41,100 @@ function predict(model, text) {
   return Object.fromEntries(model.classes.map((name, i) => [name, scores[i] / sum]));
 }
 
-function decide(facts, creditCardChance) {
-  const direct = { credit_refused_or_cut: "1002.9", debt_disputed: "1006.38", credit_report_wrong: "1022.43", mortgage_servicing: "1024.35", other: NONE };
-  if (facts.problem in direct) return { section: direct[facts.problem], guessed: false };
-  if (facts.account === "credit_card") return { section: "1026.13", guessed: false };
-  if (facts.account === "mortgage") return { section: "1024.35", guessed: false };
-  if (["paper_check", "bank_wire", "crypto", "remittance"].includes(facts.method) || facts.account === "other_loan") return { section: NONE, guessed: false };
-  if (["deposit", "prepaid", "app_balance"].includes(facts.account)) return { section: "1005.11", guessed: false };
-  return { section: creditCardChance >= 0.5 ? "1026.13" : "1005.11", guessed: true, chance: Math.max(creditCardChance, 1 - creditCardChance) };
+const tokens = (text) => text.toLowerCase().replace(/x{2,}/g, "").match(/[a-z]{2,}/g) || [];
+
+/* BM25 word search over the decided complaints, the same formula as the rank_bm25 package. */
+function indexPast(cases) {
+  const counts = cases.map((item) => tokens(item.text).reduce((map, word) => map.set(word, (map.get(word) || 0) + 1), new Map()));
+  const lengths = counts.map((map) => [...map.values()].reduce((a, b) => a + b, 0));
+  const average = lengths.reduce((a, b) => a + b, 0) / cases.length;
+  const seen = new Map();
+  counts.forEach((map) => map.forEach((_, word) => seen.set(word, (seen.get(word) || 0) + 1)));
+  const weight = new Map([...seen].map(([word, n]) => [word, Math.log(cases.length - n + 0.5) - Math.log(n + 0.5)]));
+  const floor = 0.25 * [...weight.values()].reduce((a, b) => a + b, 0) / weight.size;
+  weight.forEach((value, word) => { if (value < 0) weight.set(word, floor); });
+  return { cases, counts, lengths, average, weight };
 }
 
-function parseFacts(raw) {
-  const start = raw.indexOf("{");
-  const end = raw.lastIndexOf("}");
-  if (start < 0 || end < start) throw new Error("The AI reply had no answer in it.");
-  const facts = JSON.parse(raw.slice(start, end + 1));
-  if (KINDS.slice(0, -1).includes(facts.problem)) { facts.kind = facts.problem; facts.problem = "money_dispute"; }
-  facts.kind = facts.kind || NONE;
-  for (const [field, allowed] of Object.entries(ALLOWED)) {
-    if (!allowed.includes(facts[field])) throw new Error("The AI reply did not follow the format.");
-  }
-  return facts;
+function similar(past, narrative, before = "9999", skip = "") {
+  const query = [...new Set(tokens(narrative.slice(0, 1500)))];
+  const scores = past.counts.map((map, i) => query.reduce((sum, word) => {
+    const n = map.get(word) || 0;
+    return sum + (past.weight.get(word) || 0) * (n * 2.5) / (n + 1.5 * (0.25 + 0.75 * past.lengths[i] / past.average));
+  }, 0));
+  return past.cases.map((item, i) => i).sort((a, b) => scores[b] - scores[a]).map((i) => past.cases[i])
+    .filter((item) => item.date < before && item.id !== skip).slice(0, SHOWN);
+}
+
+function userPrompt(narrative, cases) {
+  return [...cases.map((item) => `PAST COMPLAINT: ${item.end ? `${item.text.slice(0, 350)} ... ${item.end}` : item.text}\nANSWER: ${item.answer}. ${item.why}`),
+    `COMPLAINT:\n${narrative.slice(0, 6000)}`].join("\n\n");
 }
 
 const flat = (text) => String(text || "").toLowerCase().replace(/[^\p{L}\p{N}_]+/gu, " ").trim();
 const wordsFound = (words, narrative) => Boolean(flat(words)) && flat(narrative).includes(flat(words));
+const sectionIn = (value) => {
+  const match = String(value).trim().toLowerCase().match(/^(\d{4}\.\d+|none)/);
+  return match && SECTIONS.includes(match[1]) ? match[1] : "";
+};
 
-function pinpoint(section, kind) {
-  if (section === NONE || section === "error") return null;
-  const points = ruleFor(section).pinpoints;
-  return Object.hasOwn(points, kind) ? points[kind] : points.default;
+function paragraph(rules, section, cite) {
+  if (section === NONE) return null;
+  const { choices } = rules.find((rule) => rule.section === section);
+  const wanted = String(cite || "").trim().replace(/^12 CFR /, "");
+  const key = Object.hasOwn(choices, wanted) ? wanted : Object.keys(choices).at(-1);
+  return { cite: `12 CFR ${key}`, text: choices[key] };
 }
 
-function factLines(facts, narrative) {
-  return `<dl class="facts"><div><dt>Problem</dt><dd>${escapeHtml(FACT_WORDS[facts.problem])}</dd></div><div><dt>Account</dt><dd>${escapeHtml(FACT_WORDS[facts.account])}</dd></div><div><dt>Words from the complaint</dt><dd class="source-text">${wordsFound(facts.problem_words, narrative) ? `“${escapeHtml(facts.problem_words)}”` : "Not found in the complaint"}</dd></div></dl>`;
+function decide(narrative, raw, rules) {
+  const start = raw.indexOf("{");
+  const end = raw.lastIndexOf("}");
+  if (start < 0 || end < start) throw new Error("The AI reply had no answer in it.");
+  const reply = JSON.parse(raw.slice(start, end + 1));
+  const section = sectionIn(reply.label);
+  const second = sectionIn(reply.second);
+  const sure = Number(reply.sure);
+  if (!section || !(sure >= 0 && sure <= 100)) throw new Error("The AI reply did not follow the format.");
+  const checked = wordsFound(reply.words, narrative);
+  const pair = section !== second && PAYMENT.includes(section) && PAYMENT.includes(second);
+  return { section, second: second === section ? "" : second, sure: Math.round(sure), route: sure >= FILE_AT && checked ? "file" : pair ? "ask" : "person",
+    words: String(reply.words || ""), words_found: checked, wants: String(reply.wants || ""), why: String(reply.why || ""), rule: paragraph(rules, section, reply.paragraph) };
+}
+
+function afterQuestion(answer, creditCard, rules) {
+  const section = creditCard ? "1026.13" : "1005.11";
+  let rule = answer.rule;
+  if (answer.section !== section || !rule) {
+    const same = rule && /(1005\.11\(a\)\(1\)\(i\)|1026\.13\(a\)\(1\))$/.test(rule.cite);
+    rule = paragraph(rules, section, same ? (creditCard ? "1026.13(a)(1)" : "1005.11(a)(1)(i)") : "");
+  }
+  return { ...answer, section, second: "", route: "file", rule };
+}
+
+const ROUTES = { file: "READY TO FILE", ask: "ONE QUESTION", person: "ASK A PERSON" };
+
+function answerDetails(answer) {
+  const rows = [["What the customer wants", answer.wants], ["Words from the complaint", answer.words_found ? `“${answer.words}”` : "Not found in the complaint"],
+    ["How sure", `${answer.sure} out of 100`], ...(answer.second ? [["Next best", sectionName(answer.second)]] : [])];
+  return `<dl class="facts">${rows.map(([name, value]) => `<div><dt>${name}</dt><dd>${escapeHtml(value)}</dd></div>`).join("")}</dl>${answer.route === "ask" ? '<p class="label">Is this a credit card, or a bank account, debit card or payment app?</p><div class="live-actions"><button type="button" class="btn btn-ghost" data-credit="yes">Credit card</button><button type="button" class="btn btn-ghost" data-credit="no">Bank account or app</button></div>' : ""}`;
 }
 
 function renderCase(caseId) {
   const item = state.examples.find((example) => example.id === caseId) || state.examples[0];
+  const answer = state.replies[item.id] || item;
   const reviewed = state.reviewed.has(item.id);
   $("#case-meta").innerHTML = [item.date_received, `Complaint ${item.id}`].map((text) => `<li>${escapeHtml(text)}</li>`).join("");
   $("#case-narrative").textContent = item.narrative;
-  $("#case-answer").textContent = sectionName(item.section);
+  $("#case-answer").textContent = sectionName(answer.section);
   const quote = $("#case-quote");
-  quote.textContent = item.rule ? item.rule.text : "No rule to quote.";
-  quote.className = `case-quote ${item.rule ? "is-pass" : ""}`;
-  $("#case-cite").textContent = item.rule ? item.rule.cite : "";
-  $("#case-facts").innerHTML = item.facts ? factLines(item.facts, item.narrative) : "";
-  $("#case-reason").textContent = item.needs_person ? item.why_person : "";
-  $("#case-checked").textContent = item.checked === item.section ? "Same as the checked label." : `Wrong. The checked label is: ${sectionName(item.checked)}.`;
+  quote.textContent = answer.rule ? answer.rule.text : "No rule to quote.";
+  quote.className = `case-quote ${answer.rule ? "is-pass" : ""}`;
+  $("#case-cite").textContent = answer.rule ? answer.rule.cite : "";
+  $("#case-facts").innerHTML = answerDetails(answer);
+  $("#case-checked").textContent = item.checked === answer.section ? "Same as the checked label." : `Not the checked label, which is: ${sectionName(item.checked)}.`;
   const badge = $("#review-badge");
-  badge.textContent = reviewed ? "APPROVED" : item.needs_person ? "ASK A PERSON" : "SUGGESTED";
-  badge.className = `stamp ${reviewed || !item.needs_person ? "" : "open"}`;
+  badge.textContent = reviewed ? "APPROVED" : ROUTES[answer.route];
+  badge.className = `stamp ${reviewed || answer.route === "file" ? "" : "open"}`;
   $("#review-button").textContent = reviewed ? "Approved" : "Approve";
   $("#review-button").disabled = reviewed;
 }
@@ -112,31 +144,28 @@ function setLiveStatus(message, kind = "") {
   $("#live-status").className = `live-status ${kind ? `is-${kind}` : ""}`;
 }
 
-const getStoredKey = (provider) => sessionStorage.getItem(`regcite-${provider}-key`) || "";
-
-async function callProvider(provider, key, complaint) {
-  const user = `COMPLAINT:\n${complaint.slice(0, 6000)}`;
-  const anthropic = provider === "anthropic";
-  const response = await fetch(anthropic ? "https://api.anthropic.com/v1/messages" : "https://api.openai.com/v1/chat/completions", {
+async function callClaude(key, user) {
+  const response = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
-    headers: anthropic
-      ? { "content-type": "application/json", "x-api-key": key, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" }
-      : { "content-type": "application/json", authorization: `Bearer ${key}` },
-    body: JSON.stringify(anthropic
-      ? { model: "claude-haiku-5-5", max_tokens: 1000, system: state.prompt, messages: [{ role: "user", content: user }] }
-      : { model: "gpt-4o-mini", temperature: 0, response_format: { type: "json_object" }, messages: [{ role: "system", content: state.prompt }, { role: "user", content: user }] }),
+    headers: { "content-type": "application/json", "x-api-key": key, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" },
+    body: JSON.stringify({ model: "claude-haiku-5-5", max_tokens: 4000, system: state.prompt, messages: [{ role: "user", content: user }] }),
   });
-  if (!response.ok) throw new Error(`${anthropic ? "Anthropic" : "OpenAI"} returned error ${response.status}. Check your key and the AI company you picked.`);
+  if (!response.ok) throw new Error(`Anthropic returned error ${response.status}. Check your key.`);
   const payload = await response.json();
-  return (anthropic ? payload.content?.find((part) => part.type === "text")?.text : payload.choices?.[0]?.message?.content) || "";
+  return payload.content?.find((part) => part.type === "text")?.text || "";
 }
 
 function showLive(section, rule, extra) {
   $("#live-output").innerHTML = `<strong>${escapeHtml(sectionName(section))}</strong>${rule ? `<p class="source-text">${escapeHtml(rule.text)}</p><small>${escapeHtml(rule.cite)}</small>` : ""}${extra}`;
 }
 
+function showAnswer(answer) {
+  state.live = answer;
+  showLive(answer.section, answer.rule, answerDetails(answer));
+  setLiveStatus({ file: "Ready to file. A person should still approve it.", ask: "One fact is missing. Answer the question below.", person: "Not sure enough. A person should choose between the two rules below." }[answer.route], answer.route === "file" ? "success" : "");
+}
+
 async function runLive() {
-  const provider = $("#provider").value;
   const key = $("#api-key").value.trim();
   const complaint = $("#live-input").value.trim();
   if (complaint.length < 20) return setLiveStatus("Type a complaint of a sentence or more first.", "error");
@@ -147,16 +176,13 @@ async function runLive() {
       setLiveStatus("Checking in your browser…");
       state.wordModel ||= await getJson("model_six_rules.json");
       const [[section, chance]] = Object.entries(predict(state.wordModel, complaint)).sort((a, b) => b[1] - a[1]);
-      showLive(section, pinpoint(section, NONE), "");
+      showLive(section, section === NONE ? null : ruleFor(section).duty, "");
       return setLiveStatus(`Word model, ${Math.round(chance * 100)}% sure. Nothing left your browser. A person should review this.`, "success");
     }
-    sessionStorage.setItem(`regcite-${provider}-key`, key);
+    sessionStorage.setItem(KEY, key);
     setLiveStatus("The AI is reading the complaint…");
-    const facts = parseFacts(await callProvider(provider, key, complaint));
-    const answer = decide(facts, predict(state.cardModel, complaint).credit_card);
-    showLive(answer.section, pinpoint(answer.section, facts.kind), factLines(facts, complaint));
-    const unsure = answer.guessed && answer.chance < SURE;
-    setLiveStatus(unsure ? "The complaint does not say if this is a credit card or a bank account. Ask before you rely on this." : "Done. A person should review this before acting.", unsure ? "" : "success");
+    state.past ||= indexPast(await getJson("past_cases.json"));
+    showAnswer(decide(complaint, await callClaude(key, userPrompt(complaint, similar(state.past, complaint))), state.rules));
   } catch (error) {
     setLiveStatus(error instanceof SyntaxError ? "The AI reply did not follow the format." : error.message, "error");
   } finally {
@@ -166,20 +192,28 @@ async function runLive() {
 
 async function boot() {
   try {
-    [state.examples, state.rules, state.cardModel] = await Promise.all(["examples.json", "rules.json", "model_card.json"].map(getJson));
-    state.prompt = (await (await fetch(`${DATA_ROOT}facts_prompt.txt`)).text()).trim();
+    [state.examples, state.rules] = await Promise.all(["examples.json", "rules.json"].map(getJson));
+    state.prompt = (await (await fetch(`${DATA_ROOT}desk_prompt.txt`)).text()).trim();
     const select = $("#case-select");
     select.innerHTML = state.examples.map((item, i) => `<option value="${escapeHtml(item.id)}">${String(i + 1).padStart(2, "0")} · ${escapeHtml(item.narrative.slice(0, 70))}…</option>`).join("");
     select.addEventListener("change", () => renderCase(select.value));
     renderCase(state.examples[0].id);
+    $("#case-facts").addEventListener("click", (event) => {
+      if (!event.target.dataset.credit) return;
+      state.replies[select.value] = afterQuestion(state.examples.find((item) => item.id === select.value), event.target.dataset.credit === "yes", state.rules);
+      renderCase(select.value);
+    });
+    $("#live-output").addEventListener("click", (event) => {
+      if (event.target.dataset.credit) showAnswer(afterQuestion(state.live, event.target.dataset.credit === "yes", state.rules));
+    });
     $("#review-button").addEventListener("click", () => { state.reviewed.add(select.value); renderCase(select.value); kitToast("Marked as approved by a person"); });
     $("#run-live").addEventListener("click", runLive);
-    $("#clear-key").addEventListener("click", () => { sessionStorage.removeItem(`regcite-${$("#provider").value}-key`); $("#api-key").value = ""; setLiveStatus("Your key was removed from this tab.", "success"); });
-    $("#provider").addEventListener("change", () => { $("#api-key").value = getStoredKey($("#provider").value); });
+    $("#api-key").value = sessionStorage.getItem(KEY) || "";
+    $("#clear-key").addEventListener("click", () => { sessionStorage.removeItem(KEY); $("#api-key").value = ""; setLiveStatus("Your key was removed from this tab.", "success"); });
   } catch (error) {
     setLiveStatus(`The saved examples could not load: ${error.message}`, "error");
   }
 }
 
 if (typeof document !== "undefined") boot();
-if (typeof module !== "undefined") module.exports = { phrases, predict, decide, parseFacts, wordsFound };
+if (typeof module !== "undefined") module.exports = { phrases, predict, indexPast, similar, userPrompt, decide, afterQuestion };

@@ -4,7 +4,8 @@ The CFPB stopped shipping narratives in the main download in 2026, so this reads
 Hugging Face copy made while they were still included. Needs duckdb. Writes:
   data/dev_cases.json    July to December 2025, used for all tuning
   data/final_cases.json  January 2026 onward, the first final test, now spent (see PLAN.md)
-  data/final2_cases.json January 2026 onward, the second final test, no case or near copy used before
+  data/final2_cases.json January 2026 onward, the second final test, now spent too
+  data/final3_cases.json March 2026 onward, the third final test, no case or near copy used before
   data/train.parquet     January 2023 to June 2025, not committed (large), trains the text model
 """
 
@@ -82,12 +83,12 @@ class CopyIndex:
         return [name for name, count in shared.items() if count >= 0.5 * min(len(runs), self.sizes[name])]
 
 
-def draw_second_final(rows: list[dict], used: list[dict], train_texts, seed: int) -> list[dict]:
-    """750 core and 160 extra cases, none of them used before or a near copy of an earlier or training complaint."""
+def draw_fresh(rows: list[dict], used: list[dict], train_texts, seed: int, core: int = 250) -> list[dict]:
+    """Core cases (three times `core`) and 160 extra ones, none of them used before or a near copy of an earlier or training complaint."""
     used_ids = {case["id"] for case in used}
     rows = sorted((row for row in rows if row["id"] not in used_ids), key=lambda row: row["id"])
     random.Random(seed).shuffle(rows)
-    want = {key: round(250 * share) for key, share in CORE.items()} | {f"extra:{key}": 40 for key in EXTRA}
+    want = {key: round(core * share) for key, share in CORE.items()} | {f"extra:{key}": 40 for key in EXTRA}
     pool, taken, index = [], Counter(), CopyIndex()
     for row in rows:
         key = row["stratum"] if row["stratum"] in CORE and taken[row["stratum"]] < 3 * want[row["stratum"]] else f"extra:{row['category_extra']}"
@@ -135,8 +136,8 @@ def main() -> None:
     train = OUT / "train.parquet"
     recent = OUT / "recent.parquet"
     fields = """complaint_id id, strftime(date_received,'%Y-%m-%d') date_received, product, coalesce(issue,'') issue,
-        coalesce(sub_issue,'') sub_issue, company, consumer_complaint_narrative narrative"""
-    keep = "length(consumer_complaint_narrative) >= 80 and product not ilike 'credit reporting%'"
+        coalesce(sub_issue,'') sub_issue, company, consumer_complaint_narrative::varchar narrative"""
+    keep = "length(consumer_complaint_narrative::varchar) >= 80 and product not ilike 'credit reporting%'"
     for path, low, high in ((train, "2023-01-01", "2025-07-01"), (recent, "2025-07-01", "2027-01-01")):
         if not path.exists():
             db.execute(f"copy (select {fields} from read_parquet(?) where {keep} and date_received >= '{low}' and date_received < '{high}') to '{path}' (format parquet, compression zstd)", [FILES])
@@ -151,8 +152,10 @@ def main() -> None:
     final = draw([row for row in rows if row["date_received"] >= "2026-01-01"], 150, 50, seen, seed=2026)
     used = dev + final + json.loads((ROOT / "site/data/eval_cases.json").read_text())
     train_texts = (text for (text,) in db.execute(f"select narrative from '{train}'").fetchall())
-    final2 = draw_second_final([row for row in rows if row["date_received"] >= "2026-01-01"], used, train_texts, seed=2027)
-    for name, cases in (("dev", dev), ("final", final), ("final2", final2)):
+    final2 = draw_fresh([row for row in rows if row["date_received"] >= "2026-01-01"], used, train_texts, seed=2027)
+    train_texts = (text for (text,) in db.execute(f"select narrative from '{train}'").fetchall())
+    final3 = draw_fresh([row for row in rows if row["date_received"] >= "2026-03-01"], used + final2, train_texts, seed=2028, core=200)
+    for name, cases in (("dev", dev), ("final", final), ("final2", final2), ("final3", final3)):
         (OUT / f"{name}_cases.json").write_text(json.dumps(cases, indent=1, ensure_ascii=False) + "\n")
         print(name, len(cases), min(c["date_received"] for c in cases), max(c["date_received"] for c in cases))
 

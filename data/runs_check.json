@@ -1,0 +1,1507 @@
+{
+ "model": "claude-haiku-5-5",
+ "version_3": {
+  "19032244": {
+   "raw": "{\"wants\": \"Remove the disputed fraudulent card charges under Zero Liability Protection\", \"words\": \"I am requesting that you fulfill the Zero Liability Protection in my card agreement.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says $590 in card charges were fraudulent and asks the issuer to honor zero liability; the issuer keeps re-running the dispute.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0043684,
+   "ms": 4734
+  },
+  "20007379": {
+   "raw": "{\"wants\": \"Credit the full $4,100 escrow balance and provide documentation explaining the discrepancy\", \"words\": \"The new servicer has not credited the full amount and has not provided documentation explaining the discrepancy.\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Mortgage servicer allegedly failed to credit the full escrow balance transferred at servicing transfer; an escrow servicing error.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(4)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0037002,
+   "ms": 4603
+  },
+  "18527856": {
+   "raw": "{\"wants\": \"Recover missing $3,400 from ATM deposit; bank's $80 credit and investigation disputed\", \"words\": \"The ATM took all the money, went crazy and returned some of the bills inserted and then it went out of service.\", \"moved_by\": \"cash_machine\", \"account\": \"deposit\", \"why\": \"ATM deposit of $5,000 counted wrongly; bank credited only $80 of $100 bills; customer disputes the investigation.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(v)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0041492000000000005,
+   "ms": 4511
+  },
+  "20182578": {
+   "raw": "{\"wants\": \"Remove the $3900 collection debt from my credit report; I am not responsible.\", \"words\": \"the person I had been living with in those apartments renewed the lease in my name without my consent\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Collection on a $3900 apartment debt the customer says was created by a lease renewed in their name without consent. Disputed debt in collection.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 65}",
+   "cost_usd": 0.0038033,
+   "ms": 5363
+  },
+  "18967000": {
+   "raw": "{\"wants\": \"Correct mortgage delinquency reporting to reflect approved forbearance and loss-mitigation status\", \"words\": \"Citizens Bank is reporting my mortgage account as more than 180 days delinquent despite the loan being subject to approved forbearance\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Bank reports mortgage as 180+ days late despite approved forbearance; customer wants late status corrected with bureaus.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(3)\", \"second\": \"1024.35\", \"sure\": 70}",
+   "cost_usd": 0.0033206,
+   "ms": 4185
+  },
+  "21948088": {
+   "raw": "{\"wants\": \"Reverse the unauthorized $2,500 PayPal transfer, reopen the investigation, and remove any negative balance or collection\", \"words\": \"This transaction was not authorized by me in any way.\", \"moved_by\": \"electronic\", \"account\": \"app_balance\", \"why\": \"Customer says a $2,500 PayPal payment was unauthorized after a phone number was added to the account, and PayPal denied the claim and appeal.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0031977000000000004,
+   "ms": 2984
+  },
+  "21612237": {
+   "raw": "{\"wants\": \"Reopen the Capital One account it closed before the card arrived, with a real explanation.\", \"words\": \"Capital One unilaterally CLOSED the account before I ever received the card.\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Lender closed a newly approved credit card account, citing usage the customer says never happened; customer wants it restored.\", \"label\": \"1002.9\", \"paragraph\": \"1002.9(a)(1)(iii)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0031559,
+   "ms": 4861
+  },
+  "18914482": {
+   "raw": "{\"wants\": \"Receive pending funds from XXXX account stuck in standard transfer for weeks\", \"words\": \"I am unable to receive my funds from my XXXX account. They are pending in standard transfer from weeks ago\", \"moved_by\": \"electronic\", \"account\": \"not_stated\", \"why\": \"Customer says a standard electronic transfer to them has been pending for weeks and not delivered, a missing or never-delivered transfer.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(ii)\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.0028365,
+   "ms": 4080
+  },
+  "19340100": {
+   "raw": "{\"wants\": \"Resolve unauthorized $600 transfer dispute and receive provisional credit\", \"words\": \"I did not authorize this transaction, did not initiate it\", \"moved_by\": \"electronic\", \"account\": \"not_stated\", \"why\": \"Customer disputes an unauthorized $600 electronic transfer, unresolved with no provisional credit; Regulation E error resolution.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 92}",
+   "cost_usd": 0.0031200000000000004,
+   "ms": 4180
+  },
+  "19537492": {
+   "raw": "{\"wants\": \"Verify the reported late payment dates and remove any late payments Chase cannot substantiate\", \"words\": \"Verification of the accuracy of the reported delinquency dates\", \"moved_by\": \"none\", \"account\": \"other_loan\", \"why\": \"Customer disputes the accuracy of auto loan late payments reported to credit bureaus and asks for verification or removal. Auto loan servicing alone is none, but the credit report dispute is the main problem.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(3)\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.0030718,
+   "ms": 4984
+  },
+  "19099683": {
+   "raw": "{\"wants\": \"Remove collection account from credit report for lack of verification\", \"words\": \"I dispute that this debt is legally owed.\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Debt buyer collecting and credit-reporting a debt the consumer disputes as unverified and not legally owed, so the validation duties apply.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0030347000000000004,
+   "ms": 4670
+  },
+  "18570149": {
+   "raw": "{\"wants\": \"Immediate refund of $250, a hardship review, and written clarification on future setoffs.\", \"words\": \"VyStar withdrew the same {$250.00} again from my checking account without my consent and without any prior notification\", \"moved_by\": \"electronic\", \"account\": \"deposit\", \"why\": \"Second $250 checking withdrawal taken without consent after a prior refund; unauthorized debit from a deposit account, and the customer wants the money back.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 55}",
+   "cost_usd": 0.003463,
+   "ms": 5592
+  },
+  "18591572": {
+   "raw": "{\"wants\": \"Debit card that works at ATMs again, and the company penalized\", \"words\": \"It says unable to complete transactions at this time.\", \"moved_by\": \"none\", \"account\": \"deposit\", \"why\": \"Debit card fails at ATMs after a card switch; no unauthorized or wrong transfer is described, so no error to dispute.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1005.11\", \"sure\": 80}",
+   "cost_usd": 0.0032641,
+   "ms": 4408
+  },
+  "21175094": {
+   "raw": "{\"wants\": \"Reimbursement of fraudulent charges that emptied the checking account after the robbery\", \"words\": \"the fraudulent charges were not reimbursed to me\", \"moved_by\": \"electronic\", \"account\": \"deposit\", \"why\": \"Robbery victim says card and PIN were taken at knifepoint; checking debits after that were fraudulent and Wells Fargo denied reimbursement.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0033565999999999995,
+   "ms": 3947
+  },
+  "20793489": {
+   "raw": "{\"wants\": \"Remove PMI, refund premiums paid since 2025, and drop the second $150 valuation fee.\", \"words\": \"the continued, unjust collection of PMI premiums that should have legally terminated in 2025\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Servicer refused to terminate PMI and keeps collecting premiums; the valuation dispute and repeat fee follow from that servicing issue.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(4)\", \"second\": \"1024.35(b)(5)\", \"sure\": 65}",
+   "cost_usd": 0.004105899999999999,
+   "ms": 6244
+  },
+  "22758351": {
+   "raw": "{\"wants\": \"Verification of the debt, an itemized breakdown, and deletion from credit reports if it cannot be verified\", \"words\": \"I do not believe this debt has been properly verified\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Debt collector FCO is pursuing and reporting a $10,000 collection the customer disputes as unverified, with validation requests unanswered.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0033964999999999998,
+   "ms": 5157
+  },
+  "21511517": {
+   "raw": "{\"wants\": \"Review of order execution logs and compensation for trading loss\", \"words\": \"the order was unexpectedly executed only moments before market close\", \"moved_by\": \"crypto\", \"account\": \"other\", \"why\": \"Crypto trade execution timing dispute on a crypto platform; not an unauthorized or erroneous electronic transfer under any listed section.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0032835,
+   "ms": 4516
+  },
+  "20775603": {
+   "raw": "{\"wants\": \"Correction and refund of remaining unresolved fraud claims, consistent with prior refunds\", \"words\": \"Bank of America has mishandled a large number of my fraud claims, many of which have been left unresolved far beyond the required investigation timeframe.\", \"moved_by\": \"card\", \"account\": \"deposit\", \"why\": \"Customer disputes unauthorized debit card merchant transactions; the bank has left many claims unresolved past the investigation window and refunded similar ones.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0035573,
+   "ms": 4697
+  },
+  "18528232": {
+   "raw": "{\"wants\": \"Full reinvestigation, removal of liability for unauthorized card charges, and written confirmation account is secured\", \"words\": \"further unauthorized transactions occurred on my account, continuing the fraud sequence already documented\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says new card charges were unauthorized and seeks reinvestigation and liability removal. The credit card billing error procedure fits the charges; security and log requests are secondary.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0034810999999999996,
+   "ms": 4746
+  },
+  "18647552": {
+   "raw": "{\"wants\": \"Reverse the hotel charge for the downgraded room.\", \"words\": \"failure to deliver the contracted travel service as described\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Prepaid Amex Travel hotel charge; room category downgraded, services not delivered as booked; Amex closed claim as over 60 days.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(3)\", \"second\": \"1026.13(a)\", \"sure\": 85}",
+   "cost_usd": 0.0034028,
+   "ms": 4483
+  },
+  "20020767": {
+   "raw": "{\"wants\": \"Have the $2000 payment credited, marked paid, and incorrect credit reporting removed.\", \"words\": \"I want help proving I paid and I want them to mark it paid on their books.\", \"moved_by\": \"electronic\", \"account\": \"credit_card\", \"why\": \"Electronic payment pulled from checking was never credited to the Capital One card; issuer says it never received it.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(4)\", \"second\": \"1005.11\", \"sure\": 80}",
+   "cost_usd": 0.0035773,
+   "ms": 5734
+  },
+  "20786749": {
+   "raw": "{\"wants\": \"Reverse the $3,900 disputed credit card charge that the customer says was not made by them or an authorized user.\", \"words\": \"Neither I nor the authorized user made this purchase, and no merchandise was received.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says neither they nor an authorized user made the $3900 credit card charge; the issuer found it authorized.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"1026.13\", \"sure\": 85}",
+   "cost_usd": 0.0034789,
+   "ms": 4015
+  },
+  "21606101": {
+   "raw": "{\"wants\": \"Remove fraudulent Capital One account from credit report and delete associated negative information\", \"words\": \"I never applied for or authorized the opening of this account.\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Identity-theft credit card the customer never opened; main request is removal from the credit report, which points to Regulation V.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(1)\", \"second\": \"1026.13\", \"sure\": 80}",
+   "cost_usd": 0.0031771,
+   "ms": 4156
+  },
+  "21452100": {
+   "raw": "{\"wants\": \"Remove the extra escrow payment and refund overcharged escrow amounts\", \"words\": \"Round point mortgage wrongfully force opened an escrow account and stated I had not paid my property taxes.\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Mortgage servicer wrongly opened escrow on a false unpaid-tax claim, raised payments, and refuses to remove the escrow charge.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(4)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0034871000000000004,
+   "ms": 4626
+  },
+  "20405429": {
+   "raw": "{\"wants\": \"Remove fraudulent Navy Federal account from identity, internal records and reporting systems\", \"words\": \"I dispute this account entirely and maintain that it was opened fraudulently using my personal information.\", \"moved_by\": \"none\", \"account\": \"deposit\", \"why\": \"Identity-theft checking account opened in customer's name; no disputed transfer, charge, lender credit report entry or collector.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1022.43\", \"sure\": 80}",
+   "cost_usd": 0.0032078000000000002,
+   "ms": 4420
+  },
+  "23072730": {
+   "raw": "{\"wants\": \"Process the FHA loan modification and retention review instead of forcing a short sale\", \"words\": \"Truist verbally informed me that they processed my results and are now forcing a short sale option.\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Servicer allegedly stalled FHA loss mitigation review and pushed a short sale after promising a modification; a loss mitigation handling dispute under 1024.35.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(7)\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.0035357999999999995,
+   "ms": 5219
+  },
+  "18434604": {
+   "raw": "{\"wants\": \"Remove fraudulent charges and finance charges, and credit back payments made on them.\", \"words\": \"Fraudulent charges from XXXX were found on our XX/XX/year> Target XXXX credit card\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Unauthorized charges on a Target credit card; the issuer has not resolved the fraud claim and kept adding finance charges.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0030353999999999997,
+   "ms": 4168
+  },
+  "21899524": {
+   "raw": "{\"wants\": \"Replacement or refund for defective chair financed through Synchrony, and reopened billing dispute\", \"words\": \"Despite my repeated requests, XXXX XXXX denied both a replacement ( new chair ) and a refund after multiple failed repairs.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer disputes financed charges for defective chair under warranty; Synchrony denied disputes despite evidence. Goods not as agreed.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(3)\", \"second\": \"none\", \"sure\": 75}",
+   "cost_usd": 0.0047488,
+   "ms": 6108
+  },
+  "21284806": {
+   "raw": "{\"wants\": \"Release remaining funds from deceased father's Netspend account\", \"words\": \"Netspend will not release the remainder of his account funds to me.\", \"moved_by\": \"none\", \"account\": \"prepaid\", \"why\": \"Heir seeks release of deceased father's prepaid balance; company withholds funds. Money held after account matter, not a disputed transfer.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0029853,
+   "ms": 3533
+  },
+  "18651322": {
+   "raw": "{\"wants\": \"Recover the missing certified check deposit amount and get the bank to resolve it\", \"words\": \"On Thursday last, I deposited a certified check for XXXX.\", \"moved_by\": \"paper_check\", \"account\": \"not_stated\", \"why\": \"Money went missing after a certified check deposit. Paper check handling is outside Regulation E electronic transfer errors, and no other covered dispute is described.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0028065,
+   "ms": 3033
+  },
+  "19243408": {
+   "raw": "{\"wants\": \"Reverse the fraudulent $400 charge and stop Goldman Sachs from re-charging it\", \"words\": \"On XX/XX/XXXX a {$400.00} charge for XXXX was made on my card.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says a $400 Apple Card charge was unauthorized. The issuer credited it, then reversed the credit and charged again.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 92}",
+   "cost_usd": 0.0034021,
+   "ms": 5634
+  },
+  "20116497": {
+   "raw": "{\"wants\": \"Refund of roughly $700 in unauthorized checking account charges, plus investigation of denied disputes\", \"words\": \"there was another {$500.00} charge from XXXX that went through, again that I did not charge nor approve\", \"moved_by\": \"card\", \"account\": \"deposit\", \"why\": \"Customer says checking account charges were unauthorized; Novo denied both disputes without explaining why.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0032293,
+   "ms": 4758
+  },
+  "21086462": {
+   "raw": "{\"wants\": \"Reopen the denied dispute, review it as a scam, and reimburse the funds lost\", \"words\": \"my claim was denied solely on the basis that the transactions were authorized\", \"moved_by\": \"electronic\", \"account\": \"not_stated\", \"why\": \"Customer says payments to a credit repair scammer were authorized under false pretenses and disputes the denial. Account type is unstated; electronic payments favor 1005.11.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1) other\", \"second\": \"1026.13\", \"sure\": 50}",
+   "cost_usd": 0.0033694,
+   "ms": 7081
+  },
+  "19037177": {
+   "raw": "{\"wants\": \"Full $320 refund of the unauthorized charge, and PayPal held accountable.\", \"words\": \"My business debit card that is attached to my PayPal account was charged {$320.00} on today without my authorization.\", \"moved_by\": \"card\", \"account\": \"deposit\", \"why\": \"Customer denies authorizing a $320 debit card charge on a checking account and wants it refunded. Business account may be outside Reg E.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.0036923,
+   "ms": 4039
+  },
+  "18993307": {
+   "raw": "{\"wants\": \"Reverse the $7,200 unauthorized card charge and reopen the denied fraud dispute.\", \"words\": \"Synchrony Bank denied my dispute due to social engineering scam thinking I authorized or benefited from transaction\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer disputes an unknown $7,200 card charge as unauthorized; issuer denied the claim, saying the customer authorized it through a scam.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"1005.11\", \"sure\": 80}",
+   "cost_usd": 0.0032051,
+   "ms": 5802
+  },
+  "20200784": {
+   "raw": "{\"wants\": \"Stop the collector's pursuit of the disputed carrier debt and cancel the scheduled payment authorization\", \"words\": \"I called to dispute the debt and revoke authorization for a scheduled payment.\", \"moved_by\": \"none\", \"account\": \"other\", \"why\": \"Collector is pursuing a carrier debt the customer disputes as a misunderstanding; the dispute and collection conduct fall under debt-dispute rules. No money has moved yet.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0030892,
+   "ms": 3643
+  },
+  "19892709": {
+   "raw": "{\"wants\": \"Correct the late payment reported to credit bureaus from forbearance processing error\", \"words\": \"require them to correct the late payment reporting to all three credit bureaus\", \"moved_by\": \"none\", \"account\": \"other_loan\", \"why\": \"Servicer allegedly failed to process forbearance, leaving the account in repayment; a late payment was then reported to bureaus. Furnisher accuracy issue.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(3)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0031582999999999997,
+   "ms": 3963
+  },
+  "20526828": {
+   "raw": "{\"wants\": \"Confirmation that no accounts were opened, removal of unauthorized inquiries, and assurance that data is protected\", \"words\": \"fraudulent attempts XXXX open financial accounts using my personal information\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Identity theft with applications submitted in customer's name; no disputed transfer, charge, tradeline or collector identified. Applications and inquiries fall under none.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1022.43\", \"sure\": 72}",
+   "cost_usd": 0.0031218,
+   "ms": 4592
+  },
+  "20133910": {
+   "raw": "{\"wants\": \"Stop the duplicate third mortgage charge and get the extra payment refunded\", \"words\": \"The company stated that the system would only try to charge twice but it charged a third time after she manually sent the payment.\", \"moved_by\": \"electronic\", \"account\": \"mortgage\", \"why\": \"Servicer's autopay debited the bank account a third time after a manual payment was accepted, a duplicate electronic debit. Servicer-side payment error is the alternative.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(ii)\", \"second\": \"1024.35\", \"sure\": 55}",
+   "cost_usd": 0.0031339,
+   "ms": 5336
+  },
+  "20044575": {
+   "raw": "{\"wants\": \"Verification of the debt and chain of ownership; stop collection and credit reporting if not provided.\", \"words\": \"they have not provided adequate documentation proving they legally own the debt or have the right to collect it\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Debt collector pursuing an $8,000 charged-off card debt the customer disputes; demands validation, ownership proof, and removal of credit reporting.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2) other\", \"second\": \"none\", \"sure\": 88}",
+   "cost_usd": 0.0031755,
+   "ms": 4789
+  },
+  "18960126": {
+   "raw": "{\"wants\": \"Refund the unauthorized card charges that Wells Fargo denied as fraud\", \"words\": \"I had never given prior authorization to anyone else to use my card.\", \"moved_by\": \"card\", \"account\": \"deposit\", \"why\": \"Customer says many same-amount card charges across several states were unauthorized; Wells Fargo denied the fraud claim.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"1026.13\", \"sure\": 80}",
+   "cost_usd": 0.0036056,
+   "ms": 4678
+  },
+  "18550369": {
+   "raw": "{\"wants\": \"Remove the disputed Apple charge from my Macy's credit card account.\", \"words\": \"told them that I never authorized a charge\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says an online Apple purchase on her Macy's credit card was never authorized, reported it, and the issuer found it legitimate.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0034141,
+   "ms": 4445
+  },
+  "20093635": {
+   "raw": "{\"wants\": \"Have the student loan discharged as identity theft and stop payment demands\", \"words\": \"The loan for ed financial was fraudulently created because of identity theft this is not my loan\", \"moved_by\": \"none\", \"account\": \"other_loan\", \"why\": \"Student loan the customer says identity thieves opened; the collector keeps sending payment demands and requires a police report.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 55}",
+   "cost_usd": 0.0032266,
+   "ms": 6238
+  },
+  "21393797": {
+   "raw": "{\"wants\": \"Investigate and close unauthorized USAA account opened under my SSN; written confirmation.\", \"words\": \"USAA has an account under my Social Security number.\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Suspected identity theft; account opened in customer's name, with no charge, credit report entry or collector disputed.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1022.43\", \"sure\": 80}",
+   "cost_usd": 0.0029488,
+   "ms": 5023
+  },
+  "19797186": {
+   "raw": "{\"wants\": \"Detailed billing and payment ledger, and correction of escrow and fee charges\", \"words\": \"Select Portfolio Servicing just added XXXX to a current modification principal balance that should have been coded as XXXX in Escrow\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Servicer allegedly booked escrow advances and fees into principal instead of escrow; customer wants a ledger and correction.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(4)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0031024,
+   "ms": 5242
+  },
+  "22594252": {
+   "raw": "{\"wants\": \"Remove the false 'Closed For Cause' bank report and restore banking access\", \"words\": \"reported me to XXXX XXXX XXXX as \\\" Closed For Cause '' implying fraud\", \"moved_by\": \"none\", \"account\": \"deposit\", \"why\": \"Main problem is the bank's Closed For Cause deposit-account report and closure; no disputed electronic transfer, and deposit closures are outside these procedures.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1022.43\", \"sure\": 40}",
+   "cost_usd": 0.0052213,
+   "ms": 8086
+  },
+  "21942370": {
+   "raw": "{\"wants\": \"Refund of the fraudulent $490 charge and an explanation of the closed case\", \"words\": \"They said theyd refund me, but several months later and they still havent.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Unauthorized $490 credit card charge after account takeover; issuer promised refund, never paid, and closed the case without explanation.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"1005.11\", \"sure\": 72}",
+   "cost_usd": 0.0036428,
+   "ms": 5411
+  },
+  "18571473": {
+   "raw": "{\"wants\": \"Full debt validation documents and removal of the unverifiable account from credit reports\", \"words\": \"I have no verified relationship with your company or any other original creditor you listed\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Debt-buyer dispute demanding validation under FDCPA 1692g(b); credit reporting objection is secondary.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 90}",
+   "cost_usd": 0.0036035999999999993,
+   "ms": 4792
+  },
+  "21303159": {
+   "raw": "{\"wants\": \"Explanation and urgent review of unauthorized charges processed and then reversed\", \"words\": \"I initiated a dispute with Klarna for all unauthorized charges.\", \"moved_by\": \"card\", \"account\": \"other\", \"why\": \"Customer reports unauthorized Klarna charges, a reversal of the disputed charges, and asks why payments processed without verification.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"1005.11\", \"sure\": 55}",
+   "cost_usd": 0.0034666,
+   "ms": 6143
+  },
+  "21637594": {
+   "raw": "{\"wants\": \"Correct the discharged Capital One account to show the bankruptcy and the proper balance, or remove it\", \"words\": \"the account continues to be reported by both the original creditor and a collection agency\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Discharged Capital One account still reported by creditor and collector with inaccurate balance and no bankruptcy notation; main issue is furnisher reporting accuracy.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(2)\", \"second\": \"1006.38\", \"sure\": 60}",
+   "cost_usd": 0.0032079,
+   "ms": 5463
+  },
+  "19581646": {
+   "raw": "{\"wants\": \"Learn why they are listed in ChexSystems and have the listing removed\", \"words\": \"I dont know how I got in chexsystem because I been XXXX for 10 years and should not be in chexsystem\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Dispute concerns a ChexSystems consumer report listing. No furnishing bank, disputed transfer, card, or collector is named.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1022.43\", \"sure\": 70}",
+   "cost_usd": 0.0027421000000000004,
+   "ms": 3623
+  },
+  "19140066": {
+   "raw": "{\"wants\": \"Validation of the alleged debt and verification of the credit reporting dates\", \"words\": \"formally demand validation of the alleged debt being reported by SIMPLIFIED REVENUE RECOVERY\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Debt collector is pursuing and credit-reporting an alleged debt the customer demands be validated; customer also disputes reporting dates.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 90}",
+   "cost_usd": 0.0031354,
+   "ms": 4063
+  },
+  "20579662": {
+   "raw": "{\"wants\": \"Investigation of LVNV/Resurgent claims and documentation proving the debt is valid\", \"words\": \"LVNV is a debt buying agency That comes during the last minute of bankruptcy to file unsubstantiated bills and claims.\", \"moved_by\": \"none\", \"account\": \"other\", \"why\": \"Debt buyer LVNV/Resurgent pursues claims the customer calls unsubstantiated and asks for review and documentation, which is a debt dispute.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"none\", \"sure\": 72}",
+   "cost_usd": 0.0031609,
+   "ms": 5120
+  },
+  "22572790": {
+   "raw": "{\"wants\": \"Delete the unauthorized Citibank hard inquiry from the credit file\", \"words\": \"This application was processed entirely without my consent.\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Unauthorized hard inquiry from a declined store card application; inquiries and applications alone fall outside these dispute procedures.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1022.43\", \"sure\": 70}",
+   "cost_usd": 0.0031069,
+   "ms": 4226
+  },
+  "18765874": {
+   "raw": "{\"wants\": \"Validate the claimed $7,900 debt or stop collection, remove credit reporting, and confirm the account is closed.\", \"words\": \"The collector continues to attempt collection without providing competent evidence that the debt is valid or that they have standing to enforce it.\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"A debt collector is pursuing a debt the consumer disputes and demands validation for, including credit reporting of it.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"none\", \"sure\": 92}",
+   "cost_usd": 0.0033096,
+   "ms": 3951
+  },
+  "19217126": {
+   "raw": "{\"wants\": \"Correct Nelnet's credit reporting to show forbearance and remove delinquency aging during forbearance months.\", \"words\": \"Nelnet furnished data to XXXX showing escalating delinquency during the protected period\", \"moved_by\": \"none\", \"account\": \"other_loan\", \"why\": \"Servicer Nelnet allegedly furnished delinquency to credit bureaus during forbearance; customer wants reporting corrected and aging removed.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(3)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0032903999999999997,
+   "ms": 3920
+  },
+  "21835396": {
+   "raw": "{\"wants\": \"Reassessment and reversal of the $200 charge, plus explanation for inconsistent dispute outcome.\", \"words\": \"I believe XXXX failed to conduct a reasonable and consistent investigation under the Fair Credit Billing Act.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer disputes recurring subscription charges on a credit card after failed cancellation attempts. The issuer closed the latest dispute for the merchant despite evidence and prior wins. Fits a billing-error dispute.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.0035934,
+   "ms": 5516
+  },
+  "21701520": {
+   "raw": "{\"wants\": \"Reverse the remaining $21 charge and correct the misapplied merchant credit\", \"words\": \"Capital One inadvertently applied this credit to my XXXX charge\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Merchant credit posted to the wrong charge; the remaining $21 charge stays open and disputes keep failing. Credit not correctly applied.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(4)\", \"second\": \"1026.13\", \"sure\": 80}",
+   "cost_usd": 0.0036406,
+   "ms": 4717
+  },
+  "19361042": {
+   "raw": "{\"wants\": \"Proof of check negotiation, disbursement records, and correction of account accounting discrepancy\", \"words\": \"The creditor account continues to reflect a balance with no accounting for these funds.\", \"moved_by\": \"paper_check\", \"account\": \"mortgage\", \"why\": \"Refinance payoff check was issued but not credited to the old loan; servicer ignored the QWR and gave no accounting.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(2)\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.0034424,
+   "ms": 6249
+  },
+  "19150711": {
+   "raw": "{\"wants\": \"Release of all funds owed or a lawful alternative disbursement method\", \"words\": \"suspended my account without providing a specific reason\", \"moved_by\": \"electronic\", \"account\": \"app_balance\", \"why\": \"App account was suspended and the balance is held under a denylist restriction. No transfer was wrong or unauthorized, so this is a held-funds problem.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1005.11\", \"sure\": 70}",
+   "cost_usd": 0.0030618,
+   "ms": 5236
+  },
+  "19048444": {
+   "raw": "{\"wants\": \"Reopen fraud investigation, stop collection, remove credit reporting, refund collected funds.\", \"words\": \"I am formally demanding that AAFES reopen and conduct a full fraud investigation into the Military Star and accounts being attributed to me.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says AAFES Military Star accounts were opened fraudulently; AAFES refused to reopen its fraud investigation and is collecting and reporting them.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"1006.38\", \"sure\": 55}",
+   "cost_usd": 0.0042681,
+   "ms": 10466
+  },
+  "18920347": {
+   "raw": "{\"wants\": \"Terminate PMI automatically at 78% LTV, refund later premiums, and confirm the correction in writing\", \"words\": \"my mortgage servicers failure to automatically terminate private mortgage insurance ( PMI )\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Servicer refuses to cancel PMI at 78% LTV, citing the recast and accelerated payments. This is a mortgage servicing error about insurance.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(4)\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.0035541999999999995,
+   "ms": 7095
+  },
+  "20546057": {
+   "raw": "{\"wants\": \"Remove the unauthorized SYNCB/LOWES hard inquiry from the credit report\", \"words\": \"However, I did not apply for anything.\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Customer disputes a hard inquiry from SYNCB/LOWES and went to TransUnion, which is a dispute about an inquiry, not a debt, card charge or furnisher error. Inquiries are outside the listed sections.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1022.43\", \"sure\": 70}",
+   "cost_usd": 0.0028554,
+   "ms": 3922
+  },
+  "20770597": {
+   "raw": "{\"wants\": \"Have the bank process and decide my credit card application\", \"words\": \"even after i sent the proof the act like they dont care about my application\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Applicant sent requested proof and the bank still gave no decision on the card application, which is an application left unanswered.\", \"label\": \"1002.9\", \"paragraph\": \"1002.9(a)(1)(i)\", \"second\": \"none\", \"sure\": 65}",
+   "cost_usd": 0.0029535,
+   "ms": 4220
+  },
+  "18933813": {
+   "raw": "{\"wants\": \"Stop reporting inaccurate $9,700 balance; correct it to $0 and update account status\", \"words\": \"USAA continues to report this account as a charge-off with a {$9700.00} balance to all three credit bureaus\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Original creditor furnishes a charge-off balance it says it no longer owns after selling the debt; the dispute is about inaccurate credit reporting, not a billing error.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(2)\", \"second\": \"1006.38\", \"sure\": 80}",
+   "cost_usd": 0.0035760999999999996,
+   "ms": 4819
+  },
+  "21545390": {
+   "raw": "{\"wants\": \"Amex to reverse the fraudulent hotel charge and review her evidence and recording\", \"words\": \"He charged my credit card anyway.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says a fraudster charged her Amex card for an unauthorized hotel stay she had refused; Amex denied the dispute.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0034462,
+   "ms": 5285
+  },
+  "19243043": {
+   "raw": "{\"wants\": \"Servicer to drop the unpaid property tax claim, stop foreclosure threats, and formally respond.\", \"words\": \"The letter basically stated that we have not paid our property tax last year.\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Reverse mortgage servicer claims unpaid property taxes; customer says tax was paid, provided proof, and is threatened with foreclosure.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(4)\", \"second\": \"none\", \"sure\": 65}",
+   "cost_usd": 0.0034817999999999997,
+   "ms": 6018
+  },
+  "21445969": {
+   "raw": "{\"wants\": \"Recover $95,000 unauthorized check withdrawal; address branch conduct and account closure\", \"words\": \"an unauthorized transaction of {$95000.00} on my PNC business checking account\", \"moved_by\": \"paper_check\", \"account\": \"other\", \"why\": \"Large unauthorized charge via check on a business checking account; paper checks fall outside 1005.11; other complaints are branch conduct and closure, not covered.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1005.11\", \"sure\": 80}",
+   "cost_usd": 0.0031146000000000004,
+   "ms": 4604
+  },
+  "19797267": {
+   "raw": "{\"wants\": \"Have the 14 unauthorized debit card charges totaling $150 reversed and funds protected.\", \"words\": \"They say transaction were made with my debit card but I disagree since they are all fraudulent.\", \"moved_by\": \"card\", \"account\": \"deposit\", \"why\": \"Customer says 14 debit card charges to an unknown merchant were fraudulent and disputes them; the bank says the card made them.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0038656000000000003,
+   "ms": 5570
+  },
+  "19112923": {
+   "raw": "{\"wants\": \"Refund of the aligner purchase and release from the Synchrony loan obligation\", \"words\": \"Because the product was recalled for safety reasons and could not be used as intended\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer disputes owing for a recalled aligner product that was never usable and Synchrony denied the appeal; a goods-not-as-agreed billing dispute. Account type is unclear, since the complaint says loan.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(3)\", \"second\": \"none\", \"sure\": 40}",
+   "cost_usd": 0.0037457000000000002,
+   "ms": 9382
+  },
+  "21174625": {
+   "raw": "{\"wants\": \"Reverse the fraudulent hotel charge, fees and interest, reopen the investigation, and provide denial documentation.\", \"words\": \"I did not authorize a completed charge or any cash-equivalent transaction.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Scam caller impersonating a hotel induced authorization of a completed card charge; Chase denied the fraud claim.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"1005.11\", \"sure\": 75}",
+   "cost_usd": 0.0033901999999999995,
+   "ms": 5524
+  },
+  "21313542": {
+   "raw": "{\"wants\": \"Correct payment application to principal and recalculate interest\", \"words\": \"That second payment was applied to interest only. No principal.\", \"moved_by\": \"electronic\", \"account\": \"not_stated\", \"why\": \"Customer says payments were applied to interest, not principal, and interest was miscalculated; loan type not stated, so mortgage rule unconfirmed.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1024.35\", \"sure\": 35}",
+   "cost_usd": 0.0032240999999999997,
+   "ms": 6319
+  },
+  "19882690": {
+   "raw": "{\"wants\": \"Know where to send the payment and have it applied correctly after the loan transfer\", \"words\": \"Ultimately I just want to get payment made to correct place and properly applied.\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Mortgage was sold and servicing transferred; new servicer's portal shows a payment due, but the customer cannot learn where to pay or how it will be applied.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(8)\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.0030454999999999996,
+   "ms": 5111
+  },
+  "21229685": {
+   "raw": "{\"wants\": \"Accounting of $1200 shortage payments and a corrected escrow analysis\", \"words\": \"contain no accounting of how this {$1200.00} was applied toward the prior XXXX shortage\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Mortgage servicer allegedly misapplied $1200 in escrow shortage payments and issued an escrow analysis with false tax figures, which 1024.35 covers.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(2)\", \"second\": \"none\", \"sure\": 88}",
+   "cost_usd": 0.0042971,
+   "ms": 6542
+  },
+  "21929393": {
+   "raw": "{\"wants\": \"Customer wants the unrecognized student loan debt removed and its negative credit reporting corrected.\", \"words\": \"I have never applied or received student loan monies from any school.\", \"moved_by\": \"none\", \"account\": \"other_loan\", \"why\": \"Identity-theft student loan pursued by collection agency Central Research Inc, a debt collector, so the collector dispute rule applies.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 70}",
+   "cost_usd": 0.0031796000000000003,
+   "ms": 4709
+  },
+  "18608981": {
+   "raw": "{\"wants\": \"Receive the promised $400 bonus for opening the Truist checking account\", \"words\": \"I was told a couple of times to wait 120 days. Now after waiting 120 days, I was told there's no bonus.\", \"moved_by\": \"none\", \"account\": \"deposit\", \"why\": \"Unpaid new-account promotional bonus on a deposit account. Promotions are outside the error and dispute procedures, and no electronic transfer is disputed.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0028313,
+   "ms": 2973
+  },
+  "21887083": {
+   "raw": "{\"wants\": \"Reimbursement of 31 disputed $490 charges totaling $15,000 and a detailed investigation explanation\", \"words\": \"I filed disputes for these transactions, and Navy Federal never issued provisional credit.\", \"moved_by\": \"card\", \"account\": \"not_stated\", \"why\": \"Customer says 31 identical $490 merchant charges were unauthorized; bank denied disputes and withheld provisional credit under Regulation E.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"1026.13\", \"sure\": 75}",
+   "cost_usd": 0.0033443,
+   "ms": 5537
+  },
+  "18879163": {
+   "raw": "{\"wants\": \"Close the compromised card, file the fraud claim, and get the account restriction explained.\", \"words\": \"When I noticed a charge was made on my account\", \"moved_by\": \"card\", \"account\": \"deposit\", \"why\": \"Unauthorized charge after a lost card. Customer wants the fraud claim filed and the card closed. Bank restricted phone access and would not explain why.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0035311,
+   "ms": 4642
+  },
+  "20143640": {
+   "raw": "{\"wants\": \"Verification of the debt or deletion from all credit reporting agencies\", \"words\": \"LVNV Funding is reporting a collection account on my credit report that has not been validated.\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Debt buyer LVNV Funding reports an unvalidated collection account to credit bureaus; customer seeks verification or deletion.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 80}",
+   "cost_usd": 0.0028387,
+   "ms": 4000
+  },
+  "19689484": {
+   "raw": "{\"wants\": \"Get back the money sent to the fake account through Cash App\", \"words\": \"He even gave me a fake XXXX XXXX Account to send money to.\", \"moved_by\": \"electronic\", \"account\": \"app_balance\", \"why\": \"Caller obtained one-time passcodes to access the customer's accounts and tricked them into sending money to a fake account via Cash App.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.0031925,
+   "ms": 5517
+  },
+  "19758900": {
+   "raw": "{\"wants\": \"Full validation of the alleged debt, or its removal from my credit report\", \"words\": \"I do not recognize this debt and dispute its validity in its entirety.\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Debt collection agency disputes an alleged debt, demands validation, and objects to credit reporting of it.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 92}",
+   "cost_usd": 0.0032526,
+   "ms": 4506
+  },
+  "19883092": {
+   "raw": "{\"wants\": \"Mark the account paid and remove the collection from credit reports\", \"words\": \"they would be proceeding with collections procedure even though my account was paid off\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"A collector, NCB Management Services, is pursuing and reporting an account the customer says was paid off. The debt-dispute rule applies.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 85}",
+   "cost_usd": 0.0031018,
+   "ms": 4295
+  },
+  "19692563": {
+   "raw": "{\"wants\": \"Recover money taken after a declined purchase and have the Klarna card canceled\", \"words\": \"but still took the funds from the card\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Merchant declined the purchase yet funds were still taken from the Klarna card, a charge she did not allow.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"1005.11\", \"sure\": 55}",
+   "cost_usd": 0.0034177,
+   "ms": 7230
+  },
+  "18927294": {
+   "raw": "{\"wants\": \"Correct the escrow and monthly payment to the $830 tax amount and refund the $3400 overpayment.\", \"words\": \"I discovered Chase Bank erroneously paid the incorrect property tax amount\", \"moved_by\": \"electronic\", \"account\": \"mortgage\", \"why\": \"Servicer paid $3400 in property taxes instead of the correct $830, causing escrow and payment errors that remain uncorrected.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(4)\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0044006,
+   "ms": 4723
+  },
+  "21497502": {
+   "raw": "{\"wants\": \"Reimbursement of the duplicate flight charge and a review of the denied dispute\", \"words\": \"I was charged twice for the same flight, I submitted a dispute through Chase to recover the duplicate charge.\", \"moved_by\": \"card\", \"account\": \"not_stated\", \"why\": \"Customer says the same flight was charged twice and Chase denied the duplicate-charge dispute without explanation. Account type is not stated.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a) other\", \"second\": \"1005.11\", \"sure\": 55}",
+   "cost_usd": 0.0033011,
+   "ms": 5509
+  },
+  "20127592": {
+   "raw": "{\"wants\": \"Have the account that is not theirs removed from the credit report\", \"words\": \"This account is not mine and I dont know what to do to correct this\", \"moved_by\": \"none\", \"account\": \"other\", \"why\": \"Customer has no account with the company, the SSN digits do not match, and a direct dispute left the account on the credit report.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(1)\", \"second\": \"1006.38\", \"sure\": 60}",
+   "cost_usd": 0.0029457000000000003,
+   "ms": 4612
+  },
+  "21668727": {
+   "raw": "{\"wants\": \"Evidence used in the fraud investigation and correction of the unauthorized charges.\", \"words\": \"I have been asking repeatedly for the evidence used in determining there were no fraudulent actions on my card.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says card charges were unauthorized and the issuer denied fraud without providing its investigation evidence or results.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0034306,
+   "ms": 6118
+  },
+  "20206876": {
+   "raw": "{\"wants\": \"Close Chime account and have personal information closed and deleted\", \"words\": \"I want any and all information regarding my personal information closed and deleted by Chime.\", \"moved_by\": \"electronic\", \"account\": \"deposit\", \"why\": \"Customer's main request is closing the Chime account and deleting personal data after a pet scam. The $50 transfer is background, not the requested fix.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1005.11\", \"sure\": 80}",
+   "cost_usd": 0.0033599,
+   "ms": 5701
+  },
+  "19878614": {
+   "raw": "{\"wants\": \"Correct the payment amounts reported to the credit bureaus for the account\", \"words\": \"Not reporting correct amount of payments to credit reporting agencies.\", \"moved_by\": \"none\", \"account\": \"other_loan\", \"why\": \"Lender furnishes inaccurate payment information to credit bureaus. No disputed money movement or collector involved, so 1022.43 direct dispute applies.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(2)\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.0029059,
+   "ms": 5053
+  },
+  "18876677": {
+   "raw": "{\"wants\": \"Correct credit reporting to show proper delinquency month and account status.\", \"words\": \"loanDepot reported XX/XX/XXXX as 30 days late rather than properly attributing the delinquency\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Mortgage servicer allegedly reported the wrong late-payment month and status to credit bureaus after the account was cured; customer wants correction.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(3)\", \"second\": \"1024.35\", \"sure\": 75}",
+   "cost_usd": 0.0031923999999999998,
+   "ms": 5142
+  },
+  "18830275": {
+   "raw": "{\"wants\": \"Written documentation of closure date, reason, the debit, and SBA loan fund disposition\", \"words\": \"Chase Bank closed my account following an internal review shortly after SBA loan funds were deposited.\", \"moved_by\": \"electronic\", \"account\": \"deposit\", \"why\": \"Customer mainly seeks written documentation of a bank-initiated closure and debit, not a refund; bank closure falls under none.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1005.11\", \"sure\": 55}",
+   "cost_usd": 0.0035813999999999998,
+   "ms": 8073
+  },
+  "20122585": {
+   "raw": "{\"wants\": \"Stop daily calls and texts; clear the alleged debt\", \"words\": \"trying to get me to pay for a debt that clearly does not belong to me\", \"moved_by\": \"none\", \"account\": \"other\", \"why\": \"Collector pursues a debt the consumer says is not theirs and never received a collection letter, so the dispute falls under 1006.38.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0030381,
+   "ms": 4857
+  },
+  "19077959": {
+   "raw": "{\"wants\": \"Reverse the disputed hotel booking charge on my credit card.\", \"words\": \"An XXXX XXXX XXXX XXXX property was booked in my name without my doing.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says a second hotel booking was made in their name without authorization and wants the charge reversed. The issuer refused to reopen the dispute.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0033035,
+   "ms": 4506
+  },
+  "20094146": {
+   "raw": "{\"wants\": \"Reimbursement of about $2400 in unauthorized PayPal transactions, plus a reasonable investigation\", \"words\": \"I promptly notified PayPal that my phone had been stolen and that the transactions were unauthorized.\", \"moved_by\": \"electronic\", \"account\": \"app_balance\", \"why\": \"Stolen phone led to unauthorized transfers out of a PayPal balance; customer disputes them and says PayPal's denial lacked a reasonable investigation.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 92}",
+   "cost_usd": 0.0032502,
+   "ms": 4156
+  },
+  "18431053": {
+   "raw": "{\"wants\": \"Release of the $2,400 held after account closure\", \"words\": \"citi bank closed my account without notification\", \"moved_by\": \"paper_check\", \"account\": \"deposit\", \"why\": \"Bank closed the deposit account and is withholding the balance and deposited checks; a bank hold or closure with funds kept is not covered.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0029127000000000003,
+   "ms": 4534
+  },
+  "18406259": {
+   "raw": "{\"wants\": \"Correct inaccurate child support arrears reported to credit bureaus\", \"words\": \"Your agency has reported arrears that are inaccurate and/or misleading.\", \"moved_by\": \"none\", \"account\": \"other\", \"why\": \"Government child support agency furnishing arrears data; no listed section covers it, and no transaction or lender account is disputed.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1022.43\", \"sure\": 55}",
+   "cost_usd": 0.0036049000000000003,
+   "ms": 6040
+  },
+  "20188999": {
+   "raw": "{\"wants\": \"Reimbursement of the fraudulent card charges made on the stolen Venmo card\", \"words\": \"Venmo has denied all the charges despite the police report and my repeated phone calls\", \"moved_by\": \"card\", \"account\": \"app_balance\", \"why\": \"Charges on a stolen Venmo debit card, reported as fraud promptly with a police report; Venmo denied them and refuses reimbursement.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0029825,
+   "ms": 4453
+  },
+  "19271562": {
+   "raw": "{\"wants\": \"Get the $190 medication charge reversed or refunded on my Barclay credit card.\", \"words\": \"they have not received any funds therefore I need to contact my credit card, Barclay\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Disputed $190 card charge for a cancelled medication order the merchant says it never received; repeated dispute denials.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(3)\", \"second\": \"1026.13(a)\", \"sure\": 72}",
+   "cost_usd": 0.0030968999999999997,
+   "ms": 5326
+  },
+  "22848097": {
+   "raw": "{\"wants\": \"Recover money lost to a scam and restore debit card access\", \"words\": \"I fell prey to a scam and lost around XXXX.\", \"moved_by\": \"electronic\", \"account\": \"deposit\", \"why\": \"Customer lost money to a scam; bank denied the claim and removed debit card for a year. Transfer method not stated.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1) other\", \"second\": \"none\", \"sure\": 55}",
+   "cost_usd": 0.0030481,
+   "ms": 5867
+  },
+  "21704189": {
+   "raw": "{\"wants\": \"Reopen the dispute and investigate the unauthorized charges on my bank account\", \"words\": \"they refused to dispute unauthorized transactions\", \"moved_by\": \"electronic\", \"account\": \"deposit\", \"why\": \"Customer says charges on a bank account were unauthorized; bank found no error and refused to reopen the dispute.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"1026.13\", \"sure\": 78}",
+   "cost_usd": 0.0030025,
+   "ms": 5088
+  },
+  "22242995": {
+   "raw": "{\"wants\": \"Dispute the $53 charge and get the merchant to refund or resolve it\", \"words\": \"The merchandise received is different from the merchant 's description and is defective/unfit for its intended purpose.\", \"moved_by\": \"card\", \"account\": \"not_stated\", \"why\": \"Customer disputes a $53 card charge for goods not as described and defective, and the merchant refused a refund under its no-returns policy.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(3)\", \"second\": \"1005.11\", \"sure\": 55}",
+   "cost_usd": 0.0045278,
+   "ms": 4869
+  },
+  "19731429": {
+   "raw": "{\"wants\": \"Stop reversal of $2400 provisional credit on checking account\", \"words\": \"This was related to a fraud claim I filed on my debit card.\", \"moved_by\": \"card\", \"account\": \"deposit\", \"why\": \"Bank reversing provisional credit from a debit card fraud claim after denying the original claim; electronic transfer dispute.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.0032072999999999997,
+   "ms": 5892
+  },
+  "20865376": {
+   "raw": "{\"wants\": \"Goodwill removal of a 30-day late payment from payment history\", \"words\": \"I am requesting for the late payment delinquency to be deleted from the payment history.\", \"moved_by\": \"none\", \"account\": \"other_loan\", \"why\": \"Customer admits the late payment was accurate and asks only for courtesy removal; no error or dispute procedure applies.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1022.43\", \"sure\": 90}",
+   "cost_usd": 0.0029387999999999997,
+   "ms": 4682
+  },
+  "20069276": {
+   "raw": "{\"wants\": \"Validation of debt, ownership documents, cease contact, and removal of account from credit reports\", \"words\": \"I am formally demanding the following documentation within 1-5 calendar days from the date of this letter\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Consumer demands debt validation and proof of ownership from a collector and says the account is being reported to credit bureaus. Matches the debt-dispute pattern in past cases.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 88}",
+   "cost_usd": 0.0032622000000000003,
+   "ms": 1971
+  },
+  "19216919": {
+   "raw": "{\"wants\": \"Remove the $210 fraudulent Apple Card charge after the denied dispute is reversed\", \"words\": \"my virtual card number, along with my address and email address, was used to purchase an item\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says a card-number purchase for in-store pickup was not theirs; the issuer denied the fraud dispute on credit card statements.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0046554000000000005,
+   "ms": 5452
+  },
+  "18794594": {
+   "raw": "{\"wants\": \"Explanation of the $50 dispute reversal and the balance owed, plus notice of the dispute result\", \"words\": \"they said that is because a dispute revoked so the {$50.00} charge back and post to account which i need to pay\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Refund credited to a paid, closed Mastercard was reversed by a dispute and debited as a balance. Customer says no notice was given and wants the dispute result explained.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(4)\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.0032753999999999995,
+   "ms": 6596
+  },
+  "18548033": {
+   "raw": "{\"wants\": \"Get Chase to approve a credit card or explain the repeated denials\", \"words\": \"my applications for chase credit continually keep getting denied\", \"moved_by\": \"none\", \"account\": \"other\", \"why\": \"Customer repeatedly applied for Chase credit cards, was denied, and objects to the outcome. This is a credit denial, so the adverse action notice rule applies.\", \"label\": \"1002.9\", \"paragraph\": \"1002.9(a)(2) other\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.0030064000000000002,
+   "ms": 4962
+  },
+  "19544067": {
+   "raw": "{\"wants\": \"Correct credit bureau reporting to the accurate balance and complete the discharge posting.\", \"words\": \"Aidvantage continues to report an active collectible balance to the credit bureaus\", \"moved_by\": \"none\", \"account\": \"other_loan\", \"why\": \"Servicer reports about $33,000 to TransUnion during a pending Borrower Defense discharge, despite written confirmation of forbearance with no payment due.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(2)\", \"second\": \"1006.38\", \"sure\": 72}",
+   "cost_usd": 0.0034444000000000002,
+   "ms": 4945
+  },
+  "19003506": {
+   "raw": "{\"wants\": \"Reverse the denied fraud claim and keep the $750 temporary credit.\", \"words\": \"These are fraudulent charges.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer disputes charges as fraudulent; issuer denied the claim and plans to reverse the temporary credit and its finance charges.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"1005.11\", \"sure\": 60}",
+   "cost_usd": 0.0037581,
+   "ms": 5958
+  },
+  "18962457": {
+   "raw": "{\"wants\": \"Full refund of $510 in disputed PayPal transactions and proper handling of the dispute\", \"words\": \"Immediately refund the full {$510.00} in disputed transactions\", \"moved_by\": \"electronic\", \"account\": \"app_balance\", \"why\": \"Customer disputes 41 unauthorized PayPal balance and debit card transactions; PayPal denied the claim early and mishandled the merchant non-response.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0048269,
+   "ms": 5942
+  },
+  "21242466": {
+   "raw": "{\"wants\": \"Apply the $1000 payment to my mortgage, with no late fees or negative credit reporting\", \"words\": \"They refuse to apply the payment tp my loan.\", \"moved_by\": \"electronic\", \"account\": \"mortgage\", \"why\": \"Servicer returned the actual $1000 mortgage payment debited from checking and refuses to apply it, a payment handling error.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(1)\", \"second\": \"1005.11\", \"sure\": 65}",
+   "cost_usd": 0.0035783,
+   "ms": 6885
+  },
+  "19327648": {
+   "raw": "{\"wants\": \"Fair, specific reasons for repeated credit denials; customer calls identity-verification denials unfair and discriminatory\", \"words\": \"Always be denied with the same reasons as identity verification, under review.. it is unfair and discriminated.\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Customer objects to repeated credit denials giving the same vague identity-verification reason, calling them unfair and discriminatory. This is an adverse action reasons issue.\", \"label\": \"1002.9\", \"paragraph\": \"1002.9(a)(2)(i)\", \"second\": \"none\", \"sure\": 72}",
+   "cost_usd": 0.0030405000000000002,
+   "ms": 5366
+  },
+  "18569918": {
+   "raw": "{\"wants\": \"Delink BofA accounts from advisor, and records of 401K merge\", \"words\": \"will not Delink our XXXX & BofA Accounts.\", \"moved_by\": \"none\", \"account\": \"other\", \"why\": \"Main ask is to unlink BofA accounts from an advisor and get 401K merge records. Missing funds are said to be a separate complaint, and no electronic transfer is described.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1005.11\", \"sure\": 60}",
+   "cost_usd": 0.0033915000000000004,
+   "ms": 6395
+  },
+  "18653603": {
+   "raw": "{\"wants\": \"Stop billing for an inactive account and obtain refunds for charges already paid\", \"words\": \"continued billing for an account that is no longer active, while refusing to cancel services or issue refunds\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Recurring billing for inactive services and refund refusal; no card, bank, transfer or lender error is identified.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1026.13\", \"sure\": 80}",
+   "cost_usd": 0.0029524,
+   "ms": 4906
+  },
+  "20191299": {
+   "raw": "{\"wants\": \"Reopen fraud investigation, remove unauthorized charges, provide written evidence explanation\", \"words\": \"I did not authorize these purchases.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer disputes multiple unauthorized American Express card charges reported as fraud and wants them removed and reinvestigated.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0029707,
+   "ms": 4005
+  },
+  "19957788": {
+   "raw": "{\"wants\": \"Reverse the denied claim and refund unauthorized debit card charges\", \"words\": \"someone has been using my debit card\", \"moved_by\": \"card\", \"account\": \"deposit\", \"why\": \"Customer says a lost debit card was used for unauthorized purchases; the bank denied the dispute. Covered electronic transfer error.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 92}",
+   "cost_usd": 0.0029332,
+   "ms": 4161
+  },
+  "21234913": {
+   "raw": "{\"wants\": \"Get my PayPal funds released after the account was permanently deactivated\", \"words\": \"my PayPal account is been permanently deactivated but I don't know what I do is wrong\", \"moved_by\": \"none\", \"account\": \"app_balance\", \"why\": \"Company deactivated the stored-balance account and holds the funds; no transfer or charge is disputed, so no error procedure fits.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0028493999999999998,
+   "ms": 3675
+  },
+  "19654733": {
+   "raw": "{\"wants\": \"Bank to approve the transaction dispute and reverse the subscription renewal charge.\", \"words\": \"This was a charge for a subscription renewal that I did not authorize to renew.\", \"moved_by\": \"electronic\", \"account\": \"not_stated\", \"why\": \"Customer disputes an unauthorized subscription renewal charge; Novo bank refuses the dispute citing the merchant's policy. Account type unstated.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"1026.13\", \"sure\": 60}",
+   "cost_usd": 0.0033108,
+   "ms": 5715
+  },
+  "21221096": {
+   "raw": "{\"wants\": \"Stop LVNV Funding from contacting my daughter about my debt\", \"words\": \"has contacted my XXXX daughter about a debt I owe\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Collector contacted a third party about a debt the customer admits owing; no disputed transaction or debt dispute, so no listed procedure applies.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1006.38\", \"sure\": 80}",
+   "cost_usd": 0.0028471,
+   "ms": 4696
+  },
+  "22964068": {
+   "raw": "{\"wants\": \"Close the account and stop all credit reporting of it\", \"words\": \"I am a victim of identity theft. I do not recognize this {$420.00} debt or the original creditor.\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Identity theft claim on an unrecognized $420 debt; customer wants the account closed and reporting stopped. No collector named.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(1)\", \"second\": \"1006.38\", \"sure\": 55}",
+   "cost_usd": 0.0028713999999999996,
+   "ms": 4048
+  },
+  "18444975": {
+   "raw": "{\"wants\": \"Get back the $100 Chime took for a repayment she says she did not owe\", \"words\": \"chime stole that money when i needed it the most for a repayment that i did not owe\", \"moved_by\": \"electronic\", \"account\": \"deposit\", \"why\": \"Customer says Chime debited transferred funds for a repayment she did not owe; Chime says the money is gone. Electronic debit dispute.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1) other\", \"second\": \"none\", \"sure\": 55}",
+   "cost_usd": 0.0031918000000000003,
+   "ms": 6254
+  },
+  "21276443": {
+   "raw": "{\"wants\": \"Citi to reverse the $320 charge and reconsider the denied chargeback\", \"words\": \"Directing me to contact a permanently closed, bankrupt merchant is not a resolution.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Citi card charge for a defective desk from a bankrupt merchant that won't refund; chargeback denied. Goods not as agreed.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(3)\", \"second\": \"none\", \"sure\": 88}",
+   "cost_usd": 0.0032970000000000005,
+   "ms": 4866
+  },
+  "21487677": {
+   "raw": "{\"wants\": \"Resolve identity verification issue and get a response on Bilt card application\", \"words\": \"I applied for the Bilt XXXX credit card and received a message stating they were unable to verify my identity.\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Credit card application refused with a vague identity-verification message; customer objects and has received no follow-up or decision.\", \"label\": \"1002.9\", \"paragraph\": \"1002.9(a)(2)(i)\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.0030770999999999997,
+   "ms": 5531
+  },
+  "18639347": {
+   "raw": "{\"wants\": \"Dispute the questioned store card charges, reverse the deferred interest, and get the receipts.\", \"words\": \"They refused to allow me to dispute the charge too, even though I was still questioning it.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Store credit card dispute over a laptop purchase and returns; issuer refused to dispute questioned charges; deferred interest doubled the balance.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(4)\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.0038495000000000005,
+   "ms": 6086
+  },
+  "20222593": {
+   "raw": "{\"wants\": \"Formal investigation and detailed accounting of the $13 balance discrepancy\", \"words\": \"The balance currently shown on my account is {$13.00} higher than the total of all posted transactions.\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Customer says the card balance exceeds the sum of posted transactions by $13 and the issuer has not explained it. This is an accounting mistake on a credit card statement.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(5)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0031364,
+   "ms": 4248
+  },
+  "19011812": {
+   "raw": "{\"wants\": \"Capital One to reevaluate the dispute and refund the merchant charge based on the full record.\", \"words\": \"Is it fair or reasonable to deny a consumer a refund based on conditions entirely controlled and misconfigured by the merchant?\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Cardholder disputes a merchant charge after a refund was denied, claiming the merchant did not deliver the agreed performance terms.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(3)\", \"second\": \"none\", \"sure\": 65}",
+   "cost_usd": 0.0041911,
+   "ms": 5137
+  },
+  "19999599": {
+   "raw": "{\"wants\": \"Standalone no-fee, no-minimum savings account without checking requirement; stop forced checking opening\", \"words\": \"They are attempting to force me into a bundled product\", \"moved_by\": \"none\", \"account\": \"deposit\", \"why\": \"Dispute is about deposit account terms and a forced checking bundle. No electronic transfer or credit, debt, or report error is disputed.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"none\", \"sure\": 92}",
+   "cost_usd": 0.0030085,
+   "ms": 4403
+  },
+  "21385041": {
+   "raw": "{\"wants\": \"Know who to pay on the transferred home equity loan and have the loan handled correctly.\", \"words\": \"they transferred it such that I do not even know who to pay\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Loan was transferred and the servicer's payment contact does not recognize the loan, so the customer cannot tell where to pay. Servicing transfer issue, not origination.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(8)\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.0030748,
+   "ms": 5004
+  },
+  "22344260": {
+   "raw": "{\"wants\": \"Citi to review the credit card denial, explain it, and clarify the hard inquiry\", \"words\": \"I am requesting that Citi review this matter and provide clarification regarding the credit decision and the hard inquiry associated with my application.\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Citi denied a credit card application, and the customer disputes the reason and wants clarification. No charge or report error is alleged.\", \"label\": \"1002.9\", \"paragraph\": \"1002.9(a)(2)(i)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0030197999999999996,
+   "ms": 4611
+  },
+  "18441218": {
+   "raw": "{\"wants\": \"Reasonable investigation of income used in credit decision, plus underwriting records and explanation\", \"words\": \"income that was not mine and was entered or relied upon at the instruction of a bank employee\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Dispute concerns income relied on for credit approval or limit, not earned by customer; lender repeatedly restated the application without addressing the underwriting basis.\", \"label\": \"1002.9\", \"paragraph\": \"1002.9(a)(2)(i)\", \"second\": \"none\", \"sure\": 55}",
+   "cost_usd": 0.0033994999999999997,
+   "ms": 5799
+  },
+  "21633535": {
+   "raw": "{\"wants\": \"Remove responsibility for balance on card opened in my name by identity theft\", \"words\": \"I have never opened the card nor responsible for the balance\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Card opened in customer's name by identity theft; customer disputes responsibility for the balance billed on it.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"1022.43\", \"sure\": 60}",
+   "cost_usd": 0.0030892999999999997,
+   "ms": 5827
+  },
+  "21401777": {
+   "raw": "{\"wants\": \"Reverse the $15,000 charge American Express denied after repeated disputes.\", \"words\": \"I did not knowingly agree to a purchase of {$15000.00}\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says a $15,000 premium domain charge was not clearly disclosed and not knowingly agreed; issuer denied the disputes.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(3)\", \"second\": \"1026.13(a)(1)\", \"sure\": 80}",
+   "cost_usd": 0.0030797999999999997,
+   "ms": 3646
+  },
+  "19945174": {
+   "raw": "{\"wants\": \"Correct inconsistent balance reporting and get proof of the debt\", \"words\": \"the balance being reported is inconsistent across the credit reporting agencies\", \"moved_by\": \"none\", \"account\": \"other\", \"why\": \"Collector reports a disputed debt with different balances per bureau and requests lease, ledger and assignment documents.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 75}",
+   "cost_usd": 0.0031469,
+   "ms": 4499
+  },
+  "19076822": {
+   "raw": "{\"wants\": \"Specific written denial reasons, itemized explanations, and manual reconsideration of the Venture card application.\", \"words\": \"We have no record of a Venture credit card application submitted for XX/XX/XXXX.\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"Customer objects to a credit card denial, says the adverse action reasons are vague, and disputes the issuer's contradictory claim that no application exists.\", \"label\": \"1002.9\", \"paragraph\": \"1002.9(a)(2)(i)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.005114,
+   "ms": 5247
+  },
+  "21488418": {
+   "raw": "{\"wants\": \"PMI termination date, refund of improper PMI, payment history, and restored statement access\", \"words\": \"I request a full review and reimbursement of any improperly collected PMI payments.\", \"moved_by\": \"none\", \"account\": \"mortgage\", \"why\": \"Borrower says PMI may not have ended at 78% LTV and wants reimbursement; a mortgage servicer's PMI fee error.\", \"label\": \"1024.35\", \"paragraph\": \"1024.35(b)(5)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0036469,
+   "ms": 6991
+  },
+  "19962271": {
+   "raw": "{\"wants\": \"Reversal of unauthorized charges and a reason for the denied dispute\", \"words\": \"Multiple unrecognized charges on my business account disputed them just to find out that my claim was denied.\", \"moved_by\": \"electronic\", \"account\": \"other\", \"why\": \"Unauthorized charges disputed on a business account; claim denied without reason. Reg E scope for business accounts is uncertain.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 45}",
+   "cost_usd": 0.0032422000000000006,
+   "ms": 6654
+  },
+  "20068984": {
+   "raw": "{\"wants\": \"Full, compliant reinvestigation of the disputed ATM deposit claim\", \"words\": \"Wells Fargo provided a statement to a law enforcement officer that directly contradicts the information in their written denial letter\", \"moved_by\": \"cash_machine\", \"account\": \"deposit\", \"why\": \"Customer contests the bank's Regulation E denial of a fraud claim over an ATM deposit, citing inconsistent statements and an incomplete investigation.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1) other\", \"second\": \"none\", \"sure\": 55}",
+   "cost_usd": 0.0040332,
+   "ms": 8183
+  },
+  "21244906": {
+   "raw": "{\"wants\": \"Refund of $1000 unauthorized Lyft charges and a proper billing-error investigation.\", \"words\": \"charges totaling {$1000.00} from XXXX XXXX XXXX that were taken from my account without my knowledge or consent\", \"moved_by\": \"card\", \"account\": \"deposit\", \"why\": \"Customer says merchant debited $1000 from checking beyond the $12 ride authorized; bank denied dispute and refused appeal.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0037698000000000002,
+   "ms": 4803
+  },
+  "19579193": {
+   "raw": "{\"wants\": \"Delete or correct the disputed late payment reporting on the loan account and provide verification.\", \"words\": \"LendingPoint is reporting late payments that I dispute as inaccurate and/or improperly verified.\", \"moved_by\": \"none\", \"account\": \"other_loan\", \"why\": \"Original lender allegedly reports disputed late payments on a loan and failed to investigate or verify them under FCRA.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(3)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0031374000000000003,
+   "ms": 2947
+  },
+  "20757032": {
+   "raw": "{\"wants\": \"Refund of the $320.00 charge and a formal review of the transaction\", \"words\": \"I consider this charge unauthorized due to the failure to honor those stated terms and the lack of informed consent.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer disputes $320 credit card charge for prescription dosage processed without the approval the provider promised.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(3)\", \"second\": \"1026.13\", \"sure\": 60}",
+   "cost_usd": 0.0034899,
+   "ms": 5644
+  },
+  "19528295": {
+   "raw": "{\"wants\": \"Remove the inaccurate collection account from credit reports and obtain debt validation\", \"words\": \"Spring oaks capital has not responded and continues to report this account to credit bureaus\", \"moved_by\": \"none\", \"account\": \"other\", \"why\": \"Debt collector Spring Oaks is pursuing a disputed debt, did not validate it, and keeps reporting it to credit bureaus.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 85}",
+   "cost_usd": 0.0034900999999999995,
+   "ms": 4666
+  },
+  "20206618": {
+   "raw": "{\"wants\": \"Explanation and documents on promotional rate terms, plus a corporate compliance review\", \"words\": \"the interest rates applied to these two accounts have diverged significantly\", \"moved_by\": \"none\", \"account\": \"deposit\", \"why\": \"Complaint concerns deposit account interest rate differences and promotional terms; no transfer, billing, credit or collection error alleged.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0039816,
+   "ms": 4557
+  },
+  "20200801": {
+   "raw": "{\"wants\": \"Unclear; the complaint names an LVNV Funding debt and amounts but states no request\", \"words\": \"owe XXXX LVNV Funding LLC XX/XX/XXXX {$570.00} XXXX {$460.00} XX/XX/XXXX XXXX\", \"moved_by\": \"none\", \"account\": \"other\", \"why\": \"A debt buyer, LVNV Funding, is listed as collecting a debt, but no dispute or request is stated.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"none\", \"sure\": 45}",
+   "cost_usd": 0.0028076999999999998,
+   "ms": 4743
+  },
+  "21502425": {
+   "raw": "{\"wants\": \"Get accurate information about account verification and why purchases were declined\", \"words\": \"they refuse to give me information about my account they were lying\", \"moved_by\": \"none\", \"account\": \"app_balance\", \"why\": \"Account was restricted for identity verification and crypto buys were declined. No transfer went out or is disputed; the complaint is about misleading information.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1005.11\", \"sure\": 80}",
+   "cost_usd": 0.0029631000000000006,
+   "ms": 4683
+  },
+  "21160375": {
+   "raw": "{\"wants\": \"Validation of the debt, or cease collection and delete the account from credit reporting agencies\", \"words\": \"failure to properly validate an alleged debt, along with their continued reporting of this account\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Debt collector pursuing and credit-reporting a debt the customer disputes in full and says was not properly validated after a written request.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0032568000000000007,
+   "ms": 4757
+  },
+  "21786645": {
+   "raw": "{\"wants\": \"Remove the fraudulent account from all credit reports and recall it from collections\", \"words\": \"The company has failed to provide any signed contract or proof that I opened or authorized this account.\", \"moved_by\": \"none\", \"account\": \"not_stated\", \"why\": \"Collector pursuing and re-reporting a disputed account the customer says is fraudulent and was previously removed; collector debt dispute.\", \"label\": \"1006.38\", \"paragraph\": \"1006.38(d)(2)\", \"second\": \"1022.43\", \"sure\": 85}",
+   "cost_usd": 0.0028611,
+   "ms": 3614
+  },
+  "20081374": {
+   "raw": "{\"wants\": \"Reverse denial of $900 ATM withdrawal; full human review of footage\", \"words\": \"this transaction was unauthorized as I did not initiate it and received no benefit\", \"moved_by\": \"cash_machine\", \"account\": \"deposit\", \"why\": \"Customer says a third party manipulated the ATM screen during a checking withdrawal, denies authorization, and bank denied the fraud claim.\", \"label\": \"1005.11\", \"paragraph\": \"1005.11(a)(1)(i)\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0033077000000000002,
+   "ms": 5353
+  },
+  "21253051": {
+   "raw": "{\"wants\": \"Reverse the $680 Apple Card charge she says she did not make or authorize\", \"words\": \"I did not make this charge or authorize it.\", \"moved_by\": \"card\", \"account\": \"credit_card\", \"why\": \"Customer says an unauthorized $680 credit card charge was reversed, then re-billed after the issuer found it authorized. Unauthorized charge on a credit card statement.\", \"label\": \"1026.13\", \"paragraph\": \"1026.13(a)(1)\", \"second\": \"none\", \"sure\": 92}",
+   "cost_usd": 0.0029931000000000003,
+   "ms": 3775
+  },
+  "21303428": {
+   "raw": "{\"wants\": \"Remove the duplicate copy of my credit card account from my credit report.\", \"words\": \"a second copy of this same credit account was added to my XXXX score titled\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"A card the customer holds is reported twice on the credit report with balances, and the customer's dispute was closed with no correction.\", \"label\": \"1022.43\", \"paragraph\": \"1022.43(a)(2)\", \"second\": \"none\", \"sure\": 55}",
+   "cost_usd": 0.0033991,
+   "ms": 5632
+  },
+  "19136964": {
+   "raw": "{\"wants\": \"Prorated refund of the $95 annual fee and written confirmation explaining the discrepancy\", \"words\": \"Citibank reversed this position and now claims that no refund is available because the account is closed\", \"moved_by\": \"none\", \"account\": \"credit_card\", \"why\": \"The $95 fee posted under the card terms. The dispute is over a promised prorated refund and a representation, not an unposted credit or statement error.\", \"label\": \"none\", \"paragraph\": \"\", \"second\": \"1026.13\", \"sure\": 55}",
+   "cost_usd": 0.003368,
+   "ms": 7650
+  }
+ },
+ "plain_prompt": {
+  "19032244": {
+   "raw": "{\"why\": \"Credit card charges the customer says were unauthorized; issuer keeps denying the dispute. Fits a credit card billing error.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.00293828,
+   "ms": 3093
+  },
+  "20007379": {
+   "raw": "{\"why\": \"Customer disputes escrow balance discrepancy after mortgage servicing transfer; mortgage servicer mishandling of escrow falls under servicing errors.\", \"label\": \"1024.35\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0014101799999999998,
+   "ms": 1384
+  },
+  "18527856": {
+   "raw": "{\"why\": \"Customer says an ATM deposit was miscounted or not credited, and the bank refunded only $80 of $5000. This is a deposit-account EFT error.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.00200748,
+   "ms": 3768
+  },
+  "20182578": {
+   "raw": "{\"why\": \"Customer disputes a $3,900 collection debt as not theirs, from a lease renewed without consent. Main fix is validating the debt.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 75}",
+   "cost_usd": 0.00147488,
+   "ms": 2611
+  },
+  "18967000": {
+   "raw": "{\"why\": \"Servicer is reporting severe delinquency to bureaus during forbearance, so the main fix is correcting wrong credit-report information.\", \"label\": \"1022.43\", \"second\": \"1024.35\", \"sure\": 60}",
+   "cost_usd": 0.00185688,
+   "ms": 4542
+  },
+  "21948088": {
+   "raw": "{\"why\": \"Unauthorized $2,500 electronic transfer out of a PayPal account after account takeover; the customer disputes the transfer and denial.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.00185058,
+   "ms": 3178
+  },
+  "21612237": {
+   "raw": "{\"why\": \"Lender closed a newly approved credit account and gave a reason the customer disputes; customer wants the reason and restoration.\", \"label\": \"1002.9\", \"second\": \"1022.43\", \"sure\": 80}",
+   "cost_usd": 0.00166138,
+   "ms": 3115
+  },
+  "18914482": {
+   "raw": "{\"why\": \"Customer says funds from their account are stuck pending in a transfer for weeks, so an electronic transfer is missing or delayed.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 72}",
+   "cost_usd": 0.00130358,
+   "ms": 2088
+  },
+  "19340100": {
+   "raw": "{\"why\": \"Customer disputes an unauthorized $600 electronic transfer from their account and says the bank hasn't resolved it or issued provisional credit.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 93}",
+   "cost_usd": 0.0015775799999999999,
+   "ms": 2368
+  },
+  "19537492": {
+   "raw": "{\"why\": \"Customer disputes the accuracy of late payments a lender reported to credit bureaus and asks for verification or removal. Auto loan servicing alone would be none.\", \"label\": \"1022.43\", \"second\": \"none\", \"sure\": 55}",
+   "cost_usd": 0.00175238,
+   "ms": 3592
+  },
+  "19099683": {
+   "raw": "{\"why\": \"Debt collector Jefferson Capital is pursuing a debt the customer disputes as unverified and inaccurate, and is reporting it to credit bureaus.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 88}",
+   "cost_usd": 0.0014519799999999999,
+   "ms": 2532
+  },
+  "18570149": {
+   "raw": "{\"why\": \"Customer disputes a second withdrawal from checking taken without consent, seeking refund; a non-consented debit from a bank account.\", \"label\": \"1005.11\", \"second\": \"1026.13\", \"sure\": 75}",
+   "cost_usd": 0.0018515799999999998,
+   "ms": 3212
+  },
+  "18591572": {
+   "raw": "{\"why\": \"Customer's card fails at ATMs and no transaction is disputed. The problem is card functionality and account closure, which is poor service, not an EFT error.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 55}",
+   "cost_usd": 0.00184688,
+   "ms": 4611
+  },
+  "21175094": {
+   "raw": "{\"why\": \"Customer disputes unauthorized debit card and ATM withdrawals from a checking account after the card and PINs were taken; bank denied the claim.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.00189838,
+   "ms": 2906
+  },
+  "20793489": {
+   "raw": "{\"why\": \"Mortgage servicer U.S. Bank mishandled PMI removal, a second valuation fee and PMI premium collection; this is servicing of insurance and fees.\", \"label\": \"1024.35\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.00244998,
+   "ms": 2783
+  },
+  "22758351": {
+   "raw": "{\"why\": \"Collector FCO is pursuing a $10,000 debt the customer says is unverified and reports it to bureaus; this is a debt validation dispute.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 85}",
+   "cost_usd": 0.0018853799999999999,
+   "ms": 3171
+  },
+  "21511517": {
+   "raw": "{\"why\": \"Dispute is about crypto trade order execution timing after errors, not an EFT, credit billing, debt, or credit report error.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 70}",
+   "cost_usd": 0.00186458,
+   "ms": 3408
+  },
+  "20775603": {
+   "raw": "{\"why\": \"Customer disputes unauthorized merchant transactions on bank fraud claims and says the bank mishandled and delayed the investigations.\", \"label\": \"1005.11\", \"second\": \"1026.13\", \"sure\": 80}",
+   "cost_usd": 0.0020321799999999998,
+   "ms": 2451
+  },
+  "18528232": {
+   "raw": "{\"why\": \"Unauthorized charges on a PayPal Credit Card, a revolving credit account, with a demand for reinvestigation and liability removal.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0019641800000000003,
+   "ms": 3632
+  },
+  "18647552": {
+   "raw": "{\"why\": \"Credit card charge for a hotel room not delivered as booked (inferior category); a goods/services-not-as-agreed billing dispute on a card statement.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.00180358,
+   "ms": 2981
+  },
+  "20020767": {
+   "raw": "{\"why\": \"Customer's electronic payment left their bank account but was never credited to the credit card, which the issuer still shows as owed.\", \"label\": \"1026.13\", \"second\": \"1005.11\", \"sure\": 75}",
+   "cost_usd": 0.0019327799999999998,
+   "ms": 3958
+  },
+  "20786749": {
+   "raw": "{\"why\": \"Customer disputes a $3,900 unauthorized credit card charge that posted after the card was closed; the issuer denied the claim.\", \"label\": \"1026.13\", \"second\": \"1022.43\", \"sure\": 92}",
+   "cost_usd": 0.0020177800000000003,
+   "ms": 3713
+  },
+  "21606101": {
+   "raw": "{\"why\": \"Identity-theft credit card account appears on credit report; customer wants it removed. Matches 1022.43's identity-theft-on-report case.\", \"label\": \"1022.43\", \"second\": \"1026.13\", \"sure\": 80}",
+   "cost_usd": 0.00184348,
+   "ms": 4008
+  },
+  "21452100": {
+   "raw": "{\"why\": \"Mortgage servicer mishandled escrow: wrongly opened the account, unexplained shortage, and refusing to remove the escrow payment.\", \"label\": \"1024.35\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.00181008,
+   "ms": 2913
+  },
+  "20405429": {
+   "raw": "{\"why\": \"Customer disputes a fraudulently opened bank account and wants it removed from the bank's third-party credit reporting, so this is a furnisher direct dispute.\", \"label\": \"1022.43\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.00177318,
+   "ms": 3668
+  },
+  "23072730": {
+   "raw": "{\"why\": \"Mortgage servicer stalled FHA loss-mitigation review and pushed a short sale despite documented affordability, a servicing error on loss mitigation.\", \"label\": \"1024.35\", \"second\": \"none\", \"sure\": 75}",
+   "cost_usd": 0.00206288,
+   "ms": 3764
+  },
+  "18434604": {
+   "raw": "{\"why\": \"Customer disputes unauthorized charges on a credit card, unresolved for months, and wants finance charges reversed and payments credited.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 92}",
+   "cost_usd": 0.00159078,
+   "ms": 3648
+  },
+  "21899524": {
+   "raw": "{\"why\": \"Customer disputes Synchrony-financed charges for a defective chair the merchant won't fix, citing FCBA; goods not as agreed on a credit account.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 75}",
+   "cost_usd": 0.0030959800000000003,
+   "ms": 3225
+  },
+  "21284806": {
+   "raw": "{\"why\": \"Deceased holder's prepaid account balance withheld pending documents; this is account closure and held funds, not a disputed electronic transfer.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 60}",
+   "cost_usd": 0.00165578,
+   "ms": 4629
+  },
+  "18651322": {
+   "raw": "{\"why\": \"Deposit of a paper certified check, not an electronic transfer. Paper check deposits and holds are outside the listed rules.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 60}",
+   "cost_usd": 0.0014966799999999998,
+   "ms": 3555
+  },
+  "19243408": {
+   "raw": "{\"why\": \"Customer disputes an unauthorized $400 charge on a Goldman Sachs card and says it was reversed then re-billed. That is a credit card billing error.\", \"label\": \"1026.13\", \"second\": \"1005.11\", \"sure\": 85}",
+   "cost_usd": 0.0016698799999999999,
+   "ms": 2865
+  },
+  "20116497": {
+   "raw": "{\"why\": \"Customer disputes unauthorized debit charges taken from their checking account and the bank denied the disputes.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0017146800000000001,
+   "ms": 3513
+  },
+  "21086462": {
+   "raw": "{\"why\": \"Customer authorized payments to an individual for services never delivered; scam-induced transfers from a Citibank account fall under 1005.11. Account type is unstated.\", \"label\": \"1005.11\", \"second\": \"1026.13\", \"sure\": 55}",
+   "cost_usd": 0.0017841799999999998,
+   "ms": 4303
+  },
+  "19037177": {
+   "raw": "{\"why\": \"Customer disputes an unauthorized $320 debit card charge from an unrecognized merchant and seeks a refund.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 65}",
+   "cost_usd": 0.00238578,
+   "ms": 4335
+  },
+  "18993307": {
+   "raw": "{\"why\": \"Unauthorized $7200 charge on a Synchrony credit card; the issuer denied the billing dispute as a scam-authorized charge.\", \"label\": \"1026.13\", \"second\": \"1005.11\", \"sure\": 85}",
+   "cost_usd": 0.0015790799999999999,
+   "ms": 2923
+  },
+  "20200784": {
+   "raw": "{\"why\": \"Debt collection law firm pursued a debt the customer disputes and refused to take the dispute.\", \"label\": \"1006.38\", \"second\": \"1005.11\", \"sure\": 72}",
+   "cost_usd": 0.00166108,
+   "ms": 3070
+  },
+  "19892709": {
+   "raw": "{\"why\": \"Customer wants a wrongly reported late payment removed from credit bureaus; servicer furnished the inaccurate information.\", \"label\": \"1022.43\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.00180498,
+   "ms": 4251
+  },
+  "20526828": {
+   "raw": "{\"why\": \"Identity theft with applications in her name; she wants unauthorized inquiries and records removed from her credit file, which is a credit report dispute.\", \"label\": \"1022.43\", \"second\": \"none\", \"sure\": 50}",
+   "cost_usd": 0.0018263799999999998,
+   "ms": 4112
+  },
+  "20133910": {
+   "raw": "{\"why\": \"Extra debits pulled from the family's bank account for the mortgage, duplicate and unauthorized per the company's own statements; a bank-account EFT error.\", \"label\": \"1005.11\", \"second\": \"1024.35\", \"sure\": 60}",
+   "cost_usd": 0.00154598,
+   "ms": 3663
+  },
+  "20044575": {
+   "raw": "{\"why\": \"Consumer disputes a debt collector's right to collect a charged-off card debt and requests validation; this is a collector debt dispute.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 93}",
+   "cost_usd": 0.00147348,
+   "ms": 1142
+  },
+  "18960126": {
+   "raw": "{\"why\": \"Customer disputes unauthorized card charges on bank statements and a denied fraud claim, likely a debit card.\", \"label\": \"1005.11\", \"second\": \"1026.13\", \"sure\": 85}",
+   "cost_usd": 0.00209908,
+   "ms": 3095
+  },
+  "18550369": {
+   "raw": "{\"why\": \"Customer disputes an unauthorized Apple charge on a Macy's credit card statement and wants it removed; the charge is the main problem.\", \"label\": \"1026.13\", \"second\": \"1022.43\", \"sure\": 92}",
+   "cost_usd": 0.00190868,
+   "ms": 2345
+  },
+  "20093635": {
+   "raw": "{\"why\": \"Disputed student loan opened by identity theft; no collector, card charge, or credit-report dispute named. Student loan servicing falls under none.\", \"label\": \"none\", \"second\": \"1022.43\", \"sure\": 55}",
+   "cost_usd": 0.00161838,
+   "ms": 4021
+  },
+  "21393797": {
+   "raw": "{\"why\": \"Customer says an account was opened under their SSN by identity theft, but no charge, credit report, or collector is disputed.\", \"label\": \"none\", \"second\": \"1022.43\", \"sure\": 55}",
+   "cost_usd": 0.00146138,
+   "ms": 2966
+  },
+  "19797186": {
+   "raw": "{\"why\": \"Mortgage servicer mishandled escrow payments, fees, and modification principal coding; this is a servicing error on a mortgage.\", \"label\": \"1024.35\", \"second\": \"none\", \"sure\": 88}",
+   "cost_usd": 0.0015028799999999998,
+   "ms": 2611
+  },
+  "22594252": {
+   "raw": "{\"why\": \"Customer's main ask is correcting the bank's 'Closed For Cause' report to ChexSystems, an inaccurate account report by a furnisher.\", \"label\": \"1022.43\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.0034891800000000006,
+   "ms": 4112
+  },
+  "21942370": {
+   "raw": "{\"why\": \"Customer disputes a fraudulent $490 charge on a credit card and says the promised refund was never credited.\", \"label\": \"1026.13\", \"second\": \"1005.11\", \"sure\": 80}",
+   "cost_usd": 0.00188508,
+   "ms": 3294
+  },
+  "18571473": {
+   "raw": "{\"why\": \"Customer disputes a collector's debt as unverified and demands validation under FDCPA 1692g, including collector credit reporting of it.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 80}",
+   "cost_usd": 0.00185578,
+   "ms": 2496
+  },
+  "21303159": {
+   "raw": "{\"why\": \"Customer disputes unauthorized charges on a Klarna card that were later reversed; likely a credit card billing dispute.\", \"label\": \"1026.13\", \"second\": \"1005.11\", \"sure\": 55}",
+   "cost_usd": 0.00190628,
+   "ms": 3324
+  },
+  "21637594": {
+   "raw": "{\"why\": \"Customer disputes inaccurate credit reporting by Capital One, the original creditor, of a bankruptcy-discharged account, and asks for corrected balance and bankruptcy notation.\", \"label\": \"1022.43\", \"second\": \"1006.38\", \"sure\": 55}",
+   "cost_usd": 0.00179688,
+   "ms": 3742
+  },
+  "19581646": {
+   "raw": "{\"why\": \"Customer wants to know why they appear on ChexSystems. No disputed transaction, card, collector, or mortgage; deposit-account reporting falls outside the listed rules.\", \"label\": \"none\", \"second\": \"1022.43\", \"sure\": 70}",
+   "cost_usd": 0.0013892800000000001,
+   "ms": 3097
+  },
+  "19140066": {
+   "raw": "{\"why\": \"Customer demands validation of a debt a collector is pursuing and reporting, and says it is not verified. That is a debt dispute.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 88}",
+   "cost_usd": 0.00160108,
+   "ms": 2995
+  },
+  "20579662": {
+   "raw": "{\"why\": \"Debt buyer LVNV filing unsubstantiated bankruptcy claims without documentation; customer disputes the debt's validity, so collector-debt dispute rules apply.\", \"label\": \"1006.38\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.00152668,
+   "ms": 2634
+  },
+  "22572790": {
+   "raw": "{\"why\": \"Citibank denied a credit card application the customer says was submitted without consent, and they object to the decline and the hard inquiry.\", \"label\": \"1002.9\", \"second\": \"1022.43\", \"sure\": 45}",
+   "cost_usd": 0.00177878,
+   "ms": 3759
+  },
+  "18765874": {
+   "raw": "{\"why\": \"Debt collector DRB-40 is pursuing a $7,900 debt the consumer disputed and requested validation for; this is a Reg F dispute.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 93}",
+   "cost_usd": 0.00162988,
+   "ms": 1868
+  },
+  "19217126": {
+   "raw": "{\"why\": \"Customer wants a servicer's furnished credit reporting corrected for forbearance months; this is a direct furnisher dispute, not student loan servicing.\", \"label\": \"1022.43\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.00185048,
+   "ms": 3575
+  },
+  "21835396": {
+   "raw": "{\"why\": \"Credit card billing dispute over unauthorized subscription charges and the issuer's handling of the dispute under the Fair Credit Billing Act.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 92}",
+   "cost_usd": 0.00194428,
+   "ms": 2383
+  },
+  "21701520": {
+   "raw": "{\"why\": \"Credit card billing dispute: unauthorized and unwanted monthly charges, misapplied merchant credit, and issuer mishandling of the dispute.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 92}",
+   "cost_usd": 0.00203948,
+   "ms": 3671
+  },
+  "19361042": {
+   "raw": "{\"why\": \"Mortgage servicer failed to account for a $1500 refinance payoff check and ignored a QWR; this is a servicing/payoff error.\", \"label\": \"1024.35\", \"second\": \"none\", \"sure\": 78}",
+   "cost_usd": 0.00175648,
+   "ms": 3607
+  },
+  "19150711": {
+   "raw": "{\"why\": \"Customer wants frozen Cash App funds released after a denylist suspension. No disputed transfer; the rules treat money held after account closure as none.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 55}",
+   "cost_usd": 0.00163108,
+   "ms": 3593
+  },
+  "19048444": {
+   "raw": "{\"why\": \"Customer disputes an identity-theft account furnished by AAFES as a lender, with credit reporting and collection tied to it.\", \"label\": \"1022.43\", \"second\": \"1006.38\", \"sure\": 55}",
+   "cost_usd": 0.00225908,
+   "ms": 4380
+  },
+  "18920347": {
+   "raw": "{\"why\": \"Customer disputes mortgage servicer's failure to automatically terminate PMI at 78% LTV under HPA, a servicing error.\", \"label\": \"1024.35\", \"second\": \"1022.43\", \"sure\": 88}",
+   "cost_usd": 0.00161948,
+   "ms": 1414
+  },
+  "20546057": {
+   "raw": "{\"why\": \"Customer disputes an unauthorized hard inquiry by SYNCB/LOWES on the credit report, which is a furnisher-side reporting issue.\", \"label\": \"1022.43\", \"second\": \"none\", \"sure\": 40}",
+   "cost_usd": 0.0015906800000000001,
+   "ms": 4714
+  },
+  "20770597": {
+   "raw": "{\"why\": \"Customer applied for a credit card, the bank requires mailed documents, and the application is being ignored or left hanging.\", \"label\": \"1002.9\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.00141678,
+   "ms": 2770
+  },
+  "18933813": {
+   "raw": "{\"why\": \"Customer disputes USAA, the original creditor, reporting a wrong charged-off balance to credit bureaus after selling the debt.\", \"label\": \"1022.43\", \"second\": \"1006.38\", \"sure\": 80}",
+   "cost_usd": 0.0019845799999999997,
+   "ms": 3131
+  },
+  "21545390": {
+   "raw": "{\"why\": \"Customer disputes unauthorized credit card charge for undelivered hotel stay; issuer denied the billing dispute.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.00186798,
+   "ms": 3329
+  },
+  "19243043": {
+   "raw": "{\"why\": \"Reverse mortgage servicer claims unpaid property taxes and insurance, threatens foreclosure, and has not answered the documented dispute.\", \"label\": \"1024.35\", \"second\": \"none\", \"sure\": 75}",
+   "cost_usd": 0.00185368,
+   "ms": 3671
+  },
+  "21445969": {
+   "raw": "{\"why\": \"Paper check fraud on a business checking account; the examples list paper check fraud as none, and Reg E covers consumer accounts only.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 70}",
+   "cost_usd": 0.00163358,
+   "ms": 4060
+  },
+  "19797267": {
+   "raw": "{\"why\": \"Customer disputes 14 unauthorized debit card transactions totaling $150 on a bank account, and wants them reversed.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.00218398,
+   "ms": 3230
+  },
+  "19112923": {
+   "raw": "{\"why\": \"Customer disputes financed aligner charge for recalled, unusable product after Synchrony denied refund; goods not as agreed.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 55}",
+   "cost_usd": 0.0019105799999999998,
+   "ms": 4322
+  },
+  "21174625": {
+   "raw": "{\"why\": \"Disputed hotel charge on a card account, with interest and fees mentioned; the customer says it was unauthorized and cites Regulation Z billing rules.\", \"label\": \"1026.13\", \"second\": \"1005.11\", \"sure\": 80}",
+   "cost_usd": 0.00176388,
+   "ms": 3797
+  },
+  "21313542": {
+   "raw": "{\"why\": \"Dispute is about how a loan servicer applied auto-draft payments to interest versus principal. Account type unstated; likely personal, auto or student loan, not mortgage.\", \"label\": \"none\", \"second\": \"1024.35\", \"sure\": 55}",
+   "cost_usd": 0.0015326799999999998,
+   "ms": 3168
+  },
+  "19882690": {
+   "raw": "{\"why\": \"Mortgage loan transferred to a new servicer; customer asks where to send payment and how it will be applied, plus unresponsive servicers after a RESPA notice.\", \"label\": \"1024.35\", \"second\": \"none\", \"sure\": 82}",
+   "cost_usd": 0.0015789799999999998,
+   "ms": 3466
+  },
+  "21229685": {
+   "raw": "{\"why\": \"Mortgage servicer mishandled escrow shortage payments, analysis, and transfer reconciliation after citing prior Notices of Error under 1024.35.\", \"label\": \"1024.35\", \"second\": \"1022.43\", \"sure\": 96}",
+   "cost_usd": 0.00231428,
+   "ms": 1360
+  },
+  "21929393": {
+   "raw": "{\"why\": \"Customer disputes a student loan debt as identity theft, and a collection agency is pursuing it. The debt-validity dispute comes first.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 70}",
+   "cost_usd": 0.00160398,
+   "ms": 3059
+  },
+  "18608981": {
+   "raw": "{\"why\": \"Dispute is over a promotional bonus whose terms changed; no disputed electronic transfer or billing error.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 80}",
+   "cost_usd": 0.0014092800000000002,
+   "ms": 2561
+  },
+  "21887083": {
+   "raw": "{\"why\": \"Disputes over repeated merchant charges on a Navy Federal account, citing missing provisional credit and an inadequate investigation, match Reg E error resolution.\", \"label\": \"1005.11\", \"second\": \"1026.13\", \"sure\": 80}",
+   "cost_usd": 0.00176048,
+   "ms": 3055
+  },
+  "18879163": {
+   "raw": "{\"why\": \"Customer reports an unauthorized charge after losing a bank card and wants the fraud addressed and card closed. Debit card fraud on a deposit account.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.00202868,
+   "ms": 2482
+  },
+  "20143640": {
+   "raw": "{\"why\": \"Debt buyer LVNV disputes an unvalidated collection account, including its credit bureau reporting. Covered by the debt dispute rule.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 85}",
+   "cost_usd": 0.00136778,
+   "ms": 2888
+  },
+  "19689484": {
+   "raw": "{\"why\": \"Customer was scammed into sending money from a Cash App balance to a fake account, a transfer made because of a scam.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0016572800000000001,
+   "ms": 4656
+  },
+  "19758900": {
+   "raw": "{\"why\": \"Consumer disputes a collection agency's debt and requests validation under FDCPA; the collector is reporting it to bureaus.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 88}",
+   "cost_usd": 0.00160608,
+   "ms": 2808
+  },
+  "19883092": {
+   "raw": "{\"why\": \"Customer says the debt was paid, yet the collector NCB Management Services refuses to update it and is pursuing collection.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 75}",
+   "cost_usd": 0.0016430799999999999,
+   "ms": 3210
+  },
+  "19692563": {
+   "raw": "{\"why\": \"Customer wants money back for a card transaction the merchant declined but still debited from the Klarna-linked account. That is an erroneous electronic debit.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 75}",
+   "cost_usd": 0.00168848,
+   "ms": 3895
+  },
+  "18927294": {
+   "raw": "{\"why\": \"Mortgage servicer Chase overpaid property taxes from escrow and has not corrected the escrow or monthly payment amount.\", \"label\": \"1024.35\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0029073799999999998,
+   "ms": 4373
+  },
+  "21497502": {
+   "raw": "{\"why\": \"Customer disputes a duplicate flight charge on a Chase account; account type unstated, likely a debit card merchant dispute.\", \"label\": \"1005.11\", \"second\": \"1026.13\", \"sure\": 55}",
+   "cost_usd": 0.00175808,
+   "ms": 4090
+  },
+  "20127592": {
+   "raw": "{\"why\": \"Customer disputes a debt they say is not theirs; the company reported it to credit bureaus and kept it after a direct dispute, pointing to a furnisher.\", \"label\": \"1022.43\", \"second\": \"1006.38\", \"sure\": 55}",
+   "cost_usd": 0.00158088,
+   "ms": 4153
+  },
+  "21668727": {
+   "raw": "{\"why\": \"Customer disputes unauthorized credit card charges and missing refunds on a Goldman card statement, and wants the investigation evidence.\", \"label\": \"1026.13\", \"second\": \"1022.43\", \"sure\": 85}",
+   "cost_usd": 0.0018402800000000001,
+   "ms": 3285
+  },
+  "20206876": {
+   "raw": "{\"why\": \"Customer sent a $50 transfer from Chime due to a pet sale scam and wants the money back; a scam-induced transfer falls under Reg E.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 82}",
+   "cost_usd": 0.00170228,
+   "ms": 2902
+  },
+  "19878614": {
+   "raw": "{\"why\": \"Lender Greensky allegedly reports the wrong payment amounts to credit bureaus, which is a direct dispute about inaccurate furnishing.\", \"label\": \"1022.43\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0014295800000000002,
+   "ms": 4019
+  },
+  "18876677": {
+   "raw": "{\"why\": \"Customer wants the mortgage servicer to correct wrong late-payment credit reporting to bureaus; the reporting itself is the core problem.\", \"label\": \"1022.43\", \"second\": \"1024.35\", \"sure\": 70}",
+   "cost_usd": 0.00165218,
+   "ms": 2955
+  },
+  "18830275": {
+   "raw": "{\"why\": \"Main issue is a bank closing the account and debiting the balance; the customer wants closure documentation, which is account closing, not a disputed transfer.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 55}",
+   "cost_usd": 0.00186788,
+   "ms": 5124
+  },
+  "20122585": {
+   "raw": "{\"why\": \"Collector is pursuing a debt the customer says is not theirs and is not verified; the dispute is about the debt itself.\", \"label\": \"1006.38\", \"second\": \"none\", \"sure\": 88}",
+   "cost_usd": 0.0016176799999999998,
+   "ms": 2878
+  },
+  "19077959": {
+   "raw": "{\"why\": \"Disputed hotel charge on a credit card; the issuer's handling of the billing dispute, including the reopening refusal, is the core problem.\", \"label\": \"1026.13\", \"second\": \"1005.11\", \"sure\": 85}",
+   "cost_usd": 0.0018007799999999999,
+   "ms": 3823
+  },
+  "20094146": {
+   "raw": "{\"why\": \"Unauthorized transfers out of a PayPal digital wallet after the phone was stolen, plus a denied and mishandled dispute.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 92}",
+   "cost_usd": 0.00186048,
+   "ms": 3283
+  },
+  "18431053": {
+   "raw": "{\"why\": \"Customer wants money back after bank closed account and held deposited funds; no disputed electronic transfer, credit, collector or report.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 75}",
+   "cost_usd": 0.0015534799999999999,
+   "ms": 3485
+  },
+  "18406259": {
+   "raw": "{\"why\": \"Child support agency furnishing wrong arrears to bureaus; direct dispute of furnisher's inaccurate reporting, not a debt collector.\", \"label\": \"1022.43\", \"second\": \"1006.38\", \"sure\": 65}",
+   "cost_usd": 0.00186588,
+   "ms": 2900
+  },
+  "20188999": {
+   "raw": "{\"why\": \"Unauthorized Venmo card charges disputed as fraud; Venmo denied the dispute and refuses reimbursement.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.0015791800000000001,
+   "ms": 2919
+  },
+  "19271562": {
+   "raw": "{\"why\": \"Customer disputes a $190 credit card charge for medication order they cancelled; Barclays denied the disputes, so it's a card billing dispute.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 75}",
+   "cost_usd": 0.00147378,
+   "ms": 3817
+  },
+  "22848097": {
+   "raw": "{\"why\": \"Customer disputes a scam-induced debit transfer from a bank account; the bank denied the dispute. Fits the Reg E unauthorized/scam transfer category.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0013834799999999999,
+   "ms": 2898
+  },
+  "21704189": {
+   "raw": "{\"why\": \"Customer disputes unauthorized charges on a bank account and the bank refused to reopen the dispute. This is an EFT error dispute.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.00154468,
+   "ms": 3246
+  },
+  "22242995": {
+   "raw": "{\"why\": \"Disputes a $53 merchant charge as not as described and defective; account type unstated, so card billing error is most likely.\", \"label\": \"1026.13\", \"second\": \"1005.11\", \"sure\": 50}",
+   "cost_usd": 0.00315658,
+   "ms": 4490
+  },
+  "19731429": {
+   "raw": "{\"why\": \"Debit card fraud claim; customer disputes reversal of a provisional credit tied to an electronic transfer error investigation.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 75}",
+   "cost_usd": 0.00162148,
+   "ms": 2530
+  },
+  "20865376": {
+   "raw": "{\"why\": \"Customer admits the 30-day late payment was accurate and asks for a courtesy goodwill removal, not an error correction. No error or dispute procedure applies.\", \"label\": \"none\", \"second\": \"1022.43\", \"sure\": 75}",
+   "cost_usd": 0.0015526799999999999,
+   "ms": 2957
+  },
+  "20069276": {
+   "raw": "{\"why\": \"Consumer demands debt validation and disputes the collector's ownership and credit reporting of the debt; a collector is involved.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 90}",
+   "cost_usd": 0.0019828800000000002,
+   "ms": 2483
+  },
+  "19216919": {
+   "raw": "{\"why\": \"Customer disputes an unauthorized $210 charge on a Mastercard credit card statement and wants it removed; this is a credit card billing error.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 93}",
+   "cost_usd": 0.00306048,
+   "ms": 3340
+  },
+  "18794594": {
+   "raw": "{\"why\": \"Credit card refund was posted then reversed after a dispute, leaving a $50 balance; customer disputes the unexplained credit reversal on a closed card.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.00163378,
+   "ms": 3748
+  },
+  "18548033": {
+   "raw": "{\"why\": \"Customer says Chase keeps denying credit card applications despite good credit and income; this is a credit denial the customer objects to.\", \"label\": \"1002.9\", \"second\": \"none\", \"sure\": 93}",
+   "cost_usd": 0.0013529800000000002,
+   "ms": 2463
+  },
+  "19544067": {
+   "raw": "{\"why\": \"Main ask is correcting the servicer's inaccurate balance reported to credit bureaus during discharge processing.\", \"label\": \"1022.43\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.00197048,
+   "ms": 3913
+  },
+  "19003506": {
+   "raw": "{\"why\": \"Customer disputes charges on a Capital One account; a temporary credit was issued, then removed after the merchant-based denial. Finance-charge language suggests a credit card.\", \"label\": \"1026.13\", \"second\": \"1005.11\", \"sure\": 60}",
+   "cost_usd": 0.00209768,
+   "ms": 3229
+  },
+  "18962457": {
+   "raw": "{\"why\": \"Customer disputes unauthorized transactions from PayPal balance and debit card and says PayPal mishandled the investigation and refund.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.00310818,
+   "ms": 3465
+  },
+  "21242466": {
+   "raw": "{\"why\": \"Mortgage servicer refunded a $1000 payment and refuses to apply the debited funds to the loan, a servicing payment error.\", \"label\": \"1024.35\", \"second\": \"1005.11\", \"sure\": 75}",
+   "cost_usd": 0.00181278,
+   "ms": 3248
+  },
+  "19327648": {
+   "raw": "{\"why\": \"Repeated denials with the same identity-verification reason, called discriminatory; if this is a credit application, adverse action reasons apply. Account type unclear.\", \"label\": \"1002.9\", \"second\": \"none\", \"sure\": 45}",
+   "cost_usd": 0.0013895799999999999,
+   "ms": 3401
+  },
+  "18569918": {
+   "raw": "{\"why\": \"Customer says funds vanished from BofA checking, savings and credit accounts and credits disappeared, a disputed money movement problem on deposit accounts.\", \"label\": \"1005.11\", \"second\": \"1026.13\", \"sure\": 45}",
+   "cost_usd": 0.00178998,
+   "ms": 3934
+  },
+  "18653603": {
+   "raw": "{\"why\": \"Recurring charges continue on an inactive account, and the customer disputes them and wants a refund. Account type is unstated.\", \"label\": \"1026.13\", \"second\": \"1005.11\", \"sure\": 45}",
+   "cost_usd": 0.00159398,
+   "ms": 5103
+  },
+  "20191299": {
+   "raw": "{\"why\": \"Customer disputes unauthorized charges on an American Express credit card and wants them removed, which is a credit card billing error.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 88}",
+   "cost_usd": 0.0016760800000000001,
+   "ms": 2885
+  },
+  "19957788": {
+   "raw": "{\"why\": \"Customer disputes unauthorized debit card purchases after a lost card and says the bank denied the claim.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 93}",
+   "cost_usd": 0.00148088,
+   "ms": 2853
+  },
+  "21234913": {
+   "raw": "{\"why\": \"PayPal account deactivated and funds held; no specific disputed transfer is described. Account closure and holds are not an EFT error.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 70}",
+   "cost_usd": 0.0015239799999999999,
+   "ms": 3708
+  },
+  "19654733": {
+   "raw": "{\"why\": \"Customer disputes an unauthorized subscription renewal charge to a Novo bank account, likely a debit card or ACH transaction the bank refused to reverse.\", \"label\": \"1005.11\", \"second\": \"1026.13\", \"sure\": 75}",
+   "cost_usd": 0.00162258,
+   "ms": 3137
+  },
+  "21221096": {
+   "raw": "{\"why\": \"Debt buyer contacted a third party about the debt, but the customer does not dispute the debt itself. Third-party contact with no debt dispute is outside the listed procedures.\", \"label\": \"none\", \"second\": \"1006.38\", \"sure\": 70}",
+   "cost_usd": 0.0014911800000000002,
+   "ms": 3106
+  },
+  "22964068": {
+   "raw": "{\"why\": \"Customer says a $420 debt from an unknown original creditor is not theirs due to identity theft, so a collector is likely pursuing a disputed debt.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 55}",
+   "cost_usd": 0.0014525799999999998,
+   "ms": 3758
+  },
+  "18444975": {
+   "raw": "{\"why\": \"Customer disputes an unexplained outflow of $100 from her Chime deposit account that she did not authorize; an unauthorized electronic debit.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 55}",
+   "cost_usd": 0.0014991800000000001,
+   "ms": 3793
+  },
+  "21276443": {
+   "raw": "{\"why\": \"Citi card charge for a defective desk from a bankrupt merchant; goods not as agreed, and the card issuer denied the chargeback.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.0019018799999999999,
+   "ms": 3750
+  },
+  "21487677": {
+   "raw": "{\"why\": \"Credit card application repeatedly failed identity verification and went unanswered; customer wants the application resolved and the reason given.\", \"label\": \"1002.9\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.00156718,
+   "ms": 3503
+  },
+  "18639347": {
+   "raw": "{\"why\": \"Customer disputes store credit card charges and uncredited returns; bank refused to investigate, and deferred interest rose.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 80}",
+   "cost_usd": 0.00219858,
+   "ms": 3268
+  },
+  "20222593": {
+   "raw": "{\"why\": \"Customer disputes a $13 credit card balance that does not match posted transactions, an arithmetic or posting error on a revolving account.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 88}",
+   "cost_usd": 0.0017352799999999999,
+   "ms": 3256
+  },
+  "19011812": {
+   "raw": "{\"why\": \"Customer disputes a Capital One card charge for a paid program with refund denied, claiming services were not as agreed.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 65}",
+   "cost_usd": 0.00257748,
+   "ms": 3606
+  },
+  "19999599": {
+   "raw": "{\"why\": \"Dispute is about deposit account terms, bundling and a forced checking requirement, not an electronic transfer error or credit billing issue.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 90}",
+   "cost_usd": 0.00161028,
+   "ms": 3778
+  },
+  "21385041": {
+   "raw": "{\"why\": \"Home equity loan servicing transfer; borrower can't tell who to pay and servicer ignores emails, a mortgage-servicing failure.\", \"label\": \"1024.35\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.00156868,
+   "ms": 3283
+  },
+  "22344260": {
+   "raw": "{\"why\": \"Customer applied for a Citi credit card, was denied, and wants the reason and clarification on the decision.\", \"label\": \"1002.9\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.00151048,
+   "ms": 3275
+  },
+  "18441218": {
+   "raw": "{\"why\": \"Customer disputes the income relied on for credit approval or limit and wants the underwriting reason and verification, which is a credit decision objection.\", \"label\": \"1002.9\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.00184228,
+   "ms": 4009
+  },
+  "21633535": {
+   "raw": "{\"why\": \"Card opened by identity theft at a former address, reported to Citi and bureaus; main fix is removing the fraudulent account from credit reports.\", \"label\": \"1022.43\", \"second\": \"1026.13\", \"sure\": 60}",
+   "cost_usd": 0.00152668,
+   "ms": 4052
+  },
+  "21401777": {
+   "raw": "{\"why\": \"Disputed $15,000 charge on a personal Amex credit card, claimed not authorized at that price; billing error dispute, denied by issuer.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 88}",
+   "cost_usd": 0.0016810800000000002,
+   "ms": 3088
+  },
+  "19945174": {
+   "raw": "{\"why\": \"Customer disputes a collection account's balance and demands debt validation (lease, ledger, assignment) from the collector reporting it.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 72}",
+   "cost_usd": 0.0017245799999999999,
+   "ms": 3771
+  },
+  "19076822": {
+   "raw": "{\"why\": \"Customer disputes a credit card denial and wants the adverse action reasons and reconsideration; the issuer now claims no record exists.\", \"label\": \"1002.9\", \"second\": \"1022.43\", \"sure\": 90}",
+   "cost_usd": 0.00339318,
+   "ms": 3416
+  },
+  "21488418": {
+   "raw": "{\"why\": \"Mortgage servicer's PMI termination and PMI charges are disputed, plus access to payment history; a servicing error matter.\", \"label\": \"1024.35\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0018093800000000002,
+   "ms": 2724
+  },
+  "19962271": {
+   "raw": "{\"why\": \"Customer disputes unauthorized debits from a bank account and the claim was denied; the business-account status may limit Reg E coverage.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 55}",
+   "cost_usd": 0.0015733799999999999,
+   "ms": 4424
+  },
+  "20068984": {
+   "raw": "{\"why\": \"Customer disputes Wells Fargo's handling and denial of a deposit made at an ATM, an electronic transfer error with an inadequate investigation.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 70}",
+   "cost_usd": 0.00204888,
+   "ms": 3610
+  },
+  "21244906": {
+   "raw": "{\"why\": \"Customer disputes unauthorized debits from a Current Bank deposit account and says the bank mishandled the dispute, which is an EFT error.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 90}",
+   "cost_usd": 0.00225048,
+   "ms": 3183
+  },
+  "19579193": {
+   "raw": "{\"why\": \"Customer disputes a lender's late-payment reporting to credit bureaus as inaccurate and unverified. That is a direct dispute about a furnisher's wrong information.\", \"label\": \"1022.43\", \"second\": \"none\", \"sure\": 75}",
+   "cost_usd": 0.0017663800000000001,
+   "ms": 3967
+  },
+  "20757032": {
+   "raw": "{\"why\": \"Customer disputes a $320 card charge as unauthorized or not as agreed, and the bank denied it. Card details were given, so likely a credit card.\", \"label\": \"1026.13\", \"second\": \"1005.11\", \"sure\": 60}",
+   "cost_usd": 0.0019211799999999998,
+   "ms": 4068
+  },
+  "19528295": {
+   "raw": "{\"why\": \"Consumer disputes an unverified debt after requesting validation; a collection agency is pursuing it and reporting it to bureaus.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 82}",
+   "cost_usd": 0.00184238,
+   "ms": 3408
+  },
+  "20206618": {
+   "raw": "{\"why\": \"Complaint concerns deposit account interest rates and promotional terms, not an EFT error, card billing error, credit denial, debt dispute, credit report or mortgage issue.\", \"label\": \"none\", \"second\": \"1002.9\", \"sure\": 85}",
+   "cost_usd": 0.00240118,
+   "ms": 3534
+  },
+  "20200801": {
+   "raw": "{\"why\": \"LVNV Funding is a debt buyer, and the narrative disputes an amount owed on a collected debt. Text is sparse.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 60}",
+   "cost_usd": 0.0014405800000000001,
+   "ms": 3690
+  },
+  "21502425": {
+   "raw": "{\"why\": \"Account restricted for identity verification and crypto purchases declined; no disputed electronic transfer, credit charge, collector, or credit report error.\", \"label\": \"none\", \"second\": \"1005.11\", \"sure\": 75}",
+   "cost_usd": 0.00150738,
+   "ms": 3329
+  },
+  "21160375": {
+   "raw": "{\"why\": \"Debt collector disputes validity of debt, requests validation, and continues collecting and reporting it to bureaus.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 92}",
+   "cost_usd": 0.00173508,
+   "ms": 3188
+  },
+  "21786645": {
+   "raw": "{\"why\": \"Customer disputes a collection debt on an account they say is fraudulent, and wants Waypoint to recall it and remove it from reporting.\", \"label\": \"1006.38\", \"second\": \"1022.43\", \"sure\": 80}",
+   "cost_usd": 0.0014909800000000003,
+   "ms": 3002
+  },
+  "20081374": {
+   "raw": "{\"why\": \"Disputes an unauthorized ATM withdrawal from a checking account, which is an electronic fund transfer error claim.\", \"label\": \"1005.11\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.0016540799999999998,
+   "ms": 3652
+  },
+  "21253051": {
+   "raw": "{\"why\": \"Customer disputes an unauthorized $680 charge on a credit card statement and the issuer reversed then reinstated it.\", \"label\": \"1026.13\", \"second\": \"1022.43\", \"sure\": 92}",
+   "cost_usd": 0.0016382799999999998,
+   "ms": 3858
+  },
+  "21303428": {
+   "raw": "{\"why\": \"Customer disputed a duplicated credit card tradeline that the issuer reports to bureaus; the furnisher closed the direct dispute without correction.\", \"label\": \"1022.43\", \"second\": \"none\", \"sure\": 85}",
+   "cost_usd": 0.00174498,
+   "ms": 3366
+  },
+  "19136964": {
+   "raw": "{\"why\": \"Customer seeks a promised annual-fee refund on a credit card that was never credited; this fits an uncredited refund on a revolving account.\", \"label\": \"1026.13\", \"second\": \"none\", \"sure\": 60}",
+   "cost_usd": 0.00167248,
+   "ms": 3672
+  }
+ }
+}

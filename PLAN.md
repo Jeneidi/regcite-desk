@@ -122,3 +122,58 @@ It ran once, on December 29 and 30, 2026. Nothing about version 2 has changed si
 | Beat it on the second reader's labels too, interval above zero | 89.2% against 83.2%: 6.0 points, 0.8 to 11.2 | Yes |
 
 The gain is larger than the 3 to 7 points expected.
+
+# Plan for version 3
+
+Written and committed before the third final test was labelled or answered.
+
+## Why version 2 was not good enough
+
+An independent check added the rival that was missing: one plain prompt to the same model, made from the project's own labelling guide. On 600 of the 750 cases it got 91.5% and version 2 got 89.8%. So version 2's design, facts first and then a code table, did not raise accuracy. The gain over version 1 came from better written instructions. The site and README said otherwise. That was wrong and has been removed.
+
+The second final test has now been used for that comparison and for the work below, so it is spent.
+
+## What was tried on the 1,850 older labelled cases
+
+| Idea | Result on cases not used to fit it |
+|---|---|
+| Learned mix of plain prompt, facts and word models | 5 more right of 691 at best. No real gain |
+| A longer guide with common mistakes, facts first | 266 of 300, plain prompt 270. No gain |
+| A referee call when the plain prompt and version 2 disagree | 46 of 79, plain prompt 44. No gain. More thinking did not help |
+| Mixing two or three separate reads | no clear gain over the best single read |
+| Showing the six most similar decided complaints | 275 of 300, plain prompt with a stated chance 268 |
+| Asking the model how sure it is | sorts right from wrong well |
+| Asking the customer which kind of account it is when that is the open point | fixes 6 answers of 19 asked and breaks none |
+
+About half of the plain prompt's mistakes are cases the first reader called close, and a quarter are payment disputes that never say which kind of account it is. No reader of the narrative can fix the second kind. A question can.
+
+## Version 3, frozen here
+
+One call to Claude Haiku 5.5. It sees the guide and the six most similar decided complaints received before this one. It returns a section, a paragraph, the next best section, copied words and how sure it is. Code then picks one of three routes:
+
+1. **File** when it is at least 60% sure and the copied words are in the complaint.
+2. **Ask** one question, credit card or bank account, when the first two answers are 1005.11 and 1026.13.
+3. **Person** otherwise, with both candidates shown.
+
+Version 2's code table and account word model are not part of it.
+
+On the 450 older cases it was tried on, it files 90% including answered questions, 96.3% of them right. The plain prompt with its own stated chance and the same question gets 92.9% on the same share. 300 of those 450 were used to choose the prompt. On the other 150, never used for a choice before, the filed share was 94.6% right against 92.3%, too few cases to tell.
+
+## Third final test
+
+- **Cases.** 600 core and 160 extra complaints from March to June 2026, drawn by script into `data/final3_cases.json`. None was used before or is a near copy of an earlier case, another case in this test or a training complaint. Nobody has opened them.
+- **First reader.** Claude Sonnet 5.6, same guide, separate calls. **Second reader.** Claude Sonnet 5.6 on 200 random core cases with the official rule text and no guide.
+- **The customer's answer to the question** is the product they picked on the complaint form. Debt collection and other products count as no answer, and the case goes to a person.
+- **Rivals on the same cases.** The plain prompt (`data/PLAIN_PROMPT.md`), which also states how sure it is and may ask the same question by the same rule. Version 2. The six-rule word model. Version 3 without the decided complaints.
+
+**Primary measure:** the share right among the complaints the desk files without a person. Each rival files the same number of complaints, its surest ones.
+
+What counts as a win:
+
+1. Version 3 files at least 80% of all complaints, and at least 95% of those are right.
+2. It beats the plain prompt with the same question at the same share, and the paired 95% interval stays above zero.
+3. It beats version 2 at the same share, interval above zero.
+
+Also reported, win or lose: accuracy when every complaint must be answered from the narrative alone, the customer's own categories, and the second reader's labels.
+
+Everything runs once, after both readers' labels are committed. Extra spend cap for this round: $20 at list price, about $4 of it used on the older cases.
