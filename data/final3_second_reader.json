@@ -1,0 +1,1002 @@
+{
+ "21613670": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer reports unauthorized Cash App transfers and a denied dispute, seeking investigation and reimbursement under electronic fund transfer error resolution."
+ },
+ "21103291": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Consumer disputes PayPal's denial of unauthorized electronic transfers after a remote-access account takeover and seeks reinvestigation and investigative records."
+ },
+ "22179043": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Stolen phone used for unauthorized electronic transfers from checking account; bank denying part of the Regulation E claim."
+ },
+ "21060119": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Complaint concerns an account freeze, closure and withheld funds after a wire transfer; none of these sections covers account restrictions or releasing balances."
+ },
+ "20009123": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes debit card charges they say they never made or authorized, which is an unauthorized electronic fund transfer."
+ },
+ "21838951": {
+  "label": "none",
+  "paragraph": "",
+  "why": "The dispute is about a deposit account paying less than the advertised interest rate. None of these sections covers deposit rate advertising or interest paid."
+ },
+ "22189956": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Credit card charge the customer says they did not make, re-billed after investigation; this is an unauthorized credit extension billing error."
+ },
+ "19944844": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Complaint concerns a debt collector disclosing debt information to a third party. None of the listed sections, including 1006.38 on disputes, covers this."
+ },
+ "21665520": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes unauthorized card purchases and transfers from a checking/savings account after a hack; wants them blocked and properly investigated."
+ },
+ "21190284": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(iv)",
+  "why": "Customer disputes how the checking balance was calculated after a transfer and subsequent deductions, alleging a discrepancy, which is a possible bookkeeping error."
+ },
+ "21127799": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes unauthorized debit card transfers after phishing, and wants the denied claim reinvestigated and refunded under Regulation E."
+ },
+ "19894954": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes unauthorized card and Cash App transactions from a deposit account and seeks a proper error investigation."
+ },
+ "21625196": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Unrequested card and possible account opened in their name; no transfer, billing, credit report, debt or mortgage issue. Unsolicited issuance rules aren't listed."
+ },
+ "21433448": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Checking account debit dispute over services not rendered. Regulation E errors exclude merchant service disputes, and Regulation Z billing errors apply only to credit."
+ },
+ "20814606": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Complaint concerns a dispute filed without the customer's knowledge while jailed; no charge, billing error, reporting, or debt collection problem is described clearly enough."
+ },
+ "21187354": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Credit union's setoff of child support funds against charged-off card debt; none of the six sections covers offsets or protected funds."
+ },
+ "21726935": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Customer seeks reconsideration of a card closure after returned payments. No billing or reporting error is disputed, and adverse-action notice rules don't address reinstatement."
+ },
+ "21221841": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over a returned purchase the issuer refused to reverse; Regulation Z billing error covering goods not accepted by the consumer."
+ },
+ "21098549": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)",
+  "why": "Cash App electronic payment dispute left unresolved; customer wants the investigation completed and a refund. The specific error type isn't stated."
+ },
+ "23047362": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes a denied claim for a $3,500 transfer from a deposit account that they say an unregistered user initiated without authorization."
+ },
+ "21271915": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Complaint concerns rude, belittling collector conduct and a refused payment arrangement; no written dispute or verification request, so none of these sections applies."
+ },
+ "21833419": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over flight tickets never delivered due to airline bankruptcy; bank refused to file it, fitting non-delivery billing error."
+ },
+ "20860562": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Customer wants a credit card billing dispute reopened for merchandise marked delivered but stolen before receipt, which concerns goods not delivered as agreed."
+ },
+ "22402552": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(4)",
+  "why": "Credit card billing dispute: merchant's promised refund for a returned purchase has not been credited to the account."
+ },
+ "21231363": {
+  "label": "1024.35",
+  "paragraph": "",
+  "why": "Mortgage servicing complaint: unauthorized loss mitigation status blocked a payment, plus misapplied payment and fees, all servicer errors."
+ },
+ "20185102": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes numerous unauthorized charges on a checking/spend account and seeks provisional credit, return of funds, and follow-up."
+ },
+ "20976022": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Debit charges to a checking account, disputed as not authorized before training began, with provisional credit reversed and a further debit taken."
+ },
+ "21470147": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes unauthorized card charges on a checking account and wants the money refunded."
+ },
+ "20703023": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Money was allegedly transferred out of the account without authorization; the inaccurate credit report amount is a significant secondary issue under 1022.43."
+ },
+ "21251176": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over a provider's overcharge above the agreed insurance rate; customer wants the card issuer to credit the overbilled amount."
+ },
+ "20790310": {
+  "label": "1022.43",
+  "paragraph": "",
+  "why": "The concern is a collector-reported debt on the customer's credit report; no written validation-period dispute is mentioned, so furnisher dispute rules fit best."
+ },
+ "21219504": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes unauthorized telephone debit card charges on a checking account and requests investigation and reversal."
+ },
+ "21178389": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Solar loan company; customer wants transfer or reduced payoff and relief despite a missed bankruptcy claim deadline. No listed section covers this."
+ },
+ "20040099": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Business credit card: Regulation Z billing-error rules exclude business-purpose credit, Regulation E excludes credit cards, and no other section fits unauthorized charges."
+ },
+ "21833522": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)",
+  "why": "Debit card dispute with reversed provisional credit falls under Regulation E, though merchant quality complaints match no listed error type."
+ },
+ "22797171": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Disputes an unauthorized debit card purchase on a checking account and wants the denied fraud claim reinvestigated, which is electronic fund transfer error resolution."
+ },
+ "22291707": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card billing dispute over plumbing service allegedly not delivered as agreed; customer wants the issuer's reversal of the $800 credit corrected."
+ },
+ "20775896": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Disputes a BNPL charge for career services not delivered as agreed and seeks reversal; this fits Regulation Z billing error for undelivered services."
+ },
+ "20188173": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)",
+  "why": "Disputed debit charge on a checking account with no provisional credit points to Regulation E error resolution; the error type isn't stated."
+ },
+ "21244910": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer wants denied claims for unauthorized electronic charges on a checking account properly investigated and reimbursed, which is Regulation E error resolution."
+ },
+ "20685000": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Credit card charges the customer says are unauthorized, from identity theft, with disputes investigated and provisional credits reversed."
+ },
+ "21065680": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(4)",
+  "why": "Credit card dispute over a confirmed merchant refund never credited to the account, a billing error concerning failure to credit properly."
+ },
+ "20884064": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Customer disputes a collection debt for cancelled internet service with the debt collector; 1006.38 governs collector handling of disputes, though calls weren't written."
+ },
+ "21560272": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes unauthorized Lotto.com debit card transactions and reversed provisional credits on a checking account, an electronic fund transfer error."
+ },
+ "20419718": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Consumer requests debt validation under the FDCPA and asks that collection pause until verified; credit reporting removal depends on that validation."
+ },
+ "21613246": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card charge disputed because the part was never delivered and service not provided; customer wants the billing dispute reinvestigated and reversed."
+ },
+ "20687602": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over an undelivered product, denied as untimely. 1026.12(c) isn't listed; 1026.13 is the closest, covering nondelivery billing disputes."
+ },
+ "21313509": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(5)",
+  "why": "Main request is refunding an allegedly duplicate $4,300 rent charge on a Wells Fargo credit card, plus interest: a credit card billing error."
+ },
+ "21070766": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes an unauthorized electronic transfer from their account that the bank denied, invoking Regulation E."
+ },
+ "21202906": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer seeks reversal of unauthorized P2P transfers made from a stolen phone, after Chime denied disputes. This is a Regulation E error."
+ },
+ "21116138": {
+  "label": "1002.9",
+  "paragraph": "",
+  "why": "Customer wants specific reasons for the account closure and repeated credit application denials, which adverse action notice rules govern."
+ },
+ "20888269": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)",
+  "why": "Customer wants a refund of an electronic transfer they made themselves to a scam contractor; Regulation E error resolution applies, though no listed error clearly fits."
+ },
+ "21085908": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Complaint targets ChexSystems' consumer-reporting duties (reinvestigation, permissible purpose, file disclosure). None of the sections governs consumer reporting agencies; 1022.43 covers furnishers only."
+ },
+ "20287533": {
+  "label": "1022.43",
+  "paragraph": "",
+  "why": "Customer disputes a Barclays account on their credit report and wants it verified or deleted; this concerns furnished credit information and account liability."
+ },
+ "21609098": {
+  "label": "1002.9",
+  "paragraph": "",
+  "why": "Main request is reopening a closed card; creditor's action on an existing account, alleged missing closure letter and unfair treatment point to adverse action notice."
+ },
+ "20324291": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Dispute concerns tax backup withholding on CD interest and non-resident alien classification; none of these sections covers tax withholding."
+ },
+ "21641463": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Debit-account dispute over a merchant's undelivered services. Regulation E errors don't cover this, and Regulation Z billing errors apply only to credit accounts."
+ },
+ "19986719": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Unauthorized credit card charges reported; reflection of credit extensions not made to the consumer or anyone authorized is a billing error."
+ },
+ "21175538": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Scam-induced transfer from the account; customer disputes Chime's investigation. EFT error resolution applies, though customer-initiated transfers may not qualify as unauthorized."
+ },
+ "22294644": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Disputed credit card charge the customer says they never made, rebilled on the statement after being removed; an unauthorized extension of credit."
+ },
+ "21389781": {
+  "label": "1022.43",
+  "paragraph": "",
+  "why": "Main request is deleting collection accounts from the credit report; the customer disputes liability and says the furnisher never properly investigated or verified."
+ },
+ "21680350": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card (open-end) dispute over unauthorized credit insurance charges, deferred interest and resulting balance; insurance was a service the consumer never accepted."
+ },
+ "19934868": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Complaint concerns a debt collector allegedly continuing collection and credit reporting despite a written validation dispute, which falls under debt collector dispute-response rules."
+ },
+ "20704334": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card charge disputed with issuer; consumer says purchase was unintended, cancelled same day and never used, so not accepted."
+ },
+ "20825239": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer seeks reinvestigation and reimbursement of electronic transfers induced by an impersonation scam, claimed unauthorized under Regulation E."
+ },
+ "21230546": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(ii)",
+  "why": "A $110 direct deposit never showed in the account and remains unpaid after closure, pointing to an incorrect electronic transfer to the consumer's account."
+ },
+ "22573146": {
+  "label": "1022.43",
+  "paragraph": "",
+  "why": "Main grievance is inaccurate furnished balance and closure status. 1022.43 addresses furnisher investigations, though its text covers direct disputes, not bureau-routed ones."
+ },
+ "20302400": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer seeks reimbursement and reinvestigation of denied claim for unauthorized debit card transactions after card and phone theft."
+ },
+ "22596227": {
+  "label": "none",
+  "paragraph": "",
+  "why": "The complaint targets TransUnion, a consumer reporting agency, over reporting accuracy. These debt collector and furnisher dispute rules don't govern a reporting agency's handling."
+ },
+ "20924574": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card billing dispute over nondelivered goods; customer wants Citibank to complete the investigation and issue a written determination."
+ },
+ "21858056": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer wants reimbursement of electronic transfers, including a $500 the scammer allegedly sent after gaining account access; dispute was denied."
+ },
+ "20250895": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(vii)",
+  "why": "Prepaid account holder's first requested fix is details of an alleged card transaction, a request for clarification about an electronic transfer; the lock itself isn't covered."
+ },
+ "21619284": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(4)",
+  "why": "Promised write-off, a credit to the account, hasn't been applied; balance and upcoming payment still show on a credit product."
+ },
+ "21878107": {
+  "label": "1022.43",
+  "paragraph": "",
+  "why": "Customer wants the furnisher to investigate the disputed debt's validity and balance, and remove it from credit reports if unproven."
+ },
+ "21136257": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Main requests concern permanent account limitation and held funds, which none of these sections covers; no unauthorized or incorrect transfer is the focus."
+ },
+ "20288005": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Customer disputes unauthorized ticket charges on a credit card statement and the issuer's finding of liability; this is a credit card billing error."
+ },
+ "21716846": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(4)",
+  "why": "Credit card payment cleared the bank but was not properly credited; balance re-added despite proof. This is a billing error for failure to credit."
+ },
+ "22697957": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Main request is releasing funds from a restricted deposit account. No listed section covers account freezes, and no electronic transfer error is clearly alleged."
+ },
+ "21776601": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Complaint targets a law firm's trustee representation and foreclosure compliance claims; no servicer error notice, debt validation dispute, or other listed rule covers it."
+ },
+ "20769617": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Unreturned funds from fraudulent activity on a checking account point to unauthorized electronic fund transfer error resolution."
+ },
+ "20369820": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Credit card scam under fraud investigation; Regulation Z billing error rules cover disputed charges not made by an authorized user."
+ },
+ "19966373": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Authorized checking debit for undelivered propane; 1005.11 error types exclude non-delivery, and 1026.13 applies only to open-end credit."
+ },
+ "21901290": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Consumer says a debt collector failed to verify a disputed debt after written requests; credit report removal is sought because of that non-response."
+ },
+ "21755411": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Consumer seeks verification of a debt from a collection agency and gets no response; debt collector dispute and verification rules apply."
+ },
+ "20528906": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Customer disputes a credit card charge for services allegedly never delivered and wants the billing dispute reopened and reinvestigated."
+ },
+ "20357642": {
+  "label": "1024.35",
+  "paragraph": "",
+  "why": "Mortgage servicer allegedly forced escrow, made duplicate tax payments, misapplied a refund and accelerated toward foreclosure; these are servicing errors."
+ },
+ "21644075": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Credit card charge the customer says was unauthorized; they want reinvestigation and removal, which is a billing error under Regulation Z."
+ },
+ "20758720": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card charge disputed for a dog delivered sick and later returned; goods not accepted or not as agreed is a billing error."
+ },
+ "21171363": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "A debt collector is pursuing gym charges the consumer says are not owed after cancellation, which is a debt dispute."
+ },
+ "21271325": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(iv)",
+  "why": "About $200 vanished from checking with no listed transaction; customer wants it investigated, suggesting a bookkeeping or account-record error under Regulation E."
+ },
+ "22318132": {
+  "label": "1002.9",
+  "paragraph": "",
+  "why": "Customer seeks specific reasons for Citi closing an existing credit card account, which is adverse action requiring notice and a statement of reasons."
+ },
+ "21253879": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Complaint concerns a malfunctioning debit card and compensation for lost time; no listed error, such as an incorrect or unauthorized transfer, is alleged."
+ },
+ "21842647": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Unauthorized debit card transactions from a stolen card, denied as authorized; this is an electronic fund transfer error."
+ },
+ "21137941": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Consumer disputes the debt and demands validation from a debt collector, asking collection to stop until verification is provided."
+ },
+ "21897304": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Disputes KeyBank's denial of an unauthorized $53 transaction, apparently at an ATM, and its refusal to provide investigation documents under Regulation E."
+ },
+ "20616564": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Unauthorized transfer from a Cash App account, with complaint of no provisional credit or timely investigation; this is Regulation E error resolution."
+ },
+ "22323192": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes a charge taken from their checking account that shouldn't have been, and the bank refuses to pursue it."
+ },
+ "21387184": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Complaint concerns delayed return of funds after the bank closed the account; no transfer error, billing error, or other listed rule covers this."
+ },
+ "20081237": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card charge for books never delivered; the customer wants the billing dispute re-evaluated and refunded."
+ },
+ "21635284": {
+  "label": "1024.35",
+  "paragraph": "",
+  "why": "Servicer allegedly failed to set up accepted forbearance, leading to foreclosure; this is a mortgage servicing error under Regulation X."
+ },
+ "20366145": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(ii)",
+  "why": "Customer says a merchant refund was never credited to their Cash App account, a missing or incorrect electronic transfer under Regulation E."
+ },
+ "21537035": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Wire recall from a business account; Regulation E excludes wire transfers and covers only consumer accounts. No other listed section applies."
+ },
+ "21435839": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over a scooter allegedly misrepresented and defective, so not delivered as agreed; customer wants the $840 credit restored."
+ },
+ "21072249": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Customer reports phishing emails; no charge appeared on the account or statement, so there is no billing error or transfer error to resolve."
+ },
+ "19971446": {
+  "label": "none",
+  "paragraph": "",
+  "why": "The narrative only reports tax refunds being taken and delivered to a U.S. Attorney; it states no written dispute, verification request, or other covered issue."
+ },
+ "20078705": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Recurring unwanted credit card charges from a merchant; customer wants a formal dispute and reversal, a billing error for unauthorized credit extensions."
+ },
+ "20408503": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes an unauthorized $150 card withdrawal from their account and a denied dispute, seeking reinvestigation and refund."
+ },
+ "21961582": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card purchase not delivered as agreed; customer wants a refund, matching the billing error for undelivered goods."
+ },
+ "19923683": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)",
+  "why": "Debit card, so Regulation E rather than credit billing rules. A pending authorization hold on a canceled order fits no listed error type cleanly."
+ },
+ "20498497": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Customer disputes responsibility for a charge from a purchase they say was fraudulent, on a product reported as a credit card, now accruing interest."
+ },
+ "20356180": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes unauthorized ACH withdrawals from a checking account, denied fraud claim; this is an unauthorized electronic fund transfer error."
+ },
+ "21714011": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Main complaint is compensation for harm from an unprocessed payment and delayed account verification; no identified electronic transfer error or other listed rule subject."
+ },
+ "20820771": {
+  "label": "1024.35",
+  "paragraph": "",
+  "why": "Mortgage servicing complaint over loss mitigation handling, foreclosure referral and fees; borrower filed a notice of error, covered by servicer error resolution."
+ },
+ "22069774": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer asserts an unauthorized electronic fund transfer from a checking account after an impersonator gained remote access through screen-sharing."
+ },
+ "20136746": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Consumer disputes a debt collector's claim, challenging ownership, documentation and existence of the debt; collector dispute-response rules apply first."
+ },
+ "20583470": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Credit card charges for gift cards made without authorization through a compromised account; customer wants denied disputes reviewed and refunded."
+ },
+ "21385633": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Credit card charge the customer calls fraudulent posted despite a promised card lock; this is an unauthorized extension of credit billing error."
+ },
+ "21715506": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over returned purchases where only partial credit was given; this is a billing error involving property not accepted."
+ },
+ "22400803": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes a denied claim for fraudulent debit card transactions, which are unauthorized electronic fund transfers from a checking account."
+ },
+ "21110207": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Impersonation scam led to unauthorized electronic withdrawals from the customer's deposit accounts, including overdraft transfers; customer disputes these transfers."
+ },
+ "22224872": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card charge disputed because the ordered trading cards were never delivered; claim was rejected and the customer wants the charge reversed."
+ },
+ "20684485": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over a hairstyling service not delivered as agreed, which the bank denied; this is a billing error claim."
+ },
+ "21695476": {
+  "label": "1022.43",
+  "paragraph": "",
+  "why": "Customer mainly wants the bank to investigate and remove negative reporting about a closed account, a furnisher direct dispute involving alleged fraud."
+ },
+ "20415914": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Nonprofit's merchant account debited for card network assessments. Regulation E covers consumer accounts only, and no other listed section applies."
+ },
+ "21310458": {
+  "label": "1002.9",
+  "paragraph": "",
+  "why": "Card account closed without the promised explanation; closure of an existing account is potential adverse action requiring notice and reasons, though the rule doesn't require reopening."
+ },
+ "21556762": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(iv)",
+  "why": "Customer disputes the negative balance shown on a checking account after overdraft use; closest fit is a bank bookkeeping error, though no specific transfer is identified."
+ },
+ "19900863": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Consumer disputes a collector's debt, says no validation notice arrived, and seeks verification, with credit report removal if unverified."
+ },
+ "21836742": {
+  "label": "1022.43",
+  "paragraph": "",
+  "why": "Identity theft: an account opened in the consumer's name, apparently seen on a credit report, disputes liability. Furnisher direct-dispute investigation covers this."
+ },
+ "21750656": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer seeks reimbursement for unauthorized ACH debits from a checking account, which is an unauthorized electronic fund transfer error."
+ },
+ "19946367": {
+  "label": "1022.43",
+  "paragraph": "",
+  "why": "Customer disputes liability for a charged-off account due to identity theft and wants the furnisher's credit reporting investigated and removed."
+ },
+ "20415862": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Denied a deposit account, not credit, so ECOA notice rules don't apply; FCRA adverse action disclosure isn't among the listed sections."
+ },
+ "20758914": {
+  "label": "1022.43",
+  "paragraph": "",
+  "why": "Customer disputes liability for an allegedly identity-theft account that American Express furnishes to credit bureaus and seeks removal of that reporting."
+ },
+ "23018885": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(v)",
+  "why": "ATM dispensed $20 but debited $5,000; customer seeks reimbursement for receiving an incorrect amount from an electronic terminal."
+ },
+ "21558212": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Customer wants the denied card dispute over repair services not completed as agreed reopened; this is a billing error for services not delivered as agreed."
+ },
+ "20276616": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card charge disputed because the hotel billed a higher nightly rate than agreed; the customer wants the excess reversed as a billing error."
+ },
+ "21280592": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Customer wants a fraudulent card application cancelled. No statement, transfer, debt collection, adverse action or credit report entry is at issue."
+ },
+ "20082619": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(ii)",
+  "why": "Seller contests PayPal's refund to the buyer, which debited their account and left it negative; closest fit is an incorrect electronic transfer."
+ },
+ "19950752": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Merchant non-delivery on a checking account purchase isn't a listed electronic transfer error, and Regulation Z billing errors apply only to credit."
+ },
+ "21209960": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes unauthorized charges taken from a checking account and wants the remaining money refunded after the bank denied the claim."
+ },
+ "21174518": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer says money was taken from a checking account without authorization, through a refund to a buyer; this is an unauthorized electronic transfer claim."
+ },
+ "21665264": {
+  "label": "1002.9",
+  "paragraph": "",
+  "why": "Main grievance is an existing account closed without the customer receiving notice; adverse-action notification rules address this, though the returned payment is secondary."
+ },
+ "21223023": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card charge dispute over returned merchandise not refunded to the card as agreed; returned goods fit property not accepted."
+ },
+ "21938106": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(4)",
+  "why": "Credit card statement reflects a paid-off amount re-added as a payment adjustment, a failure to properly credit the customer's payment."
+ },
+ "21390310": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Disputed unauthorized $38 charge on a credit card (Chime Credit Builder); Regulation Z billing error for credit not made to the cardholder."
+ },
+ "20602202": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Consumer disputes a debt being pursued by phone, saying it was never theirs (identity theft); debt collection dispute rules apply, with no credit reporting mentioned."
+ },
+ "20533567": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Credit card holder disputes repeated charges they say they did not make and wants investigation proof; this is a billing error."
+ },
+ "19880253": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(ii)",
+  "why": "Cash App debited $31 for a declined purchase; this is a disputed electronic fund transfer from the consumer's account under Regulation E."
+ },
+ "21929350": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Checking account payments disputed as services not rendered; Regulation E errors exclude merchant non-delivery, and Regulation Z billing errors apply only to credit accounts."
+ },
+ "20876015": {
+  "label": "none",
+  "paragraph": "",
+  "why": "The complaint seeks an explanation and reopening of a closed deposit account. None of these sections covers deposit account closures; ECOA notices apply to credit."
+ },
+ "20221464": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Consumer disputes a collector's demand for a payday loan they say isn't theirs; debt collector dispute handling is the closest rule."
+ },
+ "21230138": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card purchase of a defective treadmill the customer tried to return; wants refund. Fits goods not accepted or not delivered as agreed."
+ },
+ "19996388": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Card stolen from mailbox and never received; customer is billed for transactions they say they never made, which is unauthorized credit on a card account."
+ },
+ "20872584": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Complaint concerns maintenance fees, account access restrictions and closure on a savings account; no listed section covers these, and no electronic transfer error is asserted."
+ },
+ "20957408": {
+  "label": "none",
+  "paragraph": "",
+  "why": "The main request is processing a credit protection (debt cancellation) claim and explaining the delay. None of these sections governs such benefit claims."
+ },
+ "20193951": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer seeks reimbursement of funds lost after a hacker took over their Cash App account, pointing to an unauthorized electronic transfer."
+ },
+ "22341667": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card disputes over merchandise never delivered and counterfeit, with chargebacks closed unresolved; this is a billing error for undelivered goods."
+ },
+ "20960940": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(ii)",
+  "why": "An electronic transfer from external checking to savings was allegedly diverted to a negative PayPal balance, an incorrect electronic fund transfer."
+ },
+ "20319393": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Customer disputes a debt a collector is suing on, saying someone else opened the account; debt collector dispute rules apply, with no credit reporting raised."
+ },
+ "20073192": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Customer disputes credit card charges made by someone else while incarcerated and wants liability removed and money refunded."
+ },
+ "20197532": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes Chime's rapid denials of unauthorized or incorrect electronic transfers on a checking/savings account and seeks proper Regulation E investigation."
+ },
+ "20331391": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Main request is debt validation from a debt collector, a written dispute seeking verification; the FCRA dispute is secondary."
+ },
+ "22199244": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Checking account holder disputes unauthorized merchant charges and wants the denied and partly reversed claims re-investigated under Regulation E."
+ },
+ "20150444": {
+  "label": "1022.43",
+  "paragraph": "",
+  "why": "Customer disputes liability for a credit card opened through identity theft and wants the fraud investigated and the resulting credit damage fixed."
+ },
+ "20064133": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Unauthorized second debit from a checking account; customer wants the bank to reinvestigate and refund the reversed provisional credit."
+ },
+ "22466532": {
+  "label": "1006.38",
+  "paragraph": "",
+  "why": "Consumer requests debt validation and proof of collection authority, matching dispute response duties; Regulation F coverage depends on Citibank acting as a debt collector."
+ },
+ "20392083": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Unauthorized credit card charges after an account takeover are the core issue; removal, charge-off reversal and credit correction flow from them."
+ },
+ "23119772": {
+  "label": "1024.35",
+  "paragraph": "",
+  "why": "Mortgage servicer allegedly gave inaccurate loss mitigation and foreclosure information, leading to foreclosure referral; this is a servicing error under Regulation X."
+ },
+ "20329914": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Complaint seeks the reason a business deposit account was not opened. ECOA adverse action notices cover credit applications only, and no other section applies."
+ },
+ "20493229": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(4)",
+  "why": "Merchant refunds were reversed and the credit card balance does not reflect them, which is a failure to properly credit the account."
+ },
+ "20489779": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes an unauthorized $350 debit card transaction on a checking account and seeks a refund after repeated claim denials."
+ },
+ "21943633": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes unauthorized ATM withdrawals from a checking account and wants reinvestigation and explanation of the denied electronic fund transfer error claim."
+ },
+ "22579384": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Credit card billing and fraud disputes, chiefly charges processed after account deactivation and wrong amounts, which the customer wants properly investigated."
+ },
+ "21279387": {
+  "label": "none",
+  "paragraph": "",
+  "why": "Complaint concerns a security restriction on checking account and card access without notice; no listed section covers account freezes or declined transactions."
+ },
+ "20508419": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Checking account debits continued after the customer says they cancelled with the merchant; they want the bank's denied dispute reviewed and refunded."
+ },
+ "22103212": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card billing dispute over defective furniture; goods arguably not delivered as agreed, and customer contests the creditor's investigation and denial."
+ },
+ "20847970": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Credit card dispute: the $1,400 credit from reported fraudulent charges was reversed, so unauthorized charges remain the core billing error."
+ },
+ "21611214": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer seeks Regulation E review of criminals' unauthorized online transfers and return of savings funds taken to reverse them."
+ },
+ "21427937": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over a returned purchase never refunded to the card; Regulation Z billing error for goods not accepted fits best."
+ },
+ "20395087": {
+  "label": "none",
+  "paragraph": "",
+  "why": "The complaint concerns a mailed closing-balance check never received, needing stop payment and reissue. No electronic transfer, credit, reporting, or mortgage issue."
+ },
+ "20336176": {
+  "label": "none",
+  "paragraph": "",
+  "why": "The customer wants an unauthorized hard inquiry removed after alleged sales misrepresentation; none of these sections covers credit inquiries or application consent."
+ },
+ "20071180": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card billing dispute over an e-bike never delivered; the customer wants the charge credited."
+ },
+ "21255106": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card purchase never delivered; customer wants the dispute reopened and charge removed, a billing error for goods not delivered as agreed."
+ },
+ "22604802": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card charge disputed for moving services never provided and allegedly not as represented; customer wants the billing dispute reopened."
+ },
+ "21531813": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Unauthorized debit card transactions and transfers from a checking account after theft; customer wants investigation and provisional credit."
+ },
+ "20759196": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over a service allegedly not delivered as agreed, which Chase denied as untimely; this is a billing error claim."
+ },
+ "21161355": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over a gift card from a permanently closed merchant; services paid for were never delivered as agreed."
+ },
+ "22835517": {
+  "label": "none",
+  "paragraph": "",
+  "why": "The complaint concerns a missing welcome bonus and alleged false advertising; none of these sections covers promotional rewards or advertising."
+ },
+ "21173360": {
+  "label": "1002.9",
+  "paragraph": "",
+  "why": "Citibank closed existing card accounts and the customer never received the promised statement of reasons, which is adverse action notification."
+ },
+ "21630261": {
+  "label": "none",
+  "paragraph": "",
+  "why": "The customer wants a promotional account-opening bonus honored. This is a contract or marketing promise, not a transfer error or other matter these sections cover."
+ },
+ "21904144": {
+  "label": "1024.35",
+  "paragraph": "",
+  "why": "Mortgage servicer allegedly misrecords payments as delinquent despite bank statements showing them; this is a servicing and payment crediting error."
+ },
+ "21291339": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer reports an unauthorized charge to their checking account by a merchant and wants the money returned."
+ },
+ "21787432": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(1)",
+  "why": "Disputes unauthorized gift card charges on a credit card statement after reporting the card lost or stolen; wants charges, fees and credit damage removed."
+ },
+ "21541328": {
+  "label": "1022.43",
+  "paragraph": "",
+  "why": "Main request is correcting or deleting tradelines after disputed balance and past-due reporting; Bank of America furnishes on its own accounts."
+ },
+ "21068912": {
+  "label": "1024.35",
+  "paragraph": "",
+  "why": "Mortgage servicer allegedly failed to resolve a written notice disputing an escrow advance and account handling, a servicing error."
+ },
+ "21519753": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over a flight charge: cardholder says the cancellation outcome delivered was never agreed to, and the chargeback was denied."
+ },
+ "20505750": {
+  "label": "none",
+  "paragraph": "",
+  "why": "The customer wants a fraud-held, cancelled transfer released. None of the listed error types or other sections covers a bank blocking an authorized transfer."
+ },
+ "20995916": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Customer disputes an unauthorized debit card transaction and Cash App's investigation and refusal to reopen; this is electronic fund transfer error resolution."
+ },
+ "21020896": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(ii)",
+  "why": "PayPal debited the customer's PayPal account to recover an alleged double refund, which the customer says was incorrect, and refused a dispute."
+ },
+ "21254022": {
+  "label": "1005.11",
+  "paragraph": "1005.11(a)(1)(i)",
+  "why": "Repeated unauthorized charges from the Cash App account, with the claim rejected, are unauthorized electronic fund transfer errors."
+ },
+ "21551709": {
+  "label": "1026.13",
+  "paragraph": "1026.13(a)(3)",
+  "why": "Credit card dispute over services paid for but not delivered as agreed, including discontinued lifetime access and unusable session times, denied by the issuer."
+ }
+}
