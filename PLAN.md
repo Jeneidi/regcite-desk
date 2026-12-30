@@ -177,3 +177,19 @@ What counts as a win:
 Also reported, win or lose: accuracy when every complaint must be answered from the narrative alone, the customer's own categories, and the second reader's labels.
 
 Everything runs once, after both readers' labels are committed. Extra spend cap for this round: $20 at list price, about $4 of it used on the older cases.
+
+## Result of the third final test
+
+It ran once, on December 30, 2026. The planned form showed the model six decided complaints. The form without them was a planned comparison on the same cases.
+
+| Goal | Planned form | Met |
+|---|---|---|
+| File at least 80%, at least 95% of those right | 87.9% filed, 93.3% right | No |
+| Beat the plain prompt with the same question, interval above zero | 0.2 points behind, -2.2 to 1.7 | No |
+| Beat version 2 at the same share, interval above zero | 4.8 points, 2.4 to 7.0 | Yes |
+
+Answering every complaint: planned form 88.4%, without decided complaints 89.3%, plain prompt 87.8%, version 2 86.4%, word model 75.9%. The gain from decided complaints on older cases (275 against 266 of 300) did not hold: here they score 0.9 points lower (-2.5 to 0.8).
+
+So the simpler form ships. It files 86.3% including answered questions, 93.9% of them right, and beats version 2 by 5.0 points (3.0 to 7.4). It was picked after this test, so its own numbers are slightly flattering. The test is now spent: any further change needs a new one.
+
+The plain prompt remains a tie. With labels on which two blind readers agree 90% of the time, more prompt work on this model is unlikely to show a clear gain. The next real step is labels from a person who knows these rules.

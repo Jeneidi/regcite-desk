@@ -1,73 +1,81 @@
 # RegCite Desk
 
-Reads a bank complaint and names the federal rule a reviewer should open first, with the customer's words and the paragraph of the rule that fits. It covers six rules, or answers "none".
+Reads a bank complaint and names the federal rule a reviewer should open first, with the customer's own words and the paragraph that fits best. When it is not sure, it says so: it asks the customer one question or passes the case to a person. It covers six rules, or answers "none".
 
-**On 750 complaints from 2026 that nobody building it had read, it chose between the debit card rule, the credit card rule and neither, and was right 90.8% of the time. The first version got 81.1% on the same complaints.** Across all six rules or none, on 910 complaints, it was right 88.8% of the time.
+**On 760 complaints from 2026 that nobody building it had read, it was ready to file 86.3% and got 93.9% of those right. 31 of them first needed one question, answered here from the complaint form. The other 104 complaints went to a person.** Forced to answer every complaint from the text alone, it was right 89.3% of the time. The previous version got 86.4% on the same complaints.
+
+A plain prompt to the same model is about as accurate: 87.8%, a gap of 1.6 points that could be chance. What the desk adds is a check on the quoted words, the official paragraph and a clear route for each complaint.
 
 [Try the demo](https://regcite-desk.mjeneidi.com)
 
 ## Results
 
-750 complaints received January to June 2026, one third per customer category: 1005.11 (debit cards and transfers), 1026.13 (credit card billing) or neither. Every method reads only the customer's narrative. The test ran once. The method, the labels and the goals were committed first.
+760 complaints received March to June 2026: 600 split equally between debit card disputes, credit card disputes and neither by the category the customer clicked, and 160 for the four other rules. Every method reads only the narrative and picks one of seven answers. The method, the labels and the goals were committed first, and the test ran once.
 
-| Method | Checked labels | 95% interval | Customer categories |
-|---|---:|---:|---:|
-| **Version 2** | **90.8%** | 88.7 to 92.8 | 83.6% |
-| Word model trained on 57,000 older complaints | 83.6% | 80.8 to 86.3 | 84.7% |
-| Version 1, over-long replies forgiven | 81.1% | 78.3 to 83.9 | 73.7% |
-| Version 1 as shipped | 79.9% | 76.9 to 82.7 | 72.8% |
-| BM25 keyword search, cutoff tuned on 2025 cases | 42.4% | 38.9 to 45.9 | 41.9% |
+| Method | Right, every complaint answered | 95% interval | Right among the 86.3% filed | Customer categories |
+|---|---:|---:|---:|---:|
+| **RegCite Desk** | **89.3%** | 87.1 to 91.5 | **93.9%** | 85.2% |
+| Desk with six decided complaints in the prompt | 88.4% | 86.1 to 90.7 | 93.1% | 85.2% |
+| Plain prompt, same model | 87.8% | 85.4 to 90.0 | 92.8% | 85.5% |
+| Version 2 | 86.4% | 84.0 to 88.8 | 88.9% | 84.8% |
+| Word model, 93,000 older complaints | 75.9% | 72.9 to 79.0 | 80.8% | 81.5% |
 
-- **Gain over version 1: 9.7 points** (95% interval 6.8 to 12.7), even after forgiving its over-long replies. Wrong answers fell from 142 to 69. Resampling whole companies gives 6.3 to 12.2. Against version 1 as shipped the gain is 10.9 (8.0 to 14.0).
-- **All six rules or none, on 910 complaints: 88.8%** (86.7 to 90.8). A word model trained on the same six rules gets 76.5%. The gap is 12.3 points (9.5 to 15.2).
-- **Clear and close cases:** the first reader marked 143 of the 750 as close calls. Version 2 gets 95.4% of the other 607 right and 71.3% of the close ones.
-- **When it may pass on unclear complaints:** it answers 699 of 750 and gets 92.7% right. On the 51 it passes to a person, its best guess is right 64.7% of the time.
-- **When the bank already knows the account type:** 93.2%.
-- **The paragraph:** where version 2 and the second reader picked the same payment rule, they also picked the same paragraph in 115 of 140 cases (82.1%).
-- **Cost at list price:** about $2.00 per 1,000 complaints, against $6.87 for version 1.
+The filed column compares every method on the same number of complaints: the 656 the desk files, 31 of them after its question, against the 656 answers each rival is surest of. The last column covers the 600 core complaints and three answers.
 
-What this does not show:
+- **Against version 2:** 2.9 points better on every complaint (95% interval 0.8 to 5.0) and 5.0 points better on filed ones (3.0 to 7.4).
+- **Against the plain prompt:** no clear gain. 1.6 points on every complaint (-0.4 to 3.6). On filed ones 1.1 points (-0.8 to 2.9), and 0.0 when the plain prompt may ask the same question (-1.9 to 1.7). Both state how sure they are, and that is what makes filing safe.
+- **How sure it says it is means something:** at 80 or more out of 100 it was right on 361 of 373. Below 60 it was right on 90 of 133.
+- **The question:** it asked about 33 complaints, and 31 had an answer on the form. Right answers there rose from 19 to 29. Without any question it files 82.2%, also 93.9% right.
+- **Passed to a person:** 104 complaints. The right rule was one of the two shown in 91.
+- **Clear and close cases:** the first reader marked 152 of the 760 as close calls. The desk gets 95.1% of the others right and 66.4% of the close ones.
+- **The paragraph:** where the desk and the second reader picked the same payment rule, they picked the same paragraph in 104 of 114 cases.
+- **Cost at list price:** about $2.07 per 1,000 complaints. The plain prompt costs $1.79.
 
-- Scored against the categories customers clicked, version 2 does not beat the word model: 1.1 points behind, interval -3.9 to 1.7. The word model was trained on those categories.
-- The labels come from AI readers, not from a lawyer. See [the labels](#the-labels).
-- The original README reported 58.3%, on 60 cases scored against customer categories. That number and 90.8% come from different tests. The fair comparison is 81.1% to 90.8%.
-
-### An earlier test was thrown out
-
-The first final test (450 complaints) gave version 2 90.0% and version 1, with long replies forgiven, 83.3%. But the designer of version 2 had read 100 of those complaints while acting as the second reader. On those 100 the gain was 20.0 points, and on the 350 unread ones it was 2.9. So version 2 was left unchanged, a new test was drawn, and only the new test is reported above. [PLAN.md](PLAN.md) has the details.
+**Two of the three goals set before the test were missed.** The planned form also showed the model six similar complaints that were already decided. It had to get 95% of filed complaints right and got 93.3%. It had to beat the plain prompt with the same question and tied (0.2 points behind, -2.2 to 1.7). It did beat version 2 on filed complaints (4.8 points, 2.4 to 7.0). The decided complaints made no clear difference and cost 60% more, so the tool ships without them. That form ran in the same test, but choosing it afterwards makes its own numbers slightly flattering.
 
 ### Six rules
 
 | Rule | Covers | Cases | Recall | Precision |
 |---|---|---:|---:|---:|
-| 12 CFR 1005.11 | Debit card and transfer errors | 217 | 92.6% | 87.8% |
-| 12 CFR 1026.13 | Credit card billing errors | 237 | 91.1% | 88.2% |
-| 12 CFR 1002.9 | Refused or closed credit | 42 | 92.9% | 90.7% |
-| 12 CFR 1006.38 | Disputed debts in collection | 122 | 87.7% | 96.4% |
-| 12 CFR 1022.43 | Wrong credit reports | 58 | 89.7% | 76.5% |
-| 12 CFR 1024.35 | Mortgage servicing errors | 66 | 95.5% | 96.9% |
-| None | Everything else | 168 | 77.4% | 87.3% |
+| 12 CFR 1005.11 | Debit card and transfer errors | 185 | 93.0% | 90.5% |
+| 12 CFR 1026.13 | Credit card billing errors | 187 | 89.8% | 90.3% |
+| 12 CFR 1002.9 | Refused or closed credit | 41 | 95.1% | 95.1% |
+| 12 CFR 1006.38 | Disputed debts in collection | 97 | 83.5% | 94.2% |
+| 12 CFR 1022.43 | Wrong credit reports | 58 | 82.8% | 88.9% |
+| 12 CFR 1024.35 | Mortgage servicing errors | 52 | 86.5% | 97.8% |
+| None | Everything else | 140 | 90.0% | 80.2% |
 
 ## How it works
 
-1. **Claude Haiku 5.5 records facts.** What went wrong, on which account, and how the money moved. It copies the words that show it and never names a law. The [prompt](site/data/facts_prompt.txt) is one file.
-2. **Code checks the words.** They must appear in the complaint. In the final test 99.0% did.
-3. **A word model fills the gap.** Many people write "my card" and never say credit or debit. A logistic regression trained on older complaints makes that call. Under 80% sure, the complaint is marked for a person.
-4. **Code picks the rule.** [`decide()`](src/triage.py) is a short table from facts to section. `pinpoint()` picks the official paragraph, so a rule quote is never written by the model.
+1. **Read once.** Claude Haiku 5.5 reads a [guide](site/data/desk_prompt.txt) and the complaint. It names a rule, a paragraph and a second choice, copies the words that show the problem, and says how sure it is.
+2. **Check.** [Code](src/desk.py) confirms the copied words are in the complaint (99.6% were) and looks up the paragraph in the official text. The model never writes rule text.
+3. **Choose the route.** At 60 or more out of 100, the complaint is ready to file. If the first two answers are the debit card rule and the credit card rule, the desk asks which kind of account it is. Otherwise a person decides between the two candidates.
 
-Why it changed: version 1 asked Claude to choose the rule. Most of its mistakes were real payment disputes marked "none": 116 of 142 in the final test. In 57 of those 116, the complaint never made the account type clear.
+### What did not help
+
+Every careful method so far lands between 86% and 90%, and the two blind readers of the labels agree on 90%. These ideas were tried and gave no clear gain over the plain prompt:
+
+- facts first, then a code table (version 2)
+- six similar decided complaints in the prompt
+- a second call to settle disagreements, also with more thinking
+- a trained mix of all the signals
 
 ## The labels
 
 The category a customer clicks is a weak answer key. "Banking errors" includes a drilled safe deposit box and a rude manager. So each complaint also has a checked label:
 
 - Claude Sonnet 5.6 read every complaint with a [written guide](data/CODEBOOK.md) based on the rule text. It saw the narrative, product and company. It never saw the customer's issue category or any system's answer.
-- A second reader labelled a random 250 of the 750. It was Claude Sonnet 5.6 in separate calls. It got the official rule text and not the guide, because the guide and version 2's prompt have the same author. The two readers agreed on 226 of 250 (90.4%).
-- Against the second reader's labels alone, version 2 gets 223 of 250 (89.2%) and version 1 gets 208 with over-long replies forgiven. The gain is 6.0 points (0.8 to 11.2).
-- All labels were committed before any system ran on the test. The scripts print only counts, so nobody read a test complaint before the results were in.
-- Customer categories match the checked labels 87.7% of the time.
+- A second reader labelled a random 200 of the 600. It was Claude Sonnet 5.6 in separate calls, with the official rule text and no guide. The two readers agreed on 180 of 200.
+- All labels were committed before any system ran on the test. The scripts print only counts.
 
-The readers are AI models from the same company as the tool. No lawyer checked them.
+The readers are AI models from the same company as the tool. No lawyer checked them. The guide in the prompt and the first reader's guide share an author, which favours the desk and the plain prompt. Against the second reader's labels alone, the desk gets 175 of 200, the plain prompt 168, version 2 162 and the word model 144. Against the categories customers clicked, the desk, the plain prompt and version 2 are within 1 point of each other.
+
+## Two earlier tests were thrown out
+
+- **First (450 complaints).** The designer of version 2 had read 100 of them.
+- **Second (910 complaints).** Version 2 got 90.8% on three answers and version 1 got 81.1%. A later check showed that one plain prompt did as well as version 2 (91.5% against 89.8% on 600 of them). So version 2's design, facts first and then a code table, added no accuracy. The better written instructions did the work.
+
+Version 3 was then built on those older cases and tested on new ones. [PLAN.md](PLAN.md) has every step. The first README reported 58.3% on 60 cases scored against customer categories. That is a different test and cannot be compared with the numbers above.
 
 ## Data
 
@@ -75,38 +83,37 @@ Public complaints from the CFPB Consumer Complaint Database, with personal detai
 
 | Split | Dates | Complaints | Use |
 |---|---|---:|---|
-| Training | January 2023 to June 2025 | 57,000 (93,000 for six rules) | word models, customer categories only |
-| Development | July to December 2025 | 290 | all choices |
-| First final test | January to June 2026 | 650 | spent, not used for results |
-| Final test | January to June 2026 | 910 | one run |
+| Training | January 2023 to June 2025 | 93,000 | word model, customer categories only |
+| Older test cases | July 2025 to June 2026 | 1,850 | all choices |
+| Final test | March to June 2026 | 760 | one run |
 
-No final complaint shares half of its five-word runs with another final case, an earlier test case or a training complaint. The two older splits used a weaker check on the first 160 letters, so a few near copies remain there.
+No final complaint shares half of its five-word runs with another final case, an older test case or a training complaint.
 
 ## Run it
 
-The complaints, labels, replies and word models are checked in. This rebuilds every number with no model call:
+The complaints, labels, replies and word model are checked in. This rebuilds every number with no model call:
 
 ```bash
 uv venv .venv --python 3.11
 uv pip install --python .venv/bin/python -r requirements.txt
 .venv/bin/python -m pytest -q
-.venv/bin/python scripts/run_triage.py final2 --replay
+.venv/bin/python scripts/run_desk.py --replay
 python3 -m http.server 8000 --bind 127.0.0.1 --directory site
 ```
 
-To ask the model again, sign in to Claude Code, run `scripts/run_triage.py final2`. That is 1,660 calls and about $7 at list price. It overwrites `data/runs_final2.json`.
+To ask the model again, sign in to Claude Code and run `scripts/run_desk.py`. That is 3,040 calls and about $7 at list price. It overwrites `data/runs_final3.json`.
 
 To rebuild the data and word models, first run `uv pip install --python .venv/bin/python duckdb==2.0.1 scikit-learn==1.7.2`. Then run `fetch_complaints.py`, `train_text_model.py` and `build_rules.py`.
 
-Version 1 is still here: `scripts/run_eval.py` replays its original 60 cases (35 of 60).
+Older versions still replay: `scripts/run_triage.py final2 --replay` for version 2 and `scripts/run_eval.py` for version 1 on its first 60 cases (35 of 60).
 
 ## Limits
 
-- The test has equal shares of three customer categories. A real inbox does not, so expect a different overall score.
-- One run per method. Run-to-run variation was not measured.
-- "None" is the weakest answer. Complaints about credit bureaus and mixed problems cause most of those mistakes.
+- The test has equal shares of three customer categories. A real inbox does not, so expect different numbers.
+- The customer's answer to the question was simulated with the product they picked on the complaint form.
+- One run per method. On 40 older cases asked twice, version 2 changed its answer on 2.
 - Complaints tell one side. The tool suggests where to look. It does not say who is right or whether a rule was broken.
-- The live demo with a key uses the same prompt and code, but the OpenAI option was never tested.
+- The page's key path was tested with a stand-in reply, not with a paid key.
 
 ## Credits
 

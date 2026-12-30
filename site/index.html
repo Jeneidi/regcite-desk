@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RegCite Desk | Which rule fits a bank complaint?</title>
-  <meta name="description" content="RegCite Desk reads a bank complaint and finds the federal rule to open first. 90.8% right on 750 complaints from 2026 when choosing the debit card rule, the credit card rule or neither, up from 81.1%.">
+  <meta name="description" content="RegCite Desk reads a bank complaint and finds the federal rule to open first. On 760 new complaints from 2026 it was ready to file 86.3%, and 93.9% of those were right.">
   <meta name="theme-color" content="#7FB2FF">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%237FB2FF'/%3E%3Cpath d='M12 3l8 5H4zM3 18h18v3H3zM5 10h2.5v6H5zm5.75 0h2.5v6h-2.5zm5.75 0H19v6h-2.5z' fill='%23111'/%3E%3C/svg%3E">
@@ -43,7 +43,7 @@
     <section class="hero wrap" id="top" aria-labelledby="title">
       <div class="hero-text">
       <h1 id="title" class="display"><span class="line"><span>Find the rule</span></span> <span class="line"><span>behind a bank</span></span> <span class="line"><span>complaint.</span></span></h1>
-      <p class="lead hero-sub">RegCite Desk reads a customer’s complaint and names the federal rule a bank reviewer should open first. On 750 new complaints from 2026, it chose between the debit card rule, the credit card rule or neither, and was right 90.8% of the time. The first version got 81.1% on the same complaints.</p>
+      <p class="lead hero-sub">RegCite Desk reads a customer’s complaint and names the federal rule a bank reviewer should open first. When it is not sure, it asks one question or calls a person. On 760 new complaints from 2026 it was ready to file 86.3%, and 93.9% of those were right.</p>
       <div class="hero-actions"><a class="btn btn-primary" href="#try">Try real complaints</a><a class="btn btn-ghost" href="#how">See how it works</a></div>
       </div>
 <svg class="hero-scene scene" viewBox="0 80 800 560" aria-hidden="true">
@@ -158,47 +158,46 @@
 
     </section>
 
-    <section class="section wrap" id="overview" aria-labelledby="overview-title"><div class="split"><div><h2 id="overview-title" class="h2">Six rules, one first step.</h2><p class="prose">Banks must answer a stolen debit payment, a wrong credit card charge and a refused loan under different federal rules, each with its own deadlines. Customers rarely know which rule applies. RegCite Desk sorts the complaint and shows the exact paragraph.</p><div class="source-list" aria-label="Official data sources"><a href="https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/" target="_blank" rel="noopener">Public complaint archive</a><span>Real complaints published by the federal consumer finance regulator, with personal details removed.</span><a href="https://www.ecfr.gov/current/title-12/section-1005.11" target="_blank" rel="noopener">Debit cards and transfers</a><span>12 CFR 1005.11, in the federal rulebook.</span><a href="https://www.ecfr.gov/current/title-12/section-1026.13" target="_blank" rel="noopener">Credit card billing errors</a><span>12 CFR 1026.13.</span><a href="https://www.ecfr.gov/current/title-12/section-1002.9" target="_blank" rel="noopener">Refused credit</a><span>12 CFR 1002.9.</span><a href="https://www.ecfr.gov/current/title-12/section-1006.38" target="_blank" rel="noopener">Disputed debts</a><span>12 CFR 1006.38.</span><a href="https://www.ecfr.gov/current/title-12/section-1022.43" target="_blank" rel="noopener">Wrong credit reports</a><span>12 CFR 1022.43.</span><a href="https://www.ecfr.gov/current/title-12/section-1024.35" target="_blank" rel="noopener">Mortgage servicing errors</a><span>12 CFR 1024.35.</span></div></div><ol class="chain" aria-label="From complaint to answer">
+    <section class="section wrap" id="overview" aria-labelledby="overview-title"><div class="split"><div><h2 id="overview-title" class="h2">Six rules, one first step.</h2><p class="prose">Banks must answer a stolen debit payment, a wrong credit card charge and a refused loan under different federal rules, each with its own deadlines. Customers rarely know which rule applies. RegCite Desk sorts the complaint and shows the paragraph that fits best.</p><div class="source-list" aria-label="Official data sources"><a href="https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/" target="_blank" rel="noopener">Public complaint archive</a><span>Real complaints published by the federal consumer finance regulator, with personal details removed.</span><a href="https://www.ecfr.gov/current/title-12/section-1005.11" target="_blank" rel="noopener">Debit cards and transfers</a><span>12 CFR 1005.11, in the federal rulebook.</span><a href="https://www.ecfr.gov/current/title-12/section-1026.13" target="_blank" rel="noopener">Credit card billing errors</a><span>12 CFR 1026.13.</span><a href="https://www.ecfr.gov/current/title-12/section-1002.9" target="_blank" rel="noopener">Refused credit</a><span>12 CFR 1002.9.</span><a href="https://www.ecfr.gov/current/title-12/section-1006.38" target="_blank" rel="noopener">Disputed debts</a><span>12 CFR 1006.38.</span><a href="https://www.ecfr.gov/current/title-12/section-1022.43" target="_blank" rel="noopener">Wrong credit reports</a><span>12 CFR 1022.43.</span><a href="https://www.ecfr.gov/current/title-12/section-1024.35" target="_blank" rel="noopener">Mortgage servicing errors</a><span>12 CFR 1024.35.</span></div></div><ol class="chain" aria-label="From complaint to answer">
           <li>A real complaint<small>Only the customer’s own words.</small></li>
-          <li>The AI records the facts<small>What went wrong, on which account.</small></li>
-          <li>Code picks the rule<small>A fixed table, the same every time.</small></li>
-          <li>The matching paragraph<small>Copied from the official rulebook.</small></li>
-          <li>A person approves</li>
+          <li>One AI reading<small>A rule, a paragraph, a second choice and how sure it is.</small></li>
+          <li>Code checks it<small>The quoted words must be in the complaint. The paragraph comes from the official rulebook.</small></li>
+          <li>File, ask or pass on<small>Ready to file, one question for the customer, or a person decides.</small></li>
         </ol></div><div class="split flip"><div class="example" aria-label="Example answer">
-          <p class="label">Complaint 21115185</p>
-          <p class="source-text">“The refund is to be issued by the card issuer”</p>
-          <p class="quote source-text"><mark>“(4) A reflection on a periodic statement of the creditor&#x27;s failure to credit properly a payment or other credit issued to the consumer&#x27;s account.”</mark></p>
+          <p class="label">Complaint 22779214</p>
+          <p class="source-text">“All charges were on the SAME replacement card that was mailed to me and never received.”</p>
+          <p class="quote source-text"><mark>“(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer&#x27;s credit card or open-end credit plan.”</mark></p>
           <dl>
-            <div><dt>Rule found</dt><dd>1026.13(a)(4)</dd></div>
+            <div><dt>Rule found</dt><dd>1026.13(a)(1)</dd></div>
             <div><dt>Are the customer’s words in the complaint?</dt><dd><span class="stamp">Yes</span></dd></div>
+            <div><dt>How sure</dt><dd><span class="stamp">70 of 100</span></dd></div>
             <div><dt>A person approves</dt><dd><span class="stamp open">Waiting</span></dd></div>
           </dl>
-        </div><div><h3 class="h3">Why not let the AI name the rule?</h3><p class="prose">The first version did. Most of its mistakes were real payment disputes that it marked as no rule, often because the customer never said which kind of card it was. Now the AI only says what happened and shows the words. The rule choice is plain code that anyone can read and fix.</p></div></div></section>
+        </div><div><h3 class="h3">What if it is not sure?</h3><p class="prose">Then it says so. Many customers write “my card” and never say credit or debit, and the two have different rules. No reader can guess that well, so the desk asks one question. When the doubt is about something else, a person sees both candidates and decides.</p></div></div></div></section>
 
-    <section class="section band center" id="results" aria-labelledby="results-title"><div class="wrap"><h2 id="results-title" class="h2">90.8% right on new complaints.</h2>
-      <p class="lead">Every method read the same 750 complaints from January to June 2026 and chose the debit card rule, the credit card rule or neither. The tool was finished before these complaints were picked, and the test ran once.</p>
+    <section class="section band center" id="results" aria-labelledby="results-title"><div class="wrap"><h2 id="results-title" class="h2">93.9% right on what it files.</h2>
+      <p class="lead">Every method read the same 760 complaints from March to June 2026 and picked one of six rules or none. The desk was finished before these complaints were picked, and the test ran once.</p>
       <div class="stats">
-        <div class="stat"><b>90.8%</b><span>RegCite Desk now. 681 of 750.</span></div>
-        <div class="stat"><b>81.1%</b><span>The first version. 608 of 750. It gets 79.9% if replies that ran too long count as wrong.</span></div>
-        <div class="stat"><b>83.6%</b><span>A word model trained on 57,000 older complaints, with no AI reading.</span></div>
-        <div class="stat"><b>42.4%</b><span>Keyword search against the rule text.</span></div>
-        <div class="stat"><b>92.7%</b><span>When it may pass unclear complaints to a person. It passed on 51 of 750.</span></div>
-        <div class="stat"><b>88.8%</b><span>All six rules or none, on 910 complaints. A word model gets 76.5%.</span></div>
+        <div class="stat"><b>86.3%</b><span>Ready to file. 31 of these 656 first needed one question, answered here from the complaint form.</span></div>
+        <div class="stat"><b>93.9%</b><span>Right among those 656. The previous version gets 88.9% on the 656 it is surest of.</span></div>
+        <div class="stat"><b>91 of 104</b><span>Complaints passed to a person where the right rule was one of the two shown.</span></div>
+        <div class="stat"><b>89.3%</b><span>Right when it must answer every complaint from the text alone. The previous version gets 86.4%.</span></div>
+        <div class="stat"><b>87.8%</b><span>One plain prompt to the same AI. The 1.6 point gap could be chance.</span></div>
+        <div class="stat"><b>75.9%</b><span>A word model trained on 93,000 older complaints, with no AI reading.</span></div>
       </div>
-      <p class="note">The gain over the first version is 9.7 points. The 95% range is 6.8 to 12.7. A stronger AI labelled the answers before any test ran, using a written guide. A second AI reader labelled 250 of them from the rule text alone and agreed on 226. No lawyer checked them. Against the categories customers clicked, the score is 83.6%, up from 73.7%, and the word model gets 84.7%. An earlier test was thrown out because the designer had read some of its complaints.</p>
+      <p class="note">So the desk does not read better than a well written prompt. It adds checked quotes, the official paragraph and a clear next step. On filed complaints it beats the previous version by 5.0 points (95% range 3.0 to 7.4) and the plain prompt by 1.1 (-0.8 to 2.9). If the plain prompt may ask the same question, they tie. Two of three goals set before the test were missed, and the form shown here was picked from two that ran in it. A stronger AI labelled the answers before any system ran. A second AI reader agreed on 180 of 200. No lawyer checked them. Two earlier tests were thrown out. The README says why.</p>
     </div></section>
 
-    <section class="section wrap" id="how" aria-labelledby="how-title"><div class="split"><div><h2 id="how-title" class="h2">How it works</h2><p class="prose">The AI reads. Code decides. A word model helps when the complaint leaves out a key fact.</p></div><ol class="steps">
-        <li><div><b>Record the facts</b><p>Claude notes the problem, the account and how the money moved. It copies the words that show it.</p></div></li>
-        <li><div><b>Check the words</b><p>Code confirms that those words are in the complaint.</p></div></li>
-        <li><div><b>Fill the gap</b><p>Many people write “my card” and never say credit or debit. A word model trained on older complaints makes that call. If it is under 80% sure, the complaint goes to a person.</p></div></li>
-        <li><div><b>Pick the rule</b><p>A fixed table turns the facts into a section and the paragraph that fits.</p></div></li>
+    <section class="section wrap" id="how" aria-labelledby="how-title"><div class="split"><div><h2 id="how-title" class="h2">How it works</h2><p class="prose">One AI reading, checked by plain code. The code never lets the AI write rule text.</p></div><ol class="steps">
+        <li><div><b>Read once</b><p>Claude reads a guide and the complaint. It names a rule, a paragraph and a second choice, copies the words that show the problem, and says how sure it is.</p></div></li>
+        <li><div><b>Check</b><p>Code confirms the copied words are in the complaint and looks up the paragraph in the official text. A second reader picked the same paragraph in 104 of 114 payment complaints.</p></div></li>
+        <li><div><b>Choose the route</b><p>At 60 or more out of 100, the complaint is ready to file. If only the kind of account is open, the desk asks the customer. Otherwise a person decides.</p></div></li>
       </ol></div></section>
 
     <section class="section wrap" id="try" aria-labelledby="try-title"><div class="split">
         <h2 id="try-title" class="h2">Try it</h2>
         <div>
-          <p class="prose">These shorter complaints were drawn at random from the 2026 test, two for each answer. Mistakes are left in and marked.</p>
+          <p class="prose">These shorter complaints were drawn at random from the 2026 test: seven ready to file, four that need a question and four for a person. Mistakes are left in and marked.</p>
         </div>
       </div>
       <div class="picker"><label class="label" for="case-select">Pick a complaint</label><select id="case-select" class="control" name="case"></select></div>
@@ -222,10 +221,10 @@
     <section class="section band" aria-labelledby="live-title"><div class="wrap"><div class="split">
         <div>
           <h2 id="live-title" class="h2">Try your own complaint</h2>
-          <p class="prose">Type a complaint and check it. Without a key, a small word model answers inside your browser. It got 76.5% right in the six-rule test. With a key from Anthropic or OpenAI, you get the full tool, which got 88.8%. The key stays in this tab and goes only to that company. We tested Claude through Claude Code. We did not test OpenAI.</p>
+          <p class="prose">Type a complaint and check it. Without a key, a small word model answers inside your browser. It got 75.9% right in the test. With an Anthropic key you get the full desk. The key stays in this tab and goes only to Anthropic.</p>
         </div>
         <div class="live">
-          <div class="live-grid"><label class="label" for="provider">AI company<select id="provider" class="control" name="provider"><option value="anthropic">Anthropic</option><option value="openai">OpenAI</option></select></label><label class="label" for="api-key">Private access key (optional)<input id="api-key" class="control" name="api-key" type="password" autocomplete="off" spellcheck="false" placeholder="Paste a key…"></label></div>
+          <div class="live-grid"><label class="label" for="api-key">Anthropic key (optional)<input id="api-key" class="control" name="api-key" type="password" autocomplete="off" spellcheck="false" placeholder="Paste a key…"></label></div>
           <label class="label" for="live-input">Complaint<textarea id="live-input" class="control" name="live-input" placeholder="Money left my account through a debit card payment I never made…"></textarea></label>
           <div class="live-actions"><button id="run-live" class="btn btn-primary" type="button">Check my complaint</button><button id="clear-key" class="btn btn-ghost" type="button">Forget my key</button></div>
           <p id="live-status" class="live-status" role="status" aria-live="polite"></p>
@@ -233,13 +232,13 @@
         </div>
       </div></div></section>
 
-    <section class="section wrap" id="technical" aria-labelledby="technical-title"><h2 id="technical-title" class="h2">Technical details</h2><p class="prose">The README has the full tables, the labelling guide and the commands to rerun everything.</p><div class="cards"><div class="card"><h3 class="h3">Model and cost</h3><p>Claude Haiku 5.5 through Claude Code. About $2.00 per 1,000 complaints at list price, against $6.87 for the first version.</p></div>
-      <div class="card"><h3 class="h3">Test design</h3><p>750 complaints, one third per customer category: 1005.11, 1026.13 or neither. 160 more cover the four added rules. Near copies of older complaints were removed. The plan and labels were saved before the run.</p></div>
-      <div class="card"><h3 class="h3">Answer labels</h3><p>Claude Sonnet 5.6 labelled each complaint from a written guide, blind to every system. The category the customer clicked matches those labels 87.7% of the time.</p></div>
-      <div class="card"><h3 class="h3">Word models</h3><p>Logistic regression on one- and two-word phrases, trained on complaints from January 2023 to June 2025. The weights are plain JSON and also run in this page.</p></div>
-      <div class="card"><h3 class="h3">Data and licenses</h3><p>Consumer Financial Protection Bureau (CFPB) public complaint database, with personal details removed by the CFPB. Rule text from the official federal rulebook (eCFR), a public domain source.</p></div><div class="card"><h3 class="h3">Limitations</h3><p>No lawyer reviewed the labels. Complaints tell one side. The test has equal shares of three customer categories, so real inboxes will score differently. The tool suggests where to look and never decides who is right.</p></div></div></div></section>
+    <section class="section wrap" id="technical" aria-labelledby="technical-title"><h2 id="technical-title" class="h2">Technical details</h2><p class="prose">The README has the full tables, the labelling guide and the commands to rerun everything.</p><div class="cards"><div class="card"><h3 class="h3">Model and cost</h3><p>Claude Haiku 5.5 through Claude Code. About $2.07 per 1,000 complaints at list price.</p></div>
+      <div class="card"><h3 class="h3">Test design</h3><p>600 complaints, one third each for debit card disputes, credit card disputes and neither, plus 160 for the four other rules. Near copies of older complaints were removed. The plan and labels were saved before the run.</p></div>
+      <div class="card"><h3 class="h3">Answer labels</h3><p>Claude Sonnet 5.6 labelled each complaint from a written guide, blind to every system. On the customer’s own category, the desk, the plain prompt and the previous version score within one point of each other.</p></div>
+      <div class="card"><h3 class="h3">What did not help</h3><p>A code table that turns facts into rules, similar decided complaints in the prompt, a second call to settle disagreements, and a trained mix of all signals. None gave a clear gain over a plain prompt.</p></div>
+      <div class="card"><h3 class="h3">Data and licenses</h3><p>Consumer Financial Protection Bureau (CFPB) public complaint database, with personal details removed by the CFPB. Rule text from the official federal rulebook (eCFR), a public domain source.</p></div><div class="card"><h3 class="h3">Limitations</h3><p>No lawyer reviewed the labels. Complaints tell one side. The test has equal shares of three customer categories, so real inboxes will score differently. The tool suggests where to look and never decides who is right.</p></div></div></section>
 
-    <section class="section band center" aria-labelledby="cta-title"><div class="wrap"><h2 id="cta-title" class="h2">See the code.</h2><p class="prose">The project includes the tool, all 910 test complaints with their labels, every AI reply and the automated tests.</p><div class="hero-actions"><a class="btn btn-primary" href="https://github.com/Jeneidi/regcite-desk" target="_blank" rel="noopener">View on GitHub</a><a class="btn btn-ghost" href="https://mjeneidi.com" target="_blank" rel="noopener">More projects</a></div></div></section>
+    <section class="section band center" aria-labelledby="cta-title"><div class="wrap"><h2 id="cta-title" class="h2">See the code.</h2><p class="prose">The project includes the tool, all 760 test complaints with their labels, every AI reply and the automated tests.</p><div class="hero-actions"><a class="btn btn-primary" href="https://github.com/Jeneidi/regcite-desk" target="_blank" rel="noopener">View on GitHub</a><a class="btn btn-ghost" href="https://mjeneidi.com" target="_blank" rel="noopener">More projects</a></div></div></section>
   </main>
 
   <footer class="wrap site-footer"><p class="footer-brand"><svg class="glyph" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>RegCite Desk</p><ul><li><a href="https://github.com/Jeneidi/regcite-desk" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://mjeneidi.com" target="_blank" rel="noopener">mjeneidi.com</a></li></ul><p>© 2026 Mohammad Jeneidi</p></footer>

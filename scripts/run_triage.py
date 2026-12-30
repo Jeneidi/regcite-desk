@@ -1,7 +1,7 @@
 """Score version 1, version 2 and two non-AI baselines on the same complaints.
 
 Usage: run_triage.py dev|final|final2 [--replay]
-"final" is the first final test, which was spent (see PLAN.md). "final2" is the one the site reports.
+"final" and "final2" are the first two final tests, both spent (see PLAN.md). run_desk.py scores version 3.
 Replies are saved in data/runs_<split>.json. With --replay nothing is sent to a model.
 """
 
@@ -165,7 +165,7 @@ def main(split: str, replay: bool) -> None:
             result["split_by_designer_reading"] = {
                 group: {name: share([pick[i] == truth["checked"][i] for i in ids]) for name, pick in picks.items()} | {"cases": len(ids)}
                 for group, ids in (("read", list(reader)), ("unread", [i for i in truth["checked"] if i not in reader]))}
-    out = SITE / "results.json" if split == "final2" else DATA / f"results_{split}.json"
+    out = DATA / f"results_{split}.json"
     out.write_text(json.dumps(result, indent=1) + "\n")
     print(json.dumps(result, indent=1))
 

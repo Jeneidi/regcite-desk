@@ -51,21 +51,14 @@ def test_question_switches_the_rule_and_the_paragraph():
     assert (bank["section"], bank["rule"]["cite"]) == ("1005.11", "12 CFR 1005.11(a)(1)(i)")
 
 
-def test_only_earlier_and_other_complaints_are_shown():
-    past = load(SITE / "past_cases.json")
-    case = past[-1]
-    shown = desk.PastCases(past).similar(case["text"], before="2025-10-01", skip=case["id"])
-    assert len(shown) == 6 and all(row["date"] < "2025-10-01" for row in shown)
-
-
 def test_third_final_test_is_fresh():
     third = load(DATA / "final3_cases.json")
     index = fetch_complaints.CopyIndex()
     for case in third:
         index.add(case["id"], case["narrative"])
     assert len(third) == 760 and min(case["date_received"] for case in third) >= "2026-03-01"
-    assert not {case["id"] for case in third} & {case["id"] for case in load(SITE / "past_cases.json")}
     for split in ("dev", "final", "final2"):
+        assert not {case["id"] for case in third} & {case["id"] for case in load(DATA / f"{split}_cases.json")}
         assert not {name for case in load(DATA / f"{split}_cases.json") for name in index.copies(case["narrative"])}
     assert all(index.copies(case["narrative"]) == [case["id"]] for case in third)
 

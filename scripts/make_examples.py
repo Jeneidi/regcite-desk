@@ -1,4 +1,7 @@
-"""Save the site's example complaints: two per checked label, drawn at random from the second final test, right or wrong."""
+"""Save the site's example complaints from the third final test, drawn at random, right or wrong.
+
+One per checked label, plus up to four each that the desk sent to the customer and to a person.
+"""
 
 from __future__ import annotations
 
@@ -11,20 +14,23 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from scripts.run_triage import DATA, SECTIONS, SITE, load
-from src.triage import WordModel, triage
+from src import desk
 
 
 def main() -> None:
-    cases, labels, runs = load(DATA / "final2_cases.json"), load(DATA / "final2_labels.json"), load(DATA / "runs_final2.json")
-    rules, card = load(SITE / "rules.json"), WordModel(SITE / "model_card.json")
+    cases, labels, runs = load(DATA / "final3_cases.json"), load(DATA / "final3_labels.json"), load(DATA / "runs_final3.json")["desk"]
+    rules = load(SITE / "rules.json")
+    rows = [{"id": case["id"], "date_received": case["date_received"], "narrative": case["narrative"], "checked": labels[case["id"]]["label"],
+             **desk.decide(case["narrative"], runs[case["id"]]["raw"], rules)} for case in cases if len(case["narrative"]) < 1200]
     rng, picked = random.Random(3), []
     for section in SECTIONS:
-        picked += rng.sample([case for case in cases if labels[case["id"]]["label"] == section and len(case["narrative"]) < 1200], 2)
+        picked += rng.sample([row for row in rows if row["checked"] == section and row["route"] == "file"], 1)
+    for route in ("ask", "person"):
+        group = [row for row in rows if row["route"] == route and row["section"] != "error"]
+        picked += rng.sample(group, min(4, len(group)))
     rng.shuffle(picked)
-    out = [{"id": case["id"], "date_received": case["date_received"], "narrative": case["narrative"], "checked": labels[case["id"]]["label"],
-            **triage(case["narrative"], runs["version_2"][case["id"]]["raw"], card, rules)} for case in picked]
-    (SITE / "examples.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
-    print([(row["checked"], row["section"]) for row in out])
+    (SITE / "examples.json").write_text(json.dumps(picked, indent=1, ensure_ascii=False) + "\n")
+    print([(row["route"], row["checked"], row["section"]) for row in picked])
 
 
 if __name__ == "__main__":

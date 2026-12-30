@@ -41,7 +41,6 @@ mark, .case-quote.is-pass { padding: 0.12em 0.35em; background: var(--ink); colo
 .live-output { padding-top: 1rem; border-top: var(--rule); }
 .live-output p { margin-block: 0.5rem; }
 
-@media (min-width: 640px) { .live-grid { grid-template-columns: 11rem minmax(0, 1fr); } }
 @media (min-width: 900px) {
   .stats, .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .case { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }

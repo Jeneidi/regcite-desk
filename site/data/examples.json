@@ -1,336 +1,299 @@
 [
  {
-  "id": "20040920",
-  "date_received": "2026-03-06",
-  "narrative": "I recently became aware that my federal student loan servicer had changed as part of the federal student loan servicing transfers. I was not properly notified that my loans had been moved to a new servicer. The contact information the servicer had on file for me was outdated, and I did not receive any correspondence or communication about the transfer of my loans or any required payments. Because I did not receive notification of the servicer change or payment requirements, my loans were reported as delinquent to the credit bureaus. This caused a significant drop in my credit score of approximately XXXX points. Once I became aware of the issue, I immediately contacted the servicer and took action to address the account. My account has now been placed in forbearance while I work with the servicer to resolve the situation. Given that I was not properly notified of the loan servicer transfer or payment obligations, I am requesting that the delinquency reporting be reviewed and corrected with the credit bureaus. The current reporting has caused substantial damage to my credit despite my efforts to resolve the account once I became aware of the issue.",
-  "checked": "1022.43",
-  "section": "1022.43",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Review and correct the delinquency reporting to the credit bureaus.",
-   "problem": "credit_report_wrong",
-   "problem_words": "my loans were reported as delinquent to the credit bureaus",
-   "account": "other_loan",
-   "account_words": "federal student loan servicer",
-   "method": "not_stated",
-   "kind": "none"
-  },
-  "words_found": true,
-  "needs_person": false,
-  "why_person": "",
-  "rule": {
-   "cite": "12 CFR 1022.43(a)",
-   "text": "(a) General rule. Except as otherwise provided in this section, a furnisher must conduct a reasonable investigation of a direct dispute if it relates to:"
-  }
- },
- {
-  "id": "18588007",
-  "date_received": "2026-01-09",
-  "narrative": "It was a deposit on a motel room that I made sure I didn't smoke in cuz I stayed like a week and it was cold I remember but is smoking area out back didn't have ash trays so instead of throwing my cigarette XXXX everywhere like everyone else I took it upstairs with me to my room through it in a cup I told Atlas it's part of my XXXX check I made sure that room was spotless before I left they even told me yes I would get my deposit back and this is like the third one Atlas has sided with the merchant you know if I had a really smoked in the room or did anything to get my {$100.00} taken away I would just drop it the other two it wasn't worth fighting this one is they're taking out of my XXXX check they're not listening to me just like the other two disputes it wasn't even supposed to be a charge was supposed to be a hold but they went ahead and let him charge it and I've been fighting ever since trying to get it back please help me",
-  "checked": "1005.11",
-  "section": "1005.11",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Get the $100 motel deposit charge reversed and refunded to my account",
-   "problem": "money_dispute",
-   "problem_words": "it wasn't even supposed to be a charge was supposed to be a hold but they went ahead and let him charge it",
-   "account": "deposit",
-   "account_words": "they're taking out of my XXXX check",
-   "method": "card",
-   "kind": "not_as_agreed"
-  },
-  "words_found": true,
-  "needs_person": false,
-  "why_person": "",
-  "rule": {
-   "cite": "12 CFR 1005.11(a)(1)",
-   "text": "(a) Definition of error—(1) Types of transfers or inquiries covered. The term “error” means:"
-  }
- },
- {
-  "id": "20006376",
-  "date_received": "2026-03-05",
-  "narrative": "Few years ago, I did loan modification with SELENE FINANCE LLC. I made successfully 3 trial payments and 3 regular payment. When I try to made the 7th payment bank was refuse to take my payment beacuse they were saying they did not receive my original documents and I had fedex the documents to the bank. NOW, they r try to foreclose my house.",
-  "checked": "1024.35",
-  "section": "1024.35",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Stop the foreclosure and accept my loan modification payments",
-   "problem": "mortgage_servicing",
-   "problem_words": "bank was refuse to take my payment beacuse they were saying they did not receive my original documents",
-   "account": "mortgage",
-   "account_words": "try to foreclose my house",
-   "method": "not_stated",
-   "kind": "none"
-  },
-  "words_found": true,
-  "needs_person": false,
-  "why_person": "",
-  "rule": {
-   "cite": "12 CFR 1024.35(e)(1)",
-   "text": "(e) Response to notice of error—(1) Investigation and response requirements—(i) In general. Except as provided in paragraphs (f) and (g) of this section, a servicer must respond to a notice of error by either:"
-  }
- },
- {
-  "id": "18701320",
-  "date_received": "2026-01-14",
-  "narrative": "I closed the sale of my home on XX/XX/year> ( XXXX XXXX : XXXX ). My loan was paid in full as part of that closing. Under RESPA 12 CFR 1024.34 ( b ), the servicer was required to refund my escrow balance within XXXX business days. It has now been over 100 days. I believe my account was lost in the transition during the Rocket Mortgage acquisition of XXXX XXXX. Furthermore, the servicer failed to notify my homeowners insurance of the payoff. I am requesting an immediate refund of my escrow balance with interest and confirmation that the insurance termination notice has been sent. ''",
-  "checked": "1024.35",
-  "section": "1024.35",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Immediate escrow balance refund with interest, and confirmation that insurance termination notice was sent",
-   "problem": "mortgage_servicing",
-   "problem_words": "the servicer was required to refund my escrow balance within",
-   "account": "mortgage",
-   "account_words": "My loan was paid in full",
-   "method": "not_stated",
-   "kind": "none"
-  },
-  "words_found": true,
-  "needs_person": false,
-  "why_person": "",
-  "rule": {
-   "cite": "12 CFR 1024.35(e)(1)",
-   "text": "(e) Response to notice of error—(1) Investigation and response requirements—(i) In general. Except as provided in paragraphs (f) and (g) of this section, a servicer must respond to a notice of error by either:"
-  }
- },
- {
-  "id": "20791602",
-  "date_received": "2026-03-30",
-  "narrative": "During the month of XXXX I applied for a business line of credit or loan at Chase bank in XXXX XXXX California. They denied me then I asked for redetermination and I presented them with Title 15 subsection 16-11, 15usc 1602 and 12 usc 1431 and they still refused I also applied for A loan at XXXX XXXX as well.",
-  "checked": "1002.9",
-  "section": "1002.9",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Approve the denied business line of credit or loan, or give a proper reason for refusing it.",
-   "problem": "credit_refused_or_cut",
-   "problem_words": "They denied me then I asked for redetermination",
-   "account": "other_loan",
-   "account_words": "business line of credit or loan",
-   "method": "not_stated",
-   "kind": "none"
-  },
-  "words_found": true,
-  "needs_person": false,
-  "why_person": "",
-  "rule": {
-   "cite": "12 CFR 1002.9(a)(2)",
-   "text": "(2) Content of notification when adverse action is taken. A notification given to an applicant when adverse action is taken shall be in writing and shall contain a statement of the action taken; the name and address of the creditor; a statement of the provisions of section 701(a) of the Act; the name and address of the Federal agency that administers compliance with respect to the creditor; and either:"
-  }
- },
- {
-  "id": "20784843",
-  "date_received": "2026-03-30",
-  "narrative": "On XXXX XXXX 2026 my account was hacked for over {$1200.00}. XXXX transactions that were withdrawals and XXXX fee transactions. A withdrawal for {$500.00} to an account, unknown to me, ending with XXXX. A second withdrawal of {$500.00} to an account, unknown to me, ending with XXXX. A third withdrawal of {$180.00} to an account, unknown to me, ending with XXXX. A fee assessment to my account of {$8.00} ( Same account as above ). A fee of {$8.00} was assessed to my account, from the same, unknown bank account, ending with XXXX.",
-  "checked": "1005.11",
-  "section": "1005.11",
-  "account_guessed": true,
-  "guess_chance": 0.959,
-  "facts": {
-   "wants": "Refund the unauthorized withdrawals and fees taken from my account",
-   "problem": "money_dispute",
-   "problem_words": "my account was hacked for over {$1200.00}",
-   "account": "not_stated",
-   "account_words": "",
-   "method": "electronic",
-   "kind": "unauthorized"
-  },
-  "words_found": true,
-  "needs_person": false,
-  "why_person": "",
-  "rule": {
-   "cite": "12 CFR 1005.11(a)(1)(i)",
-   "text": "(i) An unauthorized electronic fund transfer;"
-  }
- },
- {
-  "id": "21487677",
-  "date_received": "2026-04-22",
-  "narrative": "I applied for the Bilt XXXX credit card and received a message stating they were unable to verify my identity. At the time, XXXX credit bureau XXXX XXXX XXXX was frozen, but I subsequently unfroze it and ensured all credit reports were available. I attempted to reapply multiple times but continue to receive the same unable to verify identity message. I opened XXXX support cases, contacted their social media support, and was told the issue was escalated to a senior team, but I have not received any follow-up or resolution. I also attempted to engage through their official XXXX support account, which asked me to send a direct message, but their account does not accept messages, and subsequent follow-ups have gone unanswered. To this day all contact from the company has been ignored.",
-  "checked": "1002.9",
-  "section": "1002.9",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Get the Bilt credit card application approved by resolving the identity verification problem",
-   "problem": "credit_refused_or_cut",
-   "problem_words": "I applied for the Bilt XXXX credit card and received a message stating they were unable to verify my identity.",
-   "account": "credit_card",
-   "account_words": "Bilt XXXX credit card",
-   "method": "not_stated",
-   "kind": "none"
-  },
-  "words_found": true,
-  "needs_person": false,
-  "why_person": "",
-  "rule": {
-   "cite": "12 CFR 1002.9(a)(2)",
-   "text": "(2) Content of notification when adverse action is taken. A notification given to an applicant when adverse action is taken shall be in writing and shall contain a statement of the action taken; the name and address of the creditor; a statement of the provisions of section 701(a) of the Act; the name and address of the Federal agency that administers compliance with respect to the creditor; and either:"
-  }
- },
- {
-  "id": "21258813",
-  "date_received": "2026-04-15",
-  "narrative": "On Monday XX/XX/year> I received a bill in the mail from XXXX XXXX XXXX XXXXXXXX for {$5300.00} due. I have never purchased anything from them or have a credit card with them. I called ( First National Bank of Omaha ) FNBO customer service and reached out to their fraud department and struggled to speak with anyone as they always need to know your account information to get thru the prompts, which I don't have because it's not my card. My call was disconnected and I then researched an email I could report this to. I found XXXX online. I followed up with them again today as I have not received a response. This exact same issue happened with XXXX XXXX thru XXXX XXXX XXXX recently and I reported thru the federal trade commission and XXXX XXXX. Around that same time I was contact by XXXX with a similar issue. I'm not sure if my request went thru to XXXXXXXX XXXX XXXX XXXX or not, as I have not received an email or phone call response.",
-  "checked": "1026.13",
+  "id": "19894596",
+  "date_received": "2026-03-02",
+  "narrative": "XX/XX/year> {$250.00} XX/XX/year> {$2400.00} XX/XX/year> {$750.00} I dont recognize any of this this sound like identity theft and I have been in this situation before with identity theft and i havent received any merchandise for none of these pricing never knew anything about these things I think that somebody is using my identity",
+  "checked": "1006.38",
   "section": "1026.13",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Remove the $5300 bill and the fraudulent charges, and get a response from the bank",
-   "problem": "money_dispute",
-   "problem_words": "I have never purchased anything from them or have a credit card with them",
-   "account": "credit_card",
-   "account_words": "because it's not my card",
-   "method": "card",
-   "kind": "unauthorized"
-  },
-  "words_found": true,
-  "needs_person": false,
+  "second": "1005.11",
+  "sure": 45,
+  "route": "ask",
   "why_person": "",
+  "words": "I dont recognize any of this this sound like identity theft",
+  "words_found": true,
+  "wants": "Remove the unrecognized charges of $250, $2400 and $750 that the customer says are identity theft",
+  "account": "not_stated",
+  "why": "Customer does not recognize three charges and received no goods, suggesting unauthorized card use. Account type and payment channel are not stated.",
   "rule": {
    "cite": "12 CFR 1026.13(a)(1)",
    "text": "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan."
   }
  },
  {
-  "id": "21835748",
-  "date_received": "2026-05-03",
-  "narrative": "On XX/XX/year> I booked a vacation package through XXXX. I used my Apple/Goldman Sacs credit card and paid {$620.00} for a XXXX stay at XXXX XXXX XXXX, XXXX . A few weeks before the trip I had called and confirmed my stay and the resort voluntarily told me that all the amenities at the resort were not going to be available to me because of construction. The water park which is the reason I decided to book this place was not going to be available. So immediately I wanted to cancel my stay there and get a full refund. The resort said I had to contact XXXX who I had booked the trip with. I said ok and contacted them. They refused to give me any refund. Their policy and advertising for this resort is \" Fully Refundable '' 24 hrs before the stay. XXXX policy even states the same. I then contacted my credit card company, provided them all the details and documentation and they refused as well, saying I have to go back to XXXX for the refund.",
+  "id": "20299962",
+  "date_received": "2026-03-16",
+  "narrative": "I initiated a transfer from my account with Huntington National Bank to my XXXX account. After the transfer, the full amount of my funds was not deposited into my XXXX account. I contacted XXXX multiple times regarding the missing funds. XXXX representatives informed me that they reversed the funds back to Huntington National Bank and advised me to contact Huntington for resolution. Because the funds were not available in either account, I filed a dispute with Huntington. Huntington initially issued a temporary credit, but on XX/XX/year>, the credit was reversed after Huntington received a rebuttal from XXXX stating there was no error with the transaction. However, XXXX continues to tell me that they already reversed the funds back to Huntington, while Huntington states the rebuttal from XXXX indicates there was no issue with the transfer. As a result, both institutions appear to be providing conflicting information, and my funds remain unresolved. I am requesting that the CFPB investigate this transaction and require Huntington National Bank and XXXX to determine where the funds are currently located and ensure the missing amount is returned to my account.",
+  "checked": "1005.11",
+  "section": "1005.11",
+  "second": "none",
+  "sure": 80,
+  "route": "file",
+  "why_person": "",
+  "words": "After the transfer, the full amount of my funds was not deposited into my XXXX account.",
+  "words_found": true,
+  "wants": "Locate the missing funds and have the full amount returned to my account.",
+  "account": "deposit",
+  "why": "Electronic transfer from the Huntington deposit account did not fully arrive at the receiving account; the dispute outcome conflicts, so the missing amount is unresolved.",
+  "rule": {
+   "cite": "12 CFR 1005.11(a)(1)(ii)",
+   "text": "(ii) An incorrect electronic fund transfer to or from the consumer's account;"
+  }
+ },
+ {
+  "id": "21458718",
+  "date_received": "2026-04-21",
+  "narrative": "I had received a deposit refund on XXXX of my credit cards but its been a month and I still havent been able to receive the funds I did receive a check but for some reason capital one keeps putting a stop payment on the check",
+  "checked": "none",
+  "section": "1026.13",
+  "second": "none",
+  "sure": 45,
+  "route": "person",
+  "why_person": "",
+  "words": "capital one keeps putting a stop payment on the check",
+  "words_found": true,
+  "wants": "Receive the refund funds from the check Capital One keeps stopping",
+  "account": "credit_card",
+  "why": "Refund on Capital One credit card was issued by check, but repeated stop payments keep the customer from receiving it. Refund not credited to the customer.",
+  "rule": {
+   "cite": "12 CFR 1026.13(a)(4)",
+   "text": "(4) A reflection on a periodic statement of the creditor's failure to credit properly a payment or other credit issued to the consumer's account."
+  }
+ },
+ {
+  "id": "20781720",
+  "date_received": "2026-03-30",
+  "narrative": "I canceled my auto-renewal with XXXX and was still charged the fee of {$390.00}. I submitted a dispute with Wells Fargo which was denied.",
   "checked": "1026.13",
   "section": "1026.13",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Full refund of the $620 vacation package after the resort's water park became unavailable",
-   "problem": "money_dispute",
-   "problem_words": "The water park which is the reason I decided to book this place was not going to be available",
-   "account": "credit_card",
-   "account_words": "Apple/Goldman Sacs credit card",
-   "method": "card",
-   "kind": "not_as_agreed"
-  },
-  "words_found": true,
-  "needs_person": false,
+  "second": "1005.11",
+  "sure": 45,
+  "route": "ask",
   "why_person": "",
+  "words": "I canceled my auto-renewal with XXXX and was still charged the fee of {$390.00}",
+  "words_found": true,
+  "wants": "Refund of the $390.00 fee charged after canceling auto-renewal",
+  "account": "not_stated",
+  "why": "Customer says a $390 renewal fee was charged after cancellation, and Wells Fargo denied the dispute. Card type is unstated.",
+  "rule": {
+   "cite": "12 CFR 1026.13(a)(1)",
+   "text": "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan."
+  }
+ },
+ {
+  "id": "19915798",
+  "date_received": "2026-03-03",
+  "narrative": "I totaled my car. The remaining amount was just over {$800.00}. I spoke with capital one to explain that I wouldnt be able to make the payment u til the end of XXXX beginning of XXXX because my abusive husband left me high and dry with no financial stability. I had just graduated XXXX school and just recently started my job XX/XX/XXXX. My first paycheck is XX/XX/XXXX. When I spoke to capital one with concerns about late payment reporting they an I quote said you do not need to worry about it being reported as your account has been marked for no interest accrual and no credit reporting. They, despite saying it would be okay to pay end of XXXX beginning of XXXX and also stating that it wouldnt be reported because my account was marked as so, have reported my payment as late. Again I just left an abusive relationship and just started working. They need to remove the late payment remark as that goes against what I was told. I planned to pay the account in full with my first check which again is XX/XX/XXXX. ( which again capital one agreed to ) I respectfully ask that they stick to their word of what they told me which was a recorded phone call of the record.",
+  "checked": "1022.43",
+  "section": "1022.43",
+  "second": "none",
+  "sure": 70,
+  "route": "file",
+  "why_person": "",
+  "words": "have reported my payment as late",
+  "words_found": true,
+  "wants": "Remove the late payment reported to credit bureaus, as Capital One promised it would not be reported.",
+  "account": "other_loan",
+  "why": "Customer says Capital One reported a late payment despite promising no late reporting on the account. This is a furnisher accuracy dispute, not a billing error.",
+  "rule": {
+   "cite": "12 CFR 1022.43(a)(3)",
+   "text": "(3) The consumer's performance or other conduct concerning an account or other relationship with the furnisher, such as direct disputes relating to the current payment status, high balance, date a payment was made, the amount of a payment made, or the date an account was opened or closed; or"
+  }
+ },
+ {
+  "id": "22779214",
+  "date_received": "2026-06-01",
+  "narrative": "Barclays has responded to my initial complaint but only partially resolved the issue. They reversed some charges but denied the remaining balance of {$450.00} based on the same false premise that \" the card was in my possession. '' Fact : All charges were on the SAME replacement card that was mailed to me and never received. It is logically impossible for me to have possessed the card for the approved charges but not the denied ones. Action Taken : I have sent a formal Supplemental Appeal Letter via Certified Mail to Barclays ' Executive Office demanding full reversal of the remaining {$450.00}. I am requesting the CFPB to intervene and ensure Barclays applies consistent logic to all transactions on the compromised card. Awaiting Barclays ' response to the supplemental appeal.",
+  "checked": "1026.13",
+  "section": "1026.13",
+  "second": "1005.11",
+  "sure": 70,
+  "route": "file",
+  "why_person": "",
+  "words": "All charges were on the SAME replacement card that was mailed to me and never received.",
+  "words_found": true,
+  "wants": "Full reversal of the remaining $450.00 denied on the compromised card",
+  "account": "credit_card",
+  "why": "Customer says all charges were on a replacement card never received; issuer reversed some but denied $450 because the card was in possession.",
+  "rule": {
+   "cite": "12 CFR 1026.13(a)(1)",
+   "text": "(1) A reflection on or with a periodic statement of an extension of credit that is not made to the consumer or to a person who has actual, implied, or apparent authority to use the consumer's credit card or open-end credit plan."
+  }
+ },
+ {
+  "id": "22566611",
+  "date_received": "2026-05-26",
+  "narrative": "XX/XX/XXXX I submitted my mortgage payment to Freedom mortgage for the month of XXXX. I didn't realize that I had autopay set up so the payment came out again on XX/XX/XXXX I believe. I called them and asked what's going on they said I had autopay XXXX on and that it could be applied as my XXXX payment. I was fine with that. But then XX/XX/XXXX came around and I had XXXX different transactions on my account in the span of 2 days. And now they're saying my mortgage payment is due XX/XX/XXXX 1",
+  "checked": "1024.35",
+  "section": "1024.35",
+  "second": "1005.11",
+  "sure": 70,
+  "route": "file",
+  "why_person": "",
+  "words": "I had XXXX different transactions on my account in the span of 2 days. And now they're saying my mortgage payment is due",
+  "words_found": true,
+  "wants": "Have the duplicate autopay payments correctly applied to the mortgage balance",
+  "account": "mortgage",
+  "why": "Mortgage servicer handled duplicate autopay payments; customer says they were not applied correctly and the loan now shows as due.",
+  "rule": {
+   "cite": "12 CFR 1024.35(b)(2)",
+   "text": "(2) Failure to apply an accepted payment to principal, interest, escrow, or other charges under the terms of the mortgage loan and applicable law."
+  }
+ },
+ {
+  "id": "20790310",
+  "date_received": "2026-03-30",
+  "narrative": "On XXXX attempted to contact company about a dept on my credit from Monterey Financial was told this will have a negative impact on my scores if not addressed immediately",
+  "checked": "1006.38",
+  "section": "1006.38",
+  "second": "1022.43",
+  "sure": 60,
+  "route": "file",
+  "why_person": "",
+  "words": "attempted to contact company about a dept on my credit from Monterey Financial",
+  "words_found": true,
+  "wants": "Have the Monterey Financial debt on my credit addressed before it hurts my score",
+  "account": "not_stated",
+  "why": "Monterey Financial is a collector reporting a debt on the customer's credit; the customer wants it resolved, which points to a debt dispute under 1006.38.",
+  "rule": {
+   "cite": "12 CFR 1006.38(d)(2)",
+   "text": "(2) Response to disputes. Upon receipt of a dispute submitted by the consumer in writing within the validation period, a debt collector must cease collection of the debt, or any disputed portion of the debt, until the debt collector:"
+  }
+ },
+ {
+  "id": "21186998",
+  "date_received": "2026-04-13",
+  "narrative": "On XX/XX/year>, I got declined for a Citi XXXX XXXX despite my perfect credit and no bankrutpsy or outstanding debt. I have sent several letters to Citibank asking the exact reason I was denied but they refuse to send me specific reasons. They claimed due to business relation with on of their partners but still do not provide exact reason of who it was with. I have suspicion they denied me due to discriminatory reasons.",
+  "checked": "1002.9",
+  "section": "1002.9",
+  "second": "none",
+  "sure": 85,
+  "route": "file",
+  "why_person": "",
+  "words": "they refuse to send me specific reasons",
+  "words_found": true,
+  "wants": "Specific reasons for the Citi credit card denial",
+  "account": "credit_card",
+  "why": "Customer was denied a Citi credit card and repeatedly asked for the specific reasons. Under the adverse action rule the lender must give specific reasons, and these were vague or withheld.",
+  "rule": {
+   "cite": "12 CFR 1002.9(a)(2)(i)",
+   "text": "(i) A statement of specific reasons for the action taken; or"
+  }
+ },
+ {
+  "id": "21147488",
+  "date_received": "2026-04-10",
+  "narrative": "I am a signatory on the KEY BANK HELOC, BUT the bank never tells me anything about it when I go into branches or call. They say, 'sorry XXXX XXXX is the only XXXX on this ' he is my husband. BUT I am a signatory so what they are doing is illegal. Do they want to get sued?! address is XXXX XXXX XXXX XXXX XXXX XXXX XXXX",
+  "checked": "none",
+  "section": "none",
+  "second": "",
+  "sure": 80,
+  "route": "file",
+  "why_person": "",
+  "words": "I am a signatory on the KEY BANK HELOC, BUT the bank never tells me anything about it",
+  "words_found": true,
+  "wants": "Information about the HELOC as a signatory, since the bank will only discuss it with her husband",
+  "account": "other_loan",
+  "why": "No disputed transaction, credit denial, report error or collection; complaint is about a signatory denied account information on a HELOC.",
+  "rule": null
+ },
+ {
+  "id": "21832199",
+  "date_received": "2026-05-03",
+  "narrative": "I am filing a complaint regarding an unresolved issue with my credit card account. For the past four to five months, I have been attempting to resolve this matter and have submitted the requested documentation multiple times, including an official utility bill from the XXXX XXXX XXXX XXXX XXXX The company continues to reject the document, claiming it is not a valid bill because it reflects a disconnection status. However, this is the standard format of the bill when an account is overdue and does not invalidate it as an official billing statement. Despite repeated requests, the company has failed to provide a clear or specific explanation of what requirement is not being met. Instead, I receive repetitive, generic responses that do not address my situation. As a result, my issue remains unresolved, and approximately {$1000.00} of my funds are being withheld. I am requesting a formal review of my case, a clear explanation of the documentation requirements, and prompt resolution of this matter,.",
+  "checked": "none",
+  "section": "1026.13",
+  "second": "none",
+  "sure": 35,
+  "route": "person",
+  "why_person": "",
+  "words": "approximately {$1000.00} of my funds are being withheld",
+  "words_found": true,
+  "wants": "Formal review, clear explanation of documentation requirements, and prompt release of withheld funds",
+  "account": "credit_card",
+  "why": "Customer says the card issuer keeps rejecting a utility bill and withholds about $1000; may be an unrefunded credit balance, but unclear.",
+  "rule": {
+   "cite": "12 CFR 1026.13(a)(4)",
+   "text": "(4) A reflection on a periodic statement of the creditor's failure to credit properly a payment or other credit issued to the consumer's account."
+  }
+ },
+ {
+  "id": "20866765",
+  "date_received": "2026-04-01",
+  "narrative": "I am submitting a complaint regarding my auto loan with XXXX XXXX XXXX My account has never been included in bankruptcy proceedings. Although I filed a XXXX XXXX bankruptcy, the case was dismissed and this auto loan was not part of that filing. I have continued making on-time payments on this account since XX/XX/year>, and the account remains active and in good standing. However, XXXX has stated that they are not reporting this account to the credit bureaus due to an internal bankruptcy flag. They also indicated that they can not remove the bankruptcy designation from the account due to internal policy. This is concerning, as the account is not currently in bankruptcy, was not included in the bankruptcy, and remains active. Maintaining a bankruptcy-related designation or suppressing reporting under these circumstances may result in incomplete or misleading credit reporting. I am requesting that XXXX review this account for accurate classification and determine whether the account can be reported to reflect my positive payment history. I am not disputing the validity of the account, but rather the accuracy of how it is being classified and handled in relation to credit reporting.",
+  "checked": "1022.43",
+  "section": "1022.43",
+  "second": "none",
+  "sure": 55,
+  "route": "person",
+  "why_person": "",
+  "words": "XXXX has stated that they are not reporting this account to the credit bureaus due to an internal bankruptcy flag.",
+  "words_found": true,
+  "wants": "Remove bankruptcy flag and report auto loan accurately with positive payment history",
+  "account": "other_loan",
+  "why": "Lender is withholding credit reporting and keeping a bankruptcy flag on an auto loan the customer says was excluded from the bankruptcy. This is a furnisher accuracy issue about account status.",
+  "rule": {
+   "cite": "12 CFR 1022.43(a)(3)",
+   "text": "(3) The consumer's performance or other conduct concerning an account or other relationship with the furnisher, such as direct disputes relating to the current payment status, high balance, date a payment was made, the amount of a payment made, or the date an account was opened or closed; or"
+  }
+ },
+ {
+  "id": "21961582",
+  "date_received": "2026-05-07",
+  "narrative": "I placed an order for over {$500.00} in merchandise from Best Buy. They sent out part of the order via their horrible service XXXX, which is not a real package delivery service. I was home at the time of delivery, but the driver said delivery could not be made. She told my {$500.00} package and for XXXX days has neither returned it to Best Buy nor has Best Buy cancelled the order as I requested multiple times. Im tired of playing this game, I just want a refund so I can take my money to XXXX who is actually competent in dealing with these matters",
+  "checked": "1026.13",
+  "section": "1026.13",
+  "second": "1005.11",
+  "sure": 55,
+  "route": "ask",
+  "why_person": "",
+  "words": "the driver said delivery could not be made",
+  "words_found": true,
+  "wants": "Refund for undelivered merchandise and cancellation of the order",
+  "account": "not_stated",
+  "why": "Customer paid for a merchandise order that was never delivered and wants a refund; payment method and account type are not stated.",
   "rule": {
    "cite": "12 CFR 1026.13(a)(3)",
    "text": "(3) A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed."
   }
  },
  {
-  "id": "20804580",
-  "date_received": "2026-03-31",
-  "narrative": "Experian refused to provide the \" XXXX of XXXX '' ( Section XXXX ( a ) ( XXXX ) ) and verified debts that the furnishers failed to validate. XXXX, XXXX, XXXX and XXXX XXXX XXXX XXXX XXXX verified debts with credit bureau XXXX under a legal \" Cease Collection '' order ( due to your unanswered DV letters ). Attach your XXXX Mail receipts as proof.",
-  "checked": "1006.38",
-  "section": "1006.38",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Remove unvalidated collection debts from my Experian credit report",
-   "problem": "debt_disputed",
-   "problem_words": "verified debts that the furnishers failed to validate",
-   "account": "not_stated",
-   "account_words": "",
-   "method": "not_stated",
-   "kind": "none"
-  },
-  "words_found": true,
-  "needs_person": false,
-  "why_person": "",
-  "rule": {
-   "cite": "12 CFR 1006.38(d)(2)",
-   "text": "(2) Response to disputes. Upon receipt of a dispute submitted by the consumer in writing within the validation period, a debt collector must cease collection of the debt, or any disputed portion of the debt, until the debt collector:"
-  }
- },
- {
-  "id": "21737796",
+  "id": "21769309",
   "date_received": "2026-04-30",
-  "narrative": "I am a victim of identity theft. When I attempted to open a bank account with XXXX XXXX ( formerly XXXX XXXX XXXX ) in XXXX, Florida, I was informed that I have been flagged due to a record with Citibank. I have never opened an account with Citibank, nor have I ever authorized any banking relationship with them. I have also never received any account statements, debit cards, or mail from Citibank. This issue does not appear on my credit reports, but I was told there is still a banking flag or record preventing me from opening an account. I previously experienced identity theft during a scam involving impersonation, during which my personal information may have been compromised. It is possible that my identity was used to attempt to open or access a Citibank account without my consent. I only became aware of this issue after being denied a bank account. I am currently unable to access basic banking services due to this restriction. I have filed a police report regarding identity theft and request a full investigation into any internal records, applications, or accounts associated with my identity at Citibank.",
-  "checked": "none",
-  "section": "none",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Investigate Citibank records in my name and remove any flag blocking bank account opening",
-   "problem": "other",
-   "problem_words": "I was informed that I have been flagged due to a record with Citibank",
-   "account": "not_stated",
-   "account_words": "",
-   "method": "not_stated",
-   "kind": "none"
-  },
-  "words_found": true,
-  "needs_person": false,
+  "narrative": "On XX/XX/XXXX, buy a {$500.00} product. On XXXX XXXX, I returned the product. The seller refused to issue a refund on the grounds that it was not the product they sent me. I opened a dispute, my bank, Bank of America, did not ask me for any information. The evidence sent by the seller for the dispute seems to me to be inconclusive, claims that the product they sent does not return, but does not show photos of the product they sent me. Unfortunately, I also have no pictures of what they sent me, because I had never had problems with refunds. On the other hand, they also refuse to forward the product to me and I find it unfair to be charged something that I do not have.",
+  "checked": "1005.11",
+  "section": "1026.13",
+  "second": "1005.11",
+  "sure": 45,
+  "route": "ask",
   "why_person": "",
-  "rule": null
- },
- {
-  "id": "19581646",
-  "date_received": "2026-02-18",
-  "narrative": "I dont know how I got in chexsystem because I been XXXX for 10 years and should not be in chexsystem",
-  "checked": "none",
-  "section": "1022.43",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Get removed from ChexSystems, since they say they should not be listed",
-   "problem": "credit_report_wrong",
-   "problem_words": "I dont know how I got in chexsystem because I been XXXX for 10 years",
-   "account": "deposit",
-   "account_words": "chexsystem",
-   "method": "not_stated",
-   "kind": "none"
-  },
+  "words": "The seller refused to issue a refund on the grounds that it was not the product they sent me.",
   "words_found": true,
-  "needs_person": false,
-  "why_person": "",
+  "wants": "Refund for a returned $500 product that the seller refuses to accept back",
+  "account": "not_stated",
+  "why": "Card purchase disputed as goods not as agreed after return; seller refused refund. Account type unstated, so debit (1005.11) is the close alternative.",
   "rule": {
-   "cite": "12 CFR 1022.43(a)",
-   "text": "(a) General rule. Except as otherwise provided in this section, a furnisher must conduct a reasonable investigation of a direct dispute if it relates to:"
+   "cite": "12 CFR 1026.13(a)(3)",
+   "text": "(3) A reflection on or with a periodic statement of an extension of credit for property or services not accepted by the consumer or the consumer's designee, or not delivered to the consumer or the consumer's designee as agreed."
   }
  },
  {
-  "id": "20082541",
-  "date_received": "2026-03-09",
-  "narrative": "Recently I reviewed my credit report and noticed inaccuracies on my account. This account is hurting my ability to obtain credit. It's my understanding thta the credit bureaus will investigate this account and was previously reviewed and removed due to identity stolen and data breach experian , XXXX XXXX as XXXX has corrected and removed this as of XXXX XX/XX/year> please review all attachments and remove inaccuracies",
-  "checked": "1022.43",
-  "section": "1022.43",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Remove the inaccurate account from my credit reports",
-   "problem": "credit_report_wrong",
-   "problem_words": "was previously reviewed and removed due to identity stolen and data breach",
-   "account": "not_stated",
-   "account_words": "",
-   "method": "not_stated",
-   "kind": "none"
-  },
-  "words_found": true,
-  "needs_person": false,
+  "id": "22069774",
+  "date_received": "2026-05-11",
+  "narrative": "I was contacted by an individual claiming to be an employee of the Wells Fargo Fraud Department. Under the false pretense of 'securing my account ' from an active threat, the individual fraudulently induced me into a XXXX XXXX screen-sharing session to gain remote access to my device. While under their direct supervision and believing I was following official bank security protocols, I was instructed to transfer funds from my Wells Fargo account to XXXX XXXX and subsequently convert those funds into XXXX. I did not intend to purchase XXXX for personal use or authorize a third-party transfer ; rather, I was acting as a proxy under the perpetrator 's direction. Once the funds were converted, the perpetrator utilized the remote access to finalize an unauthorized transfer of the assets to an external wallet. This was an unauthorized Electronic Fund Transfer ( EFT ) facilitated by impersonation and deceptive technology. I have saved a screenshot of the XXXX XXXX session as evidence.",
+  "checked": "1005.11",
+  "section": "1005.11",
+  "second": "none",
+  "sure": 55,
+  "route": "person",
   "why_person": "",
-  "rule": {
-   "cite": "12 CFR 1022.43(a)",
-   "text": "(a) General rule. Except as otherwise provided in this section, a furnisher must conduct a reasonable investigation of a direct dispute if it relates to:"
-  }
- },
- {
-  "id": "20193221",
-  "date_received": "2026-03-12",
-  "narrative": "I recently discovered that my credit card account had been charged off in XX/XX/year> and sold to Resurgent Capital Services. I was never notified of the chargeoff, the sale of the debt, or any change in ownership. I did not receive any letters, emails, or formal communication from either the original creditor or Resurgent. The only contact I received was a vague voicemail that disconnected before providing any information. This lack of notice violates both federal requirements and Oregon state law regarding debtsale disclosures and consumer notification. I only learned about the chargeoff and transfer after I proactively contacted the original creditor to provide an update on my situation. I had previously been told that as long as I kept them informedespecially given my wifes ongoing battle with XXXXthey would continue to work with me. Instead, the account was sold without any communication. I am requesting clarification, documentation, and correction regarding the handling of my account and the failure to notify me of the chargeoff and sale.",
-  "checked": "1006.38",
-  "section": "1006.38",
-  "account_guessed": false,
-  "facts": {
-   "wants": "Clarification, documentation, and correction regarding the chargeoff and debt sale notification failure",
-   "problem": "debt_disputed",
-   "problem_words": "I was never notified of the chargeoff, the sale of the debt, or any change in ownership.",
-   "account": "credit_card",
-   "account_words": "credit card account",
-   "method": "not_stated",
-   "kind": "none"
-  },
+  "words": "I was instructed to transfer funds from my Wells Fargo account to XXXX XXXX",
   "words_found": true,
-  "needs_person": false,
-  "why_person": "",
+  "wants": "Recovery of funds taken from Wells Fargo account via unauthorized transfer",
+  "account": "deposit",
+  "why": "Customer says a scammer induced an electronic transfer out of a deposit account and calls it unauthorized. Later crypto leg may fall outside scope.",
   "rule": {
-   "cite": "12 CFR 1006.38(d)(2)",
-   "text": "(2) Response to disputes. Upon receipt of a dispute submitted by the consumer in writing within the validation period, a debt collector must cease collection of the debt, or any disputed portion of the debt, until the debt collector:"
+   "cite": "12 CFR 1005.11(a)(1)(i)",
+   "text": "(i) An unauthorized electronic fund transfer;"
   }
  }
 ]
