@@ -192,6 +192,8 @@ def score(ours: str, cases: list[dict], labels: dict, runs: dict, rules: list[di
     theirs = round(filed_accuracy(helped, sum(kept) / len(kept)), 4)
     result["with_question"]["over_plain_prompt_with_question"] = {"asked": questions, "same_share_accuracy": theirs,
                                                                   "points": round(share(done) - theirs, 4), "interval": filed_gain(after, helped, kept)}
+    top = [row for row in rows["version_2"] if row[0] == max(sure for sure, _, _ in rows["version_2"])]
+    result["version_2_top_score"] = {"cases": len(top), "correct": sum(row[2] for row in top)}
     result["words_found"] = share([a.get("words_found", False) for a in answers.values()])
     result["by_section"] = {s: {"cases": sum(g == s for g in gold.values()), "recall": share([answers[i]["section"] == s for i in order if gold[i] == s]),
                                 "precision": share([gold[i] == s for i in order if answers[i]["section"] == s])} for s in SECTIONS}
