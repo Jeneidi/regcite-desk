@@ -193,3 +193,15 @@ Answering every complaint: planned form 88.4%, without decided complaints 89.3%,
 So the simpler form ships. It files 86.3% including answered questions, 93.9% of them right, and beats version 2 by 5.0 points (3.0 to 7.4). It was picked after this test, so its own numbers are slightly flattering. The test is now spent: any further change needs a new one.
 
 The plain prompt remains a tie. With labels on which two blind readers agree 90% of the time, more prompt work on this model is unlikely to show a clear gain. The next real step is labels from a person who knows these rules.
+
+# Version 1 on the third final test, added after the run
+
+Written and committed before version 1 answered any of these cases.
+
+Version 1 is the first public form of this project. It was left out of the third final test, so a reader could not see how far the tool has come on the same complaints. This adds it. Nothing about the desk changes, and nothing will be chosen from the result.
+
+- **Cases.** All 600 core complaints. Version 1 knows only the two payment rules, so the 160 extra cases are left out.
+- **Measure.** Right on three answers (debit card rule, credit card rule, neither), checked labels, every complaint answered from the text alone.
+- **System.** The prompt, model and parser from `scripts/run_eval.py`, one run. The comparison uses its stronger form, with the 500-character reply limit forgiven. The form as shipped is reported too.
+- **Report.** The gain and its 95% interval, whatever it is, marked "added after the run". Expected from an independent check on 200 of these cases: about 11 points.
+- **Spend cap.** $6 at list price.

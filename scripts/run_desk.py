@@ -4,6 +4,7 @@ Usage: run_desk.py [--replay]
 Every system answers from the narrative alone and gives its own score for how sure it is.
 Two forms of the desk ran once each: with and without the six most similar decided complaints in
 the prompt. The form with them was the planned one. They did not help, so the desk ships without.
+Version 1 knows only the two payment rules, so it answers the 600 core complaints. It was added after the run.
 Replies are saved in data/runs_final3.json. With --replay nothing is sent to a model.
 """
 
@@ -21,7 +22,7 @@ sys.path.insert(0, str(ROOT))
 
 from rank_bm25 import BM25Okapi
 
-from scripts.run_triage import DATA, SECTIONS, SITE, interval, load, share, three
+from scripts.run_triage import DATA, SECTIONS, SITE, forgiven, interval, load, prompt_for, score_response, share, three
 from src import desk, triage
 from src.llm import read_json, run_all
 
@@ -54,6 +55,10 @@ def tokens(text: str) -> list[str]:
     return re.findall(r"[a-z]{2,}", re.sub(r"x{2,}", "", text[:1500].lower()))
 
 
+def core(cases: list[dict]) -> list[dict]:
+    return [case for case in cases if not case["stratum"].startswith("extra")]
+
+
 def ask_models(cases: list[dict]) -> dict:
     past = PastCases()
     jobs = {
@@ -61,6 +66,7 @@ def ask_models(cases: list[dict]) -> dict:
         "desk_with_decided_cases": [(c["id"], desk.PROMPT, past.prompt(c)) for c in cases],
         "plain_prompt": [(c["id"], PLAIN, triage.user_prompt(c["narrative"])) for c in cases],
         "version_2": [(c["id"], triage.SYSTEM, triage.user_prompt(c["narrative"])) for c in cases],
+        "version_1": [(c["id"], "You are a helpful assistant.", prompt_for(c, load(SITE / "regulations.json"))) for c in core(cases)],
     }
     runs = {"model": triage.MODEL}
     for name, job in jobs.items():
@@ -122,20 +128,20 @@ def score(ours: str, cases: list[dict], labels: dict, runs: dict, rules: list[di
         picks["word_model"][case["id"]] = (best, chances[best])
 
     order = [case["id"] for case in cases]
-    core = [case for case in cases if case["category"] and not case["stratum"].startswith("extra")]
+    payment_cases = core(cases)
     filed = [answers[i]["route"] == "file" for i in order]
     portion = sum(filed) / len(filed)
     rows = {name: [(pick[i][1], tie[i], pick[i][0] == gold[i]) for i in order] for name, pick in picks.items()}
     result = {"ours": ours, "model": runs["model"], "cases": len(cases), "file_at": desk.FILE_AT, "systems": {}, "gain": {}}
     for name, pick in picks.items():
         right = [row[2] for row in rows[name]]
-        payment = [three(pick[c["id"]][0]) for c in core]
+        payment = [three(pick[c["id"]][0]) for c in payment_cases]
         result["systems"][name] = {
             "accuracy": share(right), "correct": sum(right), "interval": interval([[float(r)] for r in right]),
             "same_share_filed_accuracy": round(filed_accuracy(rows[name], portion), 4),
             "filed_by_share": {str(p): round(filed_accuracy(rows[name], p), 4) for p in (0.7, 0.8, 0.85, 0.9, 0.95)},
-            "payment_rules_accuracy": share([a == three(gold[c["id"]]) for a, c in zip(payment, core)]),
-            "customer_categories_accuracy": share([a == c["category"] for a, c in zip(payment, core)])}
+            "payment_rules_accuracy": share([a == three(gold[c["id"]]) for a, c in zip(payment, payment_cases)]),
+            "customer_categories_accuracy": share([a == c["category"] for a, c in zip(payment, payment_cases)])}
         if name in seconds:
             result["systems"][name]["right_in_first_two"] = share([gold[i] in (pick[i][0], seconds[name][i]) for i in order])
         if name in runs:
@@ -215,6 +221,28 @@ def score(ours: str, cases: list[dict], labels: dict, runs: dict, rules: list[di
     return result
 
 
+def against_version_1(cases: list[dict], labels: dict, runs: dict) -> dict:
+    """Three answers on the core complaints. Version 1's 500-character reply limit is forgiven in its stronger form."""
+    old_rules, cases = load(SITE / "regulations.json"), core(cases)
+    picks: dict[str, list[str]] = {"desk": [three(plain_answer(runs["desk"][c["id"]]["raw"])[0]) for c in cases], "version_1": [], "version_1_forgiven": []}
+    for case in cases:
+        raw = runs["version_1"][case["id"]]["raw"]
+        old = score_response(raw, old_rules)
+        picks["version_1"].append(old["answer"]["section"] if old["valid"] else "error")
+        picks["version_1_forgiven"].append(forgiven(raw))
+    right = {name: [float(a == three(labels[c["id"]]["label"])) for a, c in zip(pick, cases)] for name, pick in picks.items()}
+    result: dict = {"cases": len(cases), "cost_per_1000_usd": round(1000 * sum(r["cost_usd"] for r in runs["version_1"].values()) / len(cases), 2)}
+    for name, row in right.items():
+        gaps, firms = [a - b for a, b in zip(right["desk"], row)], {}
+        for case, gap in zip(cases, gaps):
+            firms.setdefault(case["company"], []).append(gap)
+        result[name] = {"correct": int(sum(row)), "accuracy": round(sum(row) / len(row), 4), "interval": interval([[r] for r in row])}
+        if name != "desk":
+            result[name] |= {"gain": round(sum(gaps) / len(gaps), 4), "gain_interval": interval([[g] for g in gaps]),
+                             "gain_interval_by_company": interval(list(firms.values()))}
+    return result
+
+
 def main(replay: bool) -> None:
     cases, labels = load(DATA / "final3_cases.json"), load(DATA / "final3_labels.json")
     saved = DATA / "runs_final3.json"
@@ -224,7 +252,8 @@ def main(replay: bool) -> None:
         runs = ask_models(cases)
         saved.write_text(json.dumps(runs, indent=1, ensure_ascii=False) + "\n")
     rules = load(SITE / "rules.json")
-    result = {"desk": score("desk", cases, labels, runs, rules), "planned_form": score("desk_with_decided_cases", cases, labels, runs, rules)}
+    result = {"desk": score("desk", cases, labels, runs, rules), "planned_form": score("desk_with_decided_cases", cases, labels, runs, rules),
+              "version_1_added_later": against_version_1(cases, labels, runs)}
     (SITE / "results.json").write_text(json.dumps(result, indent=1) + "\n")
     print(json.dumps(result, indent=1))
 
